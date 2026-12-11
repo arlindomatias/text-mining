@@ -9,7 +9,7 @@ The corpus, [`data/abstracts.txt`](data/abstracts.txt), is a PubMed export in ME
 journal, publication date, MeSH terms and author keywords.
 
 This project is the Python counterpart of the R and Python scripts in
-[projects/text_analysis](https://github.com/arlindomatias/projects/tree/main/text_analysis)
+[projects/text_analysis](https://github.com/arlindomatias/projects/tree/a43df18a2f39ada3d7491be59d7fc9f1ca430b38/text_analysis)
 (bibliometrix, BERN2 annotation, NCBI E-utilities), adapted to a PubMed corpus.
 
 ## What it does
