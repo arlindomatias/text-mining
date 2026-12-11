@@ -1,0 +1,15 @@
+# Text mining of PubMed abstracts (Python): MEDLINE parsing, bibliometrics, word frequencies,
+# topic modelling, PubTator3 entities and the STRING interaction map.
+name: text-mining
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas=2.3
+  - numpy=2.3
+  - matplotlib-base=3.10
+  - scikit-learn=1.10
+  - networkx=3.5
+  - pycountry
+  - adjusttext>=1.1
+  - pyyaml

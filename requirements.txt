@@ -1,8 +1,0 @@
-# Installed automatically by the scripts when missing (py -m pip install -r requirements.txt also works)
-pandas
-numpy
-matplotlib
-scikit-learn
-networkx
-pycountry
-adjustText

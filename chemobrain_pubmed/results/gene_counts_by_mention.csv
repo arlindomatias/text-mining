@@ -1,0 +1,481 @@
+mention,n_mentions
+TNF-alpha,94
+BDNF,75
+IL-1beta,55
+IL-6,46
+Nrf2,39
+GFAP,35
+acetylcholinesterase,31
+NLRP3,27
+GSK-3beta,26
+IL-4,26
+caspase-3,25
+catalase,25
+tumor necrosis factor-alpha,23
+HER2,21
+VEGF,19
+Akt,16
+IL-10,16
+COMT,15
+NF-kappaB,15
+brain-derived neurotrophic factor,15
+beta-catenin,14
+HO-1,13
+COX-2,12
+AChE,11
+RyR2,11
+Bax,10
+mTOR,10
+APOE4,9
+Ascl1,9
+HDAC6,9
+PTPRO,9
+SIRT1,9
+TNFalpha,9
+p53,9
+sEH,9
+ALDH2,8
+DNM1,8
+MET,8
+NF-kB,8
+RAGE,8
+TrkB,8
+caspase 3,8
+caspase-1,8
+interleukin-6,8
+motopsin,8
+ receptor,7
+ApoA-I,7
+GM-CSF,7
+GSK3beta,7
+HR,7
+IGF-1,7
+Iba1,7
+NAMPT,7
+SIRT-1,7
+p65,7
+AMPK,6
+Bcl-2,6
+CAT,6
+CHOP,6
+CREB,6
+ERK,6
+HMGB1,6
+IL-8,6
+PGC-1alpha,6
+Wnt,6
+A2AR,5
+AKT,5
+Bdnf,5
+Brain-derived neurotrophic factor,5
+ChAT,5
+EPO,5
+GR,5
+GST,5
+IL-1alpha,5
+IL-2,5
+NfL,5
+TLR4,5
+Wnt3a,5
+caspase 4,5
+erythropoietin,5
+heme oxygenase-1,5
+histone,5
+iNOS,5
+interleukin-1beta,5
+tumor necrosis factor alpha,5
+APOA1,4
+APOE,4
+Abeta,4
+BAX,4
+BRCA1,4
+BRCA2,4
+Bcl2,4
+MLKL,4
+NRF-2,4
+PIEZO2,4
+PSD95,4
+Ptpro,4
+Sig-1R,4
+VEGFR2,4
+ZO-1,4
+cyclooxygenase-2,4
+glial fibrillary acidic protein,4
+manganese superoxide dismutase,4
+nAChR,4
+oxytocin,4
+p16,4
+synaptophysin,4
+ASC,3
+AchE,3
+ApoE,3
+Apolipoprotein E,3
+C-reactive protein,3
+CD68,3
+CaMKII,3
+DAT,3
+ERK1/2,3
+GSDMD,3
+GSK3 beta,3
+IFNgamma,3
+IL-18,3
+Iba-1,3
+InsP3R,3
+KATII,3
+Ki-67,3
+MCP-1,3
+MRP1,3
+MYD88,3
+Motopsin,3
+NCS-1,3
+Nrf-2,3
+PI3K,3
+TLR2,3
+TNF,3
+TP2,3
+TSPO,3
+dopamine transporter,3
+glutathione reductase,3
+hormone receptor,3
+insulin-like growth factor 1,3
+mammalian target of rapamycin,3
+nuclear factor-erythroid 2-related factor 2,3
+vascular endothelial growth factor,3
+ApoA1,2
+Brain-Derived Neurotrophic Factor,2
+C/EBP homologous protein,2
+CCR5,2
+COX2,2
+CSF1R,2
+Claudin-5,2
+DCX,2
+Dynamin-1,2
+ER,2
+Erk1/2,2
+FoxO3a,2
+GPx-1,2
+HER-2,2
+IBA-1,2
+IRS-1,2
+JNK,2
+MAO,2
+MnSOD,2
+MuRF-1,2
+NEP,2
+NHE,2
+NK-1R,2
+NOX-1,2
+PARP-1,2
+PCNA,2
+PGC1-alpha,2
+PR,2
+PSD-95,2
+PTN,2
+Plp,2
+RIP3,2
+SOD,2
+SOD3,2
+SP,2
+Sirt-1,2
+TFAM,2
+TNF alpha,2
+TrKB,2
+VTN,2
+Vascular endothelial growth factor,2
+apolipoprotein A-I,2
+apolipoprotein A1,2
+apolipoprotein E,2
+beta 3,2
+brain derived neurotrophic factor,2
+caspase-9,2
+catechol-O-methyltransferase,2
+doublecortin,2
+eIF2alpha,2
+epidermal growth factor receptor 2,2
+gamma-H2AX,2
+glutathione-S-transferase,2
+granulocyte-macrophage colony stimulating factor,2
+histone deacetylase 6,2
+insulin,2
+insulin-like growth factor-1,2
+interleukin (IL)-1beta,2
+interleukin 6,2
+interleukin-1 beta,2
+interleukin-18,2
+miR-132,2
+miR-146a,2
+myelin basic protein,2
+neprilysin,2
+nicotinic acetylcholine receptor,2
+nuclear factor E2-related factor 2,2
+nuclear factor erythroid 2-related factor 2,2
+nuclear factor erythroid 2-related factor-2,2
+p-38 MAPK,2
+p21,2
+p38 mitogen-activated protein kinase,2
+p62,2
+soluble epoxide hydrolase,2
+superoxide dismutase,2
+syndecan-2,2
+topoisomerase II,2
+tumor necrosis factor,2
+tyrosine kinase,2
+3-hydroxy 3-methylglutaryl co-enzyme A (HMG Co-A) reductase,1
+5-HT3,1
+ACE2,1
+AChR,1
+ADA,1
+AKT1,1
+ALT,1
+APOE2,1
+AR,1
+AST,1
+AT1R,1
+ATF-4,1
+ATF-6,1
+Acetylcholinesterase,1
+Adora3,1
+Agtr1b,1
+Agtr2,1
+Aldehyde dehydrogenase 2,1
+Apolipoprotein A-I,1
+Aqp4,1
+Atg5,1
+Atxn3,1
+BCL2,1
+BRCA,1
+Beclin-1,1
+BiP,1
+C-C chemokine receptor 5,1
+CAR,1
+CCL3,1
+CCL4,1
+CD31,1
+COX,1
+COX-II,1
+CRP,1
+CTR1,1
+CXCL-1,1
+CXCL1,1
+Caspase-3,1
+Cx3cr1,1
+Cyclooxygenase-2,1
+Cysteinyl Aspartate Protease-1,1
+DGKA,1
+DNMT1,1
+DPP-4,1
+DRP1,1
+ECE2,1
+EPHA4,1
+ERK2,1
+ETFA,1
+Egr-1,1
+Erbb4,1
+Estrogen Receptor,1
+FGF-2,1
+FGF2,1
+FIS1,1
+FOXO-1,1
+FOXP2,1
+GRO,1
+GRP-78,1
+GRP78,1
+GSH-Px,1
+Glial fibrillary acidic protein,1
+GluA1,1
+Glycogen Synthase Kinase-3 beta,1
+Glycogen synthase kinase-3beta,1
+Gria2,1
+HER 2,1
+HNE,1
+IBA1,1
+IFN-gamma,1
+IGF-IR,1
+IL6,1
+Il-1beta,1
+Interleukin-1 alpha,1
+Interleukin-1 beta,1
+Interleukin-1 receptor antagonist,1
+Interleukin-10,1
+Interleukin-1beta,1
+Interleukin-6,1
+JAM,1
+Junctional Adhesion Molecule,1
+KLF5,1
+Kcnb1,1
+LC3,1
+Lrrtm4,1
+MAP-2,1
+MBP,1
+MFN2,1
+MRP-1,1
+MYT1L.,1
+Mapkapk2,1
+MeCP2,1
+Miro-1,1
+NADPH oxidase 4,1
+NF-KB,1
+NF-L,1
+NF-M,1
+NLR Family Pyrin Domain Containing 3,1
+NOD-like receptor-3,1
+NOTCH1,1
+NOX4,1
+Na+/H+ exchanger,1
+NeuN,1
+NeuroD1,1
+Neurofilament light chain,1
+Nod-like receptor pyrin containing 3,1
+Nrg1,1
+Nrxn3,1
+Nuclear factor kappa B,1
+ORNT2,1
+Olig2,1
+Opalin,1
+P53,1
+P62,1
+PDE-4,1
+PERK,1
+PKCalpha,1
+PON-3,1
+PPFIBP2,1
+PRX-1,1
+Parvalbumin,1
+Pin1,1
+Pleiotrophin,1
+Postsynaptic density protein 95,1
+Progesterone Receptor,1
+RANTES,1
+RIPK1,1
+RIPK3,1
+RPS6KA1,1
+Receptor for Advanced Glycation Endproducts,1
+SGLT-2,1
+SRC,1
+STING,1
+Sig-1R.,1
+Sirtuin 1,1
+Sirtuin-1,1
+Sirtuin1,1
+Sox10,1
+Sox2,1
+TCF-1,1
+TLR-4,1
+TNF- alpha,1
+TNFAlpha,1
+TP-53,1
+TPI,1
+Tau,1
+Tnf,1
+Tol-like receptor 4,1
+Triose phosphate isomerase,1
+UBE2V1,1
+USP6NL,1
+VEGFR,1
+VLP1,1
+Visinin like protein 1,1
+Vitronectin,1
+Wnt-3a,1
+activating Transcription Factor 6,1
+adenosine deaminase,1
+adenosine monophosphate-activated protein kinase,1
+aldehyde dehydrogenase 2,1
+angiotensin II type 1 receptor,1
+angiotensin II type 2 receptor,1
+annexin V,1
+apolipoprotein,1
+apolipoprotein E 4,1
+apolipoprotein E epsilon4,1
+apolipoprotein E4,1
+apoptosis-associated speck-like protein,1
+aquaporin 4,1
+beclin-1,1
+beta-Catenin,1
+c-Fos,1
+c-jun N-terminal kinases,1
+cAMP response element binding protein,1
+cAMP response element-binding protein,1
+calmodulin-dependent protein kinase II,1
+calstabin2,1
+caspase-3/7,1
+caspases -3 and -9,1
+chimeric antigen receptor,1
+claudin-1,1
+colony stimulating factor 1 receptor,1
+colony stimulating factor-1 receptor,1
+colony-stimulating factor 1 receptor,1
+copper transporter-1,1
+cyclooxygenase (COX-2,1
+dihydrofolate reductase,1
+dynamin-1,1
+eIF-2alpha,1
+estrogen-receptor,1
+extracellular signal regulated kinase,1
+extracellular signal-regulated kinase 1/2,1
+extracellular-regulated kinase,1
+fractalkine receptor,1
+gasdermin-D,1
+glial fibrillary acid protein,1
+glutathione S-transferases,1
+glycogen synthase kinase 3beta,1
+glycogen synthase kinase-3 beta,1
+glycogen synthase kinase-3beta,1
+gp130,1
+granulocyte-macrophage colony-stimulating factor,1
+hemeoxygenase-1,1
+immunoglobulin heavy-chain binding protein,1
+inducible nitric oxide synthase,1
+interferon-gamma,1
+interleukin 1 beta,1
+interleukin 1beta,1
+interleukin 4,1
+interleukin-10,1
+interleukin-8,1
+interleukins 1 and 6,1
+ionized calcium-binding adaptor molecule 1,1
+kynurenine aminotransferase II,1
+miR-199a-,1
+miR-21-,1
+microtubule associated protein-2,1
+monoamine oxidase-A and B,1
+multidrug-resistant protein-1,1
+neurofilament light-chain,1
+neurokinin-1 receptor,1
+neuronal calcium sensor 1,1
+nicotinamide phosphoribosyl transferase,1
+nuclear factor kappa B,1
+nucleotide-binding oligomerization domain-like receptor family pyrin domain-containing 3,1
+nucleotide-binding oligomerization domain-like receptor protein 3,1
+oxytocin receptor,1
+p-38 mitogen-activated protein kinase,1
+parvalbumin,1
+peroxiredoxin 1,1
+peroxisome proliferator activated receptor (PPAR)-gamma,1
+peroxisome proliferator-activated receptor gamma coactivator 1-alpha,1
+phosphatidylinositol 3-kinase,1
+phosphodiesterase-4,1
+phosphoinositol-3-kinase,1
+postsynaptic density protein 95,1
+postsynaptic density-95,1
+protein kinase B,1
+protein kinase C alpha,1
+"regulated on activation, normal T cell expressed and secreted",1
+renin,1
+ryanodine receptor type 2,1
+s100b,1
+sigma-1 receptor,1
+sodium glucose co-transporter-2,1
+sodium-glucose co-transporter-2,1
+substance P,1
+synapsin-1,1
+terminal deoxynucleotidyl transferase,1
+toll-like receptor-4,1
+transglutaminase 2,1
+tropomyosin receptor kinase B,1
+tropomyosin-related kinase B,1
+tumour necrosis factor,1
+vGAT,1
+vGlut2,1
+vascular endothelial growth factor receptor 2,1
+wnt,1
+zonula occludens-1,1

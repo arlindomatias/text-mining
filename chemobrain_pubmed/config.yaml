@@ -1,0 +1,41 @@
+# ============================================================
+# Project configuration. The scripts in ../scripts/pubmed/ read this file from the project folder
+# (the folder Snakemake runs in), so another PubMed corpus only needs its own folder and config.
+# ============================================================
+
+dataset: chemobrain_pubmed
+title: "PubMed corpus on chemotherapy-related cognitive impairment (chemobrain)"
+
+# PubMed export in MEDLINE format (PubMed "Save > Format: PubMed", or ../scripts/pubmed/fetch_pubmed.py)
+input:
+  corpus: data/abstracts.txt
+
+# Publication periods compared over time: [first year, last year, label]
+periods:
+  - [0, 2015, "≤2015"]
+  - [2016, 2020, "2016–2020"]
+  - [2021, 9999, "2021–2026"]
+
+bibliometrics:
+  top_n: 20                 # rows in the "top" bar charts
+  network_authors: 50       # most productive authors in the collaboration network
+  network_terms: 50         # most frequent MeSH terms drawn in the co-occurrence network
+  theme_terms: 150          # MeSH terms clustered into themes (thematic map)
+  ca_min_articles: 15       # MeSH terms in >= this many articles enter the correspondence analysis
+  ca_clusters: 4
+
+topics:
+  n_topics: 8
+  n_words: 12
+  min_df: 5                 # terms in fewer articles are dropped
+  max_df: 0.5               # terms in more than this share of articles are dropped
+
+entities:
+  pubtator_batch: 100       # PMIDs per PubTator3 request
+
+string:
+  species: 9606             # human; rat and mouse genes are mapped to their human orthologs
+  score: 700                # combined score (700 = high confidence)
+  min_articles: 3           # genes cited in at least this many articles enter the network
+
+seed: 42

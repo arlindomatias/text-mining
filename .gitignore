@@ -1,5 +1,21 @@
-# PubTator3 responses downloaded by scripts/entities.py
+# ---- Snakemake state, logs and conda envs (regenerated) --
+.snakemake/
+/*/logs/
+
+# ---- Downloads cached by the pipeline (PubTator3, STRING) -
 cache/
 
+# ---- Python bytecode -------------------------------------
 __pycache__/
+*.pyc
+
+# ---- Secrets, OS and editor files ------------------------
 .env
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# ---- Claude Code notes ------------------------------------
+CLAUDE*
