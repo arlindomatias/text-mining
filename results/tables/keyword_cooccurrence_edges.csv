@@ -1,0 +1,879 @@
+source,target,weight,association
+Cisplatin,Antineoplastic Combined Chemotherapy Protocols,1,0.0005081300813008131
+Cisplatin,Cyclophosphamide,2,0.0012836970474967907
+Cisplatin,Antineoplastic Agents,29,0.0028179963074531143
+Cisplatin,"Dose-Response Relationship, Drug",3,0.004878048780487805
+Cisplatin,Neurons,7,0.006097560975609756
+Cisplatin,Neuroprotective Agents,9,0.0041417395306028535
+Cisplatin,Neurotoxicity Syndromes,3,0.004573170731707317
+Cisplatin,Apoptosis,4,0.0040650406504065045
+Cisplatin,Cognition Disorders,7,0.0011856368563685636
+Cisplatin,Hippocampus,13,0.0051140833988985055
+Cisplatin,Antioxidants,4,0.00336417157275021
+Cisplatin,Oxidative Stress,6,0.0019255455712451862
+Cisplatin,Signal Transduction,3,0.002523128679562658
+Cisplatin,"Behavior, Animal",3,0.0038510911424903724
+Cisplatin,Brain,8,0.0015363933166890724
+Cisplatin,Maze Learning,2,0.0023228803716608595
+Cisplatin,Mitochondria,7,0.00853658536585366
+Cisplatin,Cognition,7,0.0015956234328698426
+Cisplatin,Cognitive Dysfunction,16,0.0016535758577924762
+Cisplatin,Neoplasms,3,0.0005997600959616154
+Cisplatin,"Antibiotics, Antineoplastic",1,0.000594883997620464
+Cisplatin,Doxorubicin,3,0.0007317073170731707
+Cisplatin,Chemotherapy-Related Cognitive Impairment,17,0.0020226055919095776
+Cisplatin,Memory,1,0.0010162601626016261
+Cisplatin,Cancer Survivors,1,0.00043554006968641115
+Cisplatin,Spatial Memory,1,0.0016260162601626016
+Cisplatin,Inflammation,2,0.001951219512195122
+Cisplatin,Neurogenesis,1,0.0013550135501355014
+Cisplatin,Quality of Life,2,0.00045167118337850043
+Cisplatin,Fluorouracil,1,0.0010604453870625664
+Cisplatin,Methotrexate,2,0.0024390243902439024
+Cisplatin,Neuroinflammatory Diseases,2,0.0027100271002710027
+Cisplatin,Pilot Projects,1,0.0013550135501355014
+Cisplatin,Neuropsychological Tests,1,0.00031269543464665416
+Cisplatin,Risk Factors,1,0.0014347202295552368
+"Chemotherapy, Adjuvant",Antineoplastic Combined Chemotherapy Protocols,10,0.006944444444444444
+"Chemotherapy, Adjuvant",Breast Neoplasms,21,0.004242424242424243
+"Chemotherapy, Adjuvant",Cognition Disorders,12,0.002777777777777778
+"Chemotherapy, Adjuvant","Dose-Response Relationship, Drug",1,0.0022222222222222222
+"Chemotherapy, Adjuvant",Neuropsychological Tests,14,0.005982905982905983
+"Chemotherapy, Adjuvant",Quality of Life,11,0.0033950617283950617
+"Chemotherapy, Adjuvant",Depression,3,0.005263157894736842
+"Chemotherapy, Adjuvant",Fatigue,4,0.00784313725490196
+"Chemotherapy, Adjuvant",Randomized Controlled Trials as Topic,2,0.0044444444444444444
+"Chemotherapy, Adjuvant",Antineoplastic Agents,11,0.0014608233731739709
+"Chemotherapy, Adjuvant",Neoplasms,2,0.000546448087431694
+"Chemotherapy, Adjuvant",Brain,7,0.001837270341207349
+"Chemotherapy, Adjuvant",Cognition,8,0.0024922118380062306
+"Chemotherapy, Adjuvant",Oxidative Stress,1,0.0004385964912280702
+"Chemotherapy, Adjuvant",Survivors,4,0.0038095238095238095
+"Chemotherapy, Adjuvant",Memory Disorders,1,0.001388888888888889
+"Chemotherapy, Adjuvant",Fluorouracil,2,0.002898550724637681
+"Chemotherapy, Adjuvant",Pilot Projects,3,0.005555555555555556
+"Chemotherapy, Adjuvant",Neuroprotective Agents,1,0.0006289308176100629
+"Chemotherapy, Adjuvant",Neurotoxicity Syndromes,1,0.0020833333333333333
+"Chemotherapy, Adjuvant",Risk Factors,2,0.00392156862745098
+"Chemotherapy, Adjuvant",Self Report,2,0.0044444444444444444
+"Chemotherapy, Adjuvant",Magnetic Resonance Imaging,2,0.0015151515151515152
+"Chemotherapy, Adjuvant",Cognitive Dysfunction,9,0.001271186440677966
+"Chemotherapy, Adjuvant",Memory,1,0.001388888888888889
+"Chemotherapy, Adjuvant",Anxiety,3,0.005
+"Chemotherapy, Adjuvant",Cancer Survivors,1,0.0005952380952380953
+"Chemotherapy, Adjuvant",Executive Function,2,0.0030303030303030303
+"Chemotherapy, Adjuvant",Chemotherapy-Related Cognitive Impairment,5,0.0008130081300813008
+"Chemotherapy, Adjuvant",Paclitaxel,1,0.0020833333333333333
+Anxiety,Antineoplastic Agents,12,0.002390438247011952
+Anxiety,Brain,3,0.0011811023622047244
+Anxiety,Cognition,6,0.002803738317757009
+Anxiety,Cognition Disorders,4,0.001388888888888889
+Anxiety,Fatigue,7,0.020588235294117647
+Anxiety,Magnetic Resonance Imaging,3,0.003409090909090909
+Anxiety,Memory,3,0.00625
+Anxiety,Memory Disorders,1,0.0020833333333333333
+Anxiety,Neoplasms,3,0.0012295081967213116
+Anxiety,Neuropsychological Tests,3,0.0019230769230769232
+Anxiety,Quality of Life,7,0.0032407407407407406
+Anxiety,Breast Neoplasms,8,0.0024242424242424242
+Anxiety,Depression,9,0.02368421052631579
+Anxiety,Survivors,1,0.0014285714285714286
+Anxiety,Cognitive Dysfunction,12,0.002542372881355932
+Anxiety,Fluorouracil,2,0.004347826086956522
+Anxiety,Paclitaxel,2,0.00625
+Anxiety,Spatial Memory,3,0.01
+Anxiety,"Behavior, Animal",3,0.007894736842105263
+Anxiety,Cytokines,1,0.0017241379310344827
+Anxiety,Inflammation,1,0.002
+Anxiety,Cancer Survivors,1,0.0008928571428571428
+Anxiety,Self Report,2,0.006666666666666667
+Anxiety,"Antibiotics, Antineoplastic",1,0.0012195121951219512
+Anxiety,Chemotherapy-Related Cognitive Impairment,6,0.0014634146341463415
+Anxiety,Doxorubicin,1,0.0005
+Anxiety,Risk Factors,2,0.0058823529411764705
+Anxiety,Antineoplastic Combined Chemotherapy Protocols,1,0.0010416666666666667
+Anxiety,Signal Transduction,1,0.0017241379310344827
+Anxiety,Methotrexate,2,0.005
+Anxiety,Hippocampus,1,0.0008064516129032258
+Anxiety,Maze Learning,1,0.002380952380952381
+Apoptosis,Paclitaxel,1,0.0026041666666666665
+Apoptosis,Antineoplastic Agents,5,0.0008300132802124834
+Apoptosis,Cognition Disorders,2,0.0005787037037037037
+Apoptosis,"Dose-Response Relationship, Drug",2,0.005555555555555556
+Apoptosis,Hippocampus,10,0.006720430107526882
+Apoptosis,Maze Learning,2,0.003968253968253968
+Apoptosis,Signal Transduction,4,0.005747126436781609
+Apoptosis,Depression,1,0.0021929824561403508
+Apoptosis,Antioxidants,5,0.007183908045977011
+Apoptosis,Cognition,3,0.0011682242990654205
+Apoptosis,Cognitive Dysfunction,5,0.0008827683615819209
+Apoptosis,Mitochondria,4,0.008333333333333333
+Apoptosis,Neoplasms,2,0.0006830601092896175
+Apoptosis,Neurons,6,0.008928571428571428
+Apoptosis,Oxidative Stress,11,0.006030701754385965
+Apoptosis,"Antibiotics, Antineoplastic",5,0.00508130081300813
+Apoptosis,Doxorubicin,10,0.004166666666666667
+Apoptosis,Memory Disorders,1,0.001736111111111111
+Apoptosis,Neuroprotective Agents,10,0.007861635220125786
+Apoptosis,"Behavior, Animal",2,0.0043859649122807015
+Apoptosis,Inflammation,2,0.0033333333333333335
+Apoptosis,Neurotoxicity Syndromes,2,0.005208333333333333
+Apoptosis,Chemotherapy-Related Cognitive Impairment,10,0.0020325203252032522
+Apoptosis,Spatial Memory,1,0.002777777777777778
+Apoptosis,Neuroinflammatory Diseases,4,0.009259259259259259
+Apoptosis,Brain,2,0.0006561679790026247
+Apoptosis,Quality of Life,1,0.00038580246913580245
+Apoptosis,Cyclophosphamide,2,0.0021929824561403508
+Apoptosis,Neurogenesis,1,0.0023148148148148147
+Apoptosis,Breast Neoplasms,1,0.0002525252525252525
+Apoptosis,Methotrexate,1,0.0020833333333333333
+Cytokines,Cognition Disorders,7,0.0016762452107279694
+Cytokines,Antineoplastic Agents,12,0.0016485781013875532
+Cytokines,Inflammation,6,0.008275862068965517
+Cytokines,Neoplasms,6,0.0016958733747880158
+Cytokines,Oxidative Stress,4,0.0018148820326678765
+Cytokines,Risk Factors,1,0.002028397565922921
+Cytokines,Neurons,3,0.003694581280788177
+Cytokines,Survivors,1,0.0009852216748768472
+Cytokines,Antineoplastic Combined Chemotherapy Protocols,5,0.0035919540229885057
+Cytokines,Cyclophosphamide,4,0.003629764065335753
+Cytokines,Fluorouracil,1,0.0014992503748125937
+Cytokines,Methotrexate,2,0.0034482758620689655
+Cytokines,Brain,6,0.001629106706489275
+Cytokines,Quality of Life,2,0.0006385696040868455
+Cytokines,Breast Neoplasms,7,0.0014629049111807733
+Cytokines,Cognition,4,0.0012890750886239124
+Cytokines,Cognitive Dysfunction,18,0.002630040911747516
+Cytokines,Doxorubicin,6,0.0020689655172413794
+Cytokines,Drug-Related Side Effects and Adverse Reactions,2,0.0038314176245210726
+Cytokines,Antioxidants,3,0.0035671819262782403
+Cytokines,Maze Learning,2,0.003284072249589491
+Cytokines,Cancer Survivors,2,0.0012315270935960591
+Cytokines,Hippocampus,2,0.0011123470522803114
+Cytokines,Magnetic Resonance Imaging,2,0.001567398119122257
+Cytokines,"Behavior, Animal",2,0.003629764065335753
+Cytokines,"Antibiotics, Antineoplastic",2,0.001682085786375105
+Cytokines,Memory Disorders,2,0.0028735632183908046
+Cytokines,Chemotherapy-Related Cognitive Impairment,6,0.001009251471825063
+Cytokines,Neurogenesis,1,0.0019157088122605363
+Cytokines,Fatigue,1,0.002028397565922921
+Cytokines,Neuroprotective Agents,1,0.0006506180871828237
+Cytokines,Paclitaxel,1,0.0021551724137931034
+Cytokines,Neuroinflammatory Diseases,1,0.0019157088122605363
+Cytokines,Neuropsychological Tests,2,0.0008841732979664014
+Quality of Life,Antineoplastic Combined Chemotherapy Protocols,10,0.0019290123456790122
+Quality of Life,Breast Neoplasms,53,0.002974186307519641
+Quality of Life,Cognition Disorders,33,0.0021219135802469135
+Quality of Life,"Dose-Response Relationship, Drug",1,0.0006172839506172839
+Quality of Life,Neuropsychological Tests,20,0.0023741690408357074
+Quality of Life,Depression,7,0.00341130604288499
+Quality of Life,Fatigue,7,0.003812636165577342
+Quality of Life,Randomized Controlled Trials as Topic,8,0.0049382716049382715
+Quality of Life,Antineoplastic Agents,35,0.0012911317692194187
+Quality of Life,Brain,15,0.0010936132983377078
+Quality of Life,Cognition,29,0.0025095188646590515
+Quality of Life,Magnetic Resonance Imaging,6,0.0012626262626262627
+Quality of Life,Memory,7,0.002700617283950617
+Quality of Life,Memory Disorders,2,0.0007716049382716049
+Quality of Life,Neoplasms,32,0.0024286581663630845
+Quality of Life,Survivors,13,0.0034391534391534392
+Quality of Life,Self Report,9,0.005555555555555556
+Quality of Life,Cognitive Dysfunction,51,0.0020009416195856874
+Quality of Life,Risk Factors,3,0.0016339869281045752
+Quality of Life,Neuroprotective Agents,3,0.0005241090146750524
+Quality of Life,Neurotoxicity Syndromes,1,0.0005787037037037037
+Quality of Life,"Behavior, Animal",1,0.0004873294346978557
+Quality of Life,Cyclophosphamide,1,0.00024366471734892786
+Quality of Life,Hippocampus,5,0.0007467144563918758
+Quality of Life,Neurons,1,0.00033068783068783067
+Quality of Life,Pilot Projects,7,0.00360082304526749
+Quality of Life,Cancer Survivors,20,0.0033068783068783067
+Quality of Life,Oxidative Stress,3,0.0003654970760233918
+Quality of Life,"Antibiotics, Antineoplastic",1,0.00022583559168925022
+Quality of Life,Doxorubicin,3,0.0002777777777777778
+Quality of Life,Executive Function,4,0.0016835016835016834
+Quality of Life,Chemotherapy-Related Cognitive Impairment,36,0.0016260162601626016
+Quality of Life,Drug-Related Side Effects and Adverse Reactions,1,0.00051440329218107
+Quality of Life,Inflammation,4,0.0014814814814814814
+Quality of Life,Neurogenesis,3,0.0015432098765432098
+Quality of Life,Antioxidants,1,0.00031928480204342275
+Quality of Life,Signal Transduction,2,0.0006385696040868455
+Quality of Life,Neuroinflammatory Diseases,2,0.00102880658436214
+Quality of Life,Maze Learning,1,0.0004409171075837742
+Cognition,Antineoplastic Agents,47,0.0017500093085601519
+Cognition,Brain,23,0.0016925454411656487
+Cognition,Breast Neoplasms,47,0.002662135372415746
+Cognition,Oxidative Stress,4,0.0004918839153959665
+Cognition,Cognition Disorders,29,0.0018821391484942886
+Cognition,Fatigue,1,0.0005497526113249038
+Cognition,Magnetic Resonance Imaging,10,0.0021240441801189465
+Cognition,Memory,10,0.003894080996884735
+Cognition,Memory Disorders,4,0.001557632398753894
+Cognition,Neoplasms,22,0.001685307185537
+Cognition,Neuropsychological Tests,26,0.003115264797507788
+Cognition,Paclitaxel,3,0.0017523364485981308
+Cognition,Antineoplastic Combined Chemotherapy Protocols,11,0.002141744548286604
+Cognition,Self Report,7,0.004361370716510903
+Cognition,Cyclophosphamide,4,0.000983767830791933
+Cognition,Doxorubicin,12,0.0011214953271028037
+Cognition,Maze Learning,6,0.0026702269692923898
+Cognition,Fluorouracil,3,0.001219016659894352
+Cognition,Pilot Projects,7,0.0036344755970924196
+Cognition,Survivors,3,0.0008010680907877169
+Cognition,Cognitive Dysfunction,48,0.0019008395374623792
+Cognition,Executive Function,11,0.004672897196261682
+Cognition,Randomized Controlled Trials as Topic,7,0.004361370716510903
+Cognition,"Antibiotics, Antineoplastic",4,0.0009117848187827673
+Cognition,Depression,2,0.000983767830791933
+Cognition,Risk Factors,6,0.003298515667949423
+Cognition,Antioxidants,1,0.0003222687721559781
+Cognition,Mitochondria,4,0.001869158878504673
+Cognition,Neurons,3,0.0010013351134846463
+Cognition,Hippocampus,11,0.001658124811576726
+Cognition,Neurogenesis,4,0.0020768431983385254
+Cognition,Cancer Survivors,9,0.0015020026702269693
+Cognition,"Behavior, Animal",4,0.001967535661583866
+Cognition,Inflammation,2,0.0007476635514018691
+Cognition,Drug-Related Side Effects and Adverse Reactions,1,0.0005192107995846313
+Cognition,Chemotherapy-Related Cognitive Impairment,32,0.0014588557100524277
+Cognition,Spatial Memory,2,0.0012461059190031153
+Cognition,Neuroprotective Agents,2,0.00035267148651031563
+Cognition,Neuroinflammatory Diseases,3,0.001557632398753894
+Cognition,Methotrexate,1,0.00046728971962616824
+Neuropsychological Tests,Antineoplastic Combined Chemotherapy Protocols,13,0.003472222222222222
+Neuropsychological Tests,Breast Neoplasms,43,0.003341103341103341
+Neuropsychological Tests,Cognition Disorders,27,0.002403846153846154
+Neuropsychological Tests,"Dose-Response Relationship, Drug",2,0.0017094017094017094
+Neuropsychological Tests,Antineoplastic Agents,39,0.00199203187250996
+Neuropsychological Tests,Neoplasms,18,0.0018915510718789407
+Neuropsychological Tests,Randomized Controlled Trials as Topic,2,0.0017094017094017094
+Neuropsychological Tests,Neurotoxicity Syndromes,4,0.003205128205128205
+Neuropsychological Tests,Risk Factors,5,0.003770739064856712
+Neuropsychological Tests,Brain,16,0.0016151827175449223
+Neuropsychological Tests,Fatigue,3,0.0022624434389140274
+Neuropsychological Tests,Magnetic Resonance Imaging,11,0.003205128205128205
+Neuropsychological Tests,Memory,4,0.002136752136752137
+Neuropsychological Tests,Memory Disorders,3,0.0016025641025641025
+Neuropsychological Tests,Depression,3,0.0020242914979757085
+Neuropsychological Tests,Survivors,5,0.0018315018315018315
+Neuropsychological Tests,Self Report,5,0.004273504273504274
+Neuropsychological Tests,Drug-Related Side Effects and Adverse Reactions,2,0.0014245014245014246
+Neuropsychological Tests,Cyclophosphamide,2,0.0006747638326585695
+Neuropsychological Tests,Doxorubicin,2,0.0002564102564102564
+Neuropsychological Tests,Fluorouracil,2,0.0011148272017837235
+Neuropsychological Tests,Pilot Projects,6,0.004273504273504274
+Neuropsychological Tests,Cognitive Dysfunction,33,0.0017926988265971316
+Neuropsychological Tests,Neuroprotective Agents,1,0.00024189646831156264
+Neuropsychological Tests,Executive Function,9,0.005244755244755245
+Neuropsychological Tests,"Antibiotics, Antineoplastic",1,0.00031269543464665416
+Neuropsychological Tests,Spatial Memory,1,0.0008547008547008547
+Neuropsychological Tests,Cancer Survivors,5,0.0011446886446886447
+Neuropsychological Tests,Chemotherapy-Related Cognitive Impairment,24,0.00150093808630394
+Neuropsychological Tests,Methotrexate,1,0.000641025641025641
+Neuropsychological Tests,"Behavior, Animal",1,0.0006747638326585695
+Neuropsychological Tests,Hippocampus,2,0.00041356492969396195
+Neuropsychological Tests,Neuroinflammatory Diseases,1,0.0007122507122507123
+Magnetic Resonance Imaging,Antineoplastic Agents,17,0.0015392973560304237
+Magnetic Resonance Imaging,Brain,32,0.00572655690765927
+Magnetic Resonance Imaging,Cognition Disorders,11,0.001736111111111111
+Magnetic Resonance Imaging,Fatigue,2,0.00267379679144385
+Magnetic Resonance Imaging,Memory,1,0.000946969696969697
+Magnetic Resonance Imaging,Memory Disorders,1,0.000946969696969697
+Magnetic Resonance Imaging,Neoplasms,5,0.0009314456035767511
+Magnetic Resonance Imaging,Inflammation,4,0.0036363636363636364
+Magnetic Resonance Imaging,Oxidative Stress,1,0.0002990430622009569
+Magnetic Resonance Imaging,Breast Neoplasms,20,0.0027548209366391185
+Magnetic Resonance Imaging,Self Report,1,0.0015151515151515152
+Magnetic Resonance Imaging,"Antibiotics, Antineoplastic",2,0.0011086474501108647
+Magnetic Resonance Imaging,Antineoplastic Combined Chemotherapy Protocols,4,0.001893939393939394
+Magnetic Resonance Imaging,Cognitive Dysfunction,13,0.0012519260400616333
+Magnetic Resonance Imaging,Cyclophosphamide,2,0.0011961722488038277
+Magnetic Resonance Imaging,Doxorubicin,4,0.0009090909090909091
+Magnetic Resonance Imaging,Executive Function,4,0.004132231404958678
+Magnetic Resonance Imaging,Hippocampus,3,0.0010997067448680353
+Magnetic Resonance Imaging,Maze Learning,1,0.0010822510822510823
+Magnetic Resonance Imaging,Neurons,1,0.0008116883116883117
+Magnetic Resonance Imaging,Pilot Projects,4,0.005050505050505051
+Magnetic Resonance Imaging,Cancer Survivors,9,0.0036525974025974025
+Magnetic Resonance Imaging,"Behavior, Animal",2,0.0023923444976076554
+Magnetic Resonance Imaging,Survivors,1,0.0006493506493506494
+Magnetic Resonance Imaging,Chemotherapy-Related Cognitive Impairment,11,0.0012195121951219512
+Magnetic Resonance Imaging,Risk Factors,1,0.001336898395721925
+Magnetic Resonance Imaging,Spatial Memory,1,0.0015151515151515152
+Magnetic Resonance Imaging,Randomized Controlled Trials as Topic,1,0.0015151515151515152
+Magnetic Resonance Imaging,Methotrexate,1,0.0011363636363636363
+Chemotherapy-Related Cognitive Impairment,"Antibiotics, Antineoplastic",14,0.0016656751933372992
+Chemotherapy-Related Cognitive Impairment,Antioxidants,11,0.0018502943650126156
+Chemotherapy-Related Cognitive Impairment,Doxorubicin,41,0.002
+Chemotherapy-Related Cognitive Impairment,Hippocampus,25,0.001966955153422502
+Chemotherapy-Related Cognitive Impairment,Oxidative Stress,41,0.002631578947368421
+Chemotherapy-Related Cognitive Impairment,Signal Transduction,14,0.002354920100925147
+Chemotherapy-Related Cognitive Impairment,Spatial Memory,8,0.0026016260162601626
+Chemotherapy-Related Cognitive Impairment,"Behavior, Animal",6,0.0015404364569961489
+Chemotherapy-Related Cognitive Impairment,Brain,36,0.001382753985020165
+Chemotherapy-Related Cognitive Impairment,Risk Factors,9,0.002582496413199426
+Chemotherapy-Related Cognitive Impairment,Antineoplastic Agents,77,0.0014964532115440677
+Chemotherapy-Related Cognitive Impairment,Cognitive Dysfunction,88,0.0018189334435717238
+Chemotherapy-Related Cognitive Impairment,Drug-Related Side Effects and Adverse Reactions,1,0.00027100271002710027
+Chemotherapy-Related Cognitive Impairment,Inflammation,12,0.0023414634146341463
+Chemotherapy-Related Cognitive Impairment,Neurogenesis,5,0.0013550135501355014
+Chemotherapy-Related Cognitive Impairment,Mitochondria,10,0.0024390243902439024
+Chemotherapy-Related Cognitive Impairment,Neurons,10,0.0017421602787456446
+Chemotherapy-Related Cognitive Impairment,Neurotoxicity Syndromes,2,0.0006097560975609756
+Chemotherapy-Related Cognitive Impairment,Breast Neoplasms,57,0.0016851441241685144
+Chemotherapy-Related Cognitive Impairment,Fatigue,4,0.0011477761836441894
+Chemotherapy-Related Cognitive Impairment,Randomized Controlled Trials as Topic,9,0.002926829268292683
+Chemotherapy-Related Cognitive Impairment,Antineoplastic Combined Chemotherapy Protocols,10,0.0010162601626016261
+Chemotherapy-Related Cognitive Impairment,Executive Function,6,0.0013303769401330377
+Chemotherapy-Related Cognitive Impairment,Cognition Disorders,5,0.00016937669376693767
+Chemotherapy-Related Cognitive Impairment,Memory,4,0.0008130081300813008
+Chemotherapy-Related Cognitive Impairment,Cancer Survivors,23,0.0020034843205574914
+Chemotherapy-Related Cognitive Impairment,Survivors,4,0.0005574912891986063
+Chemotherapy-Related Cognitive Impairment,Neoplasms,28,0.0011195521791283487
+Chemotherapy-Related Cognitive Impairment,Maze Learning,5,0.0011614401858304297
+Chemotherapy-Related Cognitive Impairment,Neuroprotective Agents,28,0.002577082374597331
+Chemotherapy-Related Cognitive Impairment,Methotrexate,6,0.0014634146341463415
+Chemotherapy-Related Cognitive Impairment,Paclitaxel,6,0.001829268292682927
+Chemotherapy-Related Cognitive Impairment,Memory Disorders,2,0.0004065040650406504
+Chemotherapy-Related Cognitive Impairment,Neuroinflammatory Diseases,13,0.0035230352303523035
+Chemotherapy-Related Cognitive Impairment,Cyclophosphamide,10,0.0012836970474967907
+Chemotherapy-Related Cognitive Impairment,Pilot Projects,5,0.0013550135501355014
+Chemotherapy-Related Cognitive Impairment,Fluorouracil,5,0.0010604453870625664
+Chemotherapy-Related Cognitive Impairment,Self Report,2,0.0006504065040650406
+Chemotherapy-Related Cognitive Impairment,Depression,2,0.0005134788189987163
+Chemotherapy-Related Cognitive Impairment,"Dose-Response Relationship, Drug",1,0.0003252032520325203
+Survivors,Antineoplastic Agents,18,0.0020489470688673877
+Survivors,Breast Neoplasms,16,0.0027705627705627706
+Survivors,Cognition Disorders,17,0.003373015873015873
+Survivors,Depression,4,0.006015037593984963
+Survivors,Fatigue,2,0.0033613445378151263
+Survivors,Brain,5,0.0011248593925759281
+Survivors,Drug-Related Side Effects and Adverse Reactions,1,0.0015873015873015873
+Survivors,Neoplasms,13,0.003044496487119438
+Survivors,Risk Factors,3,0.005042016806722689
+Survivors,Neurons,1,0.0010204081632653062
+Survivors,Memory Disorders,2,0.002380952380952381
+Survivors,Cognitive Dysfunction,7,0.000847457627118644
+Survivors,Neuroprotective Agents,1,0.0005390835579514825
+Survivors,Neurotoxicity Syndromes,1,0.0017857142857142857
+Survivors,Self Report,3,0.005714285714285714
+Survivors,Executive Function,1,0.0012987012987012987
+Survivors,Pilot Projects,2,0.0031746031746031746
+Survivors,Memory,1,0.0011904761904761906
+Survivors,Antineoplastic Combined Chemotherapy Protocols,2,0.0011904761904761906
+Survivors,Cancer Survivors,6,0.003061224489795918
+Neoplasms,Antineoplastic Agents,64,0.002090000653125204
+Neoplasms,Cognition Disorders,42,0.0023907103825136613
+Neoplasms,Randomized Controlled Trials as Topic,4,0.002185792349726776
+Neoplasms,Neurotoxicity Syndromes,5,0.0025614754098360654
+Neoplasms,Risk Factors,5,0.0024108003857280617
+Neoplasms,Brain,18,0.0011617400283980895
+Neoplasms,Fatigue,2,0.0009643201542912247
+Neoplasms,Memory,5,0.0017076502732240437
+Neoplasms,Memory Disorders,1,0.00034153005464480874
+Neoplasms,Inflammation,2,0.0006557377049180328
+Neoplasms,Oxidative Stress,7,0.0007549611734253667
+Neoplasms,Drug-Related Side Effects and Adverse Reactions,6,0.00273224043715847
+Neoplasms,Antineoplastic Combined Chemotherapy Protocols,6,0.0010245901639344263
+Neoplasms,Antioxidants,3,0.0008479366873940079
+Neoplasms,Doxorubicin,4,0.0003278688524590164
+Neoplasms,Neurons,3,0.0008782201405152225
+Neoplasms,Breast Neoplasms,3,0.00014903129657228018
+Neoplasms,"Dose-Response Relationship, Drug",1,0.000546448087431694
+Neoplasms,Paclitaxel,1,0.0005122950819672131
+Neoplasms,Signal Transduction,3,0.0008479366873940079
+Neoplasms,Neuroprotective Agents,4,0.0006186204763377668
+Neoplasms,Self Report,6,0.003278688524590164
+Neoplasms,Executive Function,5,0.0018628912071535022
+Neoplasms,"Behavior, Animal",1,0.0004314063848144953
+Neoplasms,Cyclophosphamide,1,0.00021570319240724764
+Neoplasms,Hippocampus,2,0.00026441036488630354
+Neoplasms,Cognitive Dysfunction,53,0.0018407891080855793
+Neoplasms,Mitochondria,1,0.0004098360655737705
+Neoplasms,Cancer Survivors,19,0.0027810304449648712
+Neoplasms,"Antibiotics, Antineoplastic",2,0.00039984006397441024
+Neoplasms,Pilot Projects,3,0.001366120218579235
+Neoplasms,Methotrexate,2,0.000819672131147541
+Cognitive Dysfunction,Cognition Disorders,20,0.0005885122410546139
+Cognitive Dysfunction,Risk Factors,6,0.0014955134596211367
+Cognitive Dysfunction,Antineoplastic Combined Chemotherapy Protocols,16,0.0014124293785310734
+Cognitive Dysfunction,Brain,35,0.0011677565728012813
+Cognitive Dysfunction,Memory,10,0.0017655367231638418
+Cognitive Dysfunction,Memory Disorders,7,0.0012358757062146894
+Cognitive Dysfunction,Self Report,8,0.0022598870056497176
+Cognitive Dysfunction,Breast Neoplasms,64,0.0016435541859270673
+Cognitive Dysfunction,Antineoplastic Agents,92,0.00155310959551624
+Cognitive Dysfunction,Depression,7,0.0015611061552185548
+Cognitive Dysfunction,"Antibiotics, Antineoplastic",14,0.0014468788755684168
+Cognitive Dysfunction,Cyclophosphamide,16,0.001784121320249777
+Cognitive Dysfunction,Doxorubicin,38,0.0016101694915254237
+Cognitive Dysfunction,Executive Function,10,0.001926040061633282
+Cognitive Dysfunction,Randomized Controlled Trials as Topic,7,0.0019774011299435027
+Cognitive Dysfunction,Spatial Memory,6,0.001694915254237288
+Cognitive Dysfunction,Fatigue,5,0.0012462612163509472
+Cognitive Dysfunction,Fluorouracil,10,0.0018422991893883567
+Cognitive Dysfunction,Paclitaxel,7,0.001853813559322034
+Cognitive Dysfunction,Antioxidants,15,0.0021917007597895967
+Cognitive Dysfunction,Mitochondria,8,0.001694915254237288
+Cognitive Dysfunction,Neurons,10,0.001513317191283293
+Cognitive Dysfunction,Oxidative Stress,28,0.0015611061552185548
+Cognitive Dysfunction,Hippocampus,25,0.0017085839256424276
+Cognitive Dysfunction,Neurogenesis,6,0.0014124293785310734
+Cognitive Dysfunction,Drug-Related Side Effects and Adverse Reactions,5,0.0011770244821092278
+Cognitive Dysfunction,"Behavior, Animal",4,0.0008920606601248885
+Cognitive Dysfunction,Inflammation,11,0.001864406779661017
+Cognitive Dysfunction,Neuroprotective Agents,21,0.0016789254876878798
+Cognitive Dysfunction,Maze Learning,7,0.0014124293785310734
+Cognitive Dysfunction,Cancer Survivors,24,0.0018159806295399517
+Cognitive Dysfunction,Pilot Projects,8,0.0018832391713747645
+Cognitive Dysfunction,Methotrexate,11,0.0023305084745762713
+Cognitive Dysfunction,Neurotoxicity Syndromes,2,0.0005296610169491525
+Cognitive Dysfunction,"Dose-Response Relationship, Drug",5,0.0014124293785310734
+Cognitive Dysfunction,Neuroinflammatory Diseases,6,0.0014124293785310734
+Cognitive Dysfunction,Signal Transduction,11,0.0016072472238457044
+Neuroinflammatory Diseases,Hippocampus,8,0.007168458781362007
+Neuroinflammatory Diseases,Maze Learning,2,0.005291005291005291
+Neuroinflammatory Diseases,Neuroprotective Agents,6,0.006289308176100629
+Neuroinflammatory Diseases,Oxidative Stress,11,0.00804093567251462
+Neuroinflammatory Diseases,Doxorubicin,11,0.006111111111111111
+Neuroinflammatory Diseases,Mitochondria,1,0.002777777777777778
+Neuroinflammatory Diseases,Antineoplastic Agents,4,0.0008853474988933156
+Neuroinflammatory Diseases,Neurogenesis,1,0.0030864197530864196
+Neuroinflammatory Diseases,Antioxidants,2,0.0038314176245210726
+Neuroinflammatory Diseases,Signal Transduction,3,0.005747126436781609
+Neuroinflammatory Diseases,Fluorouracil,1,0.0024154589371980675
+Neuroinflammatory Diseases,Inflammation,1,0.0022222222222222222
+Neuroinflammatory Diseases,Neurons,1,0.001984126984126984
+Neuroinflammatory Diseases,"Antibiotics, Antineoplastic",3,0.0040650406504065045
+Neuroinflammatory Diseases,Breast Neoplasms,1,0.0003367003367003367
+Neuroinflammatory Diseases,Brain,2,0.0008748906386701663
+Neuroinflammatory Diseases,"Behavior, Animal",2,0.005847953216374269
+Neuroinflammatory Diseases,Risk Factors,1,0.0032679738562091504
+Depression,Antineoplastic Combined Chemotherapy Protocols,2,0.0021929824561403508
+Depression,Breast Neoplasms,11,0.0035087719298245615
+Depression,Cognition Disorders,6,0.0021929824561403508
+Depression,Fatigue,5,0.015479876160990712
+Depression,Randomized Controlled Trials as Topic,2,0.007017543859649123
+Depression,Antineoplastic Agents,9,0.001887188089746278
+Depression,"Behavior, Animal",2,0.00554016620498615
+Depression,Memory Disorders,1,0.0021929824561403508
+Depression,Spatial Memory,2,0.007017543859649123
+Depression,Memory,3,0.006578947368421052
+Depression,Fluorouracil,1,0.002288329519450801
+Depression,Paclitaxel,1,0.003289473684210526
+Depression,Brain,1,0.0004144218814753419
+Depression,Cancer Survivors,2,0.0018796992481203006
+Depression,Self Report,1,0.0035087719298245615
+Depression,Executive Function,1,0.0023923444976076554
+Depression,Risk Factors,1,0.0030959752321981426
+Cognition Disorders,Antineoplastic Combined Chemotherapy Protocols,18,0.0026041666666666665
+Cognition Disorders,Breast Neoplasms,41,0.0017255892255892255
+Cognition Disorders,"Dose-Response Relationship, Drug",3,0.001388888888888889
+Cognition Disorders,Fatigue,8,0.0032679738562091504
+Cognition Disorders,Randomized Controlled Trials as Topic,3,0.001388888888888889
+Cognition Disorders,Antineoplastic Agents,88,0.002434705621956618
+Cognition Disorders,Brain,35,0.0019138232720909887
+Cognition Disorders,Memory Disorders,5,0.0014467592592592592
+Cognition Disorders,Neurotoxicity Syndromes,4,0.001736111111111111
+Cognition Disorders,Risk Factors,6,0.0024509803921568627
+Cognition Disorders,Memory,6,0.001736111111111111
+Cognition Disorders,Pilot Projects,7,0.002700617283950617
+Cognition Disorders,Inflammation,3,0.0008333333333333334
+Cognition Disorders,Oxidative Stress,4,0.0003654970760233918
+Cognition Disorders,Paclitaxel,2,0.0008680555555555555
+Cognition Disorders,Self Report,6,0.002777777777777778
+Cognition Disorders,Drug-Related Side Effects and Adverse Reactions,10,0.0038580246913580245
+Cognition Disorders,Cyclophosphamide,7,0.0012792397660818713
+Cognition Disorders,Doxorubicin,9,0.000625
+Cognition Disorders,Neurons,5,0.001240079365079365
+Cognition Disorders,Fluorouracil,6,0.0018115942028985507
+Cognition Disorders,Hippocampus,8,0.0008960573476702509
+Cognition Disorders,Neurogenesis,3,0.0011574074074074073
+Cognition Disorders,Executive Function,5,0.0015782828282828283
+Cognition Disorders,Signal Transduction,4,0.0009578544061302681
+Cognition Disorders,Neuroprotective Agents,3,0.00039308176100628933
+Cognition Disorders,Methotrexate,5,0.001736111111111111
+Cognition Disorders,"Behavior, Animal",4,0.0014619883040935672
+Cognition Disorders,Antioxidants,1,0.00023946360153256704
+Cognition Disorders,"Antibiotics, Antineoplastic",4,0.0006775067750677507
+Cognition Disorders,Maze Learning,5,0.0016534391534391533
+Cognition Disorders,Spatial Memory,1,0.000462962962962963
+Cognition Disorders,Mitochondria,2,0.0006944444444444445
+Cognition Disorders,Cancer Survivors,4,0.000496031746031746
+Paclitaxel,"Dose-Response Relationship, Drug",2,0.008333333333333333
+Paclitaxel,Antineoplastic Agents,1,0.000249003984063745
+Paclitaxel,Fatigue,2,0.007352941176470588
+Paclitaxel,Fluorouracil,1,0.002717391304347826
+Paclitaxel,Memory,1,0.0026041666666666665
+Paclitaxel,Neuroprotective Agents,2,0.0023584905660377358
+Paclitaxel,Antineoplastic Combined Chemotherapy Protocols,3,0.00390625
+Paclitaxel,Hippocampus,2,0.0020161290322580645
+Paclitaxel,Breast Neoplasms,1,0.0003787878787878788
+Paclitaxel,Cancer Survivors,1,0.0011160714285714285
+Paclitaxel,Cyclophosphamide,2,0.003289473684210526
+Paclitaxel,Doxorubicin,3,0.001875
+Paclitaxel,Neurotoxicity Syndromes,1,0.00390625
+Paclitaxel,Antioxidants,1,0.0021551724137931034
+Paclitaxel,Memory Disorders,1,0.0026041666666666665
+Paclitaxel,Oxidative Stress,2,0.001644736842105263
+Paclitaxel,Signal Transduction,1,0.0021551724137931034
+Oxidative Stress,"Antibiotics, Antineoplastic",15,0.004813863928112966
+Oxidative Stress,Brain,21,0.002175714877745545
+Oxidative Stress,Doxorubicin,37,0.004868421052631579
+Oxidative Stress,Antineoplastic Agents,21,0.0011008597190186621
+Oxidative Stress,Breast Neoplasms,1,7.974481658692185e-05
+Oxidative Stress,Inflammation,13,0.006842105263157895
+Oxidative Stress,Risk Factors,1,0.0007739938080495357
+Oxidative Stress,Antioxidants,20,0.009074410163339383
+Oxidative Stress,Antineoplastic Combined Chemotherapy Protocols,1,0.00027412280701754384
+Oxidative Stress,Drug-Related Side Effects and Adverse Reactions,2,0.0014619883040935672
+Oxidative Stress,Hippocampus,18,0.0038200339558573855
+Oxidative Stress,Signal Transduction,14,0.006352087114337568
+Oxidative Stress,Mitochondria,10,0.006578947368421052
+Oxidative Stress,Neurons,8,0.0037593984962406013
+Oxidative Stress,"Behavior, Animal",5,0.0034626038781163434
+Oxidative Stress,Neuroprotective Agents,22,0.005461767626613704
+Oxidative Stress,Cancer Survivors,1,0.00023496240601503758
+Oxidative Stress,Memory,2,0.0010964912280701754
+Oxidative Stress,Executive Function,1,0.0005980861244019139
+Oxidative Stress,Memory Disorders,3,0.001644736842105263
+Oxidative Stress,Neurogenesis,5,0.003654970760233918
+Oxidative Stress,Spatial Memory,2,0.0017543859649122807
+Oxidative Stress,Maze Learning,5,0.003132832080200501
+Oxidative Stress,"Dose-Response Relationship, Drug",2,0.0017543859649122807
+Oxidative Stress,Methotrexate,2,0.0013157894736842105
+Oxidative Stress,Cyclophosphamide,8,0.002770083102493075
+Oxidative Stress,Fluorouracil,1,0.0005720823798627002
+Oxidative Stress,Neurotoxicity Syndromes,3,0.0024671052631578946
+Executive Function,Breast Neoplasms,10,0.0027548209366391185
+Executive Function,Memory Disorders,2,0.003787878787878788
+Executive Function,Antineoplastic Agents,9,0.0016298442593263311
+Executive Function,Memory,3,0.005681818181818182
+Executive Function,Pilot Projects,2,0.005050505050505051
+Executive Function,"Antibiotics, Antineoplastic",2,0.0022172949002217295
+Executive Function,Antineoplastic Combined Chemotherapy Protocols,3,0.002840909090909091
+Executive Function,Cyclophosphamide,1,0.0011961722488038277
+Executive Function,Doxorubicin,2,0.0009090909090909091
+Executive Function,Spatial Memory,1,0.0030303030303030303
+Executive Function,"Behavior, Animal",1,0.0023923444976076554
+Executive Function,Fluorouracil,1,0.001976284584980237
+Executive Function,Hippocampus,1,0.0007331378299120235
+Executive Function,Inflammation,1,0.0018181818181818182
+Executive Function,Neurogenesis,1,0.0025252525252525255
+Executive Function,Risk Factors,1,0.00267379679144385
+Executive Function,Cancer Survivors,6,0.00487012987012987
+Executive Function,Methotrexate,1,0.0022727272727272726
+Executive Function,Brain,1,0.00035790980672870435
+Executive Function,Randomized Controlled Trials as Topic,1,0.0030303030303030303
+"Antibiotics, Antineoplastic",Brain,11,0.0021125408104474747
+"Antibiotics, Antineoplastic",Doxorubicin,41,0.01
+"Antibiotics, Antineoplastic",Mitochondria,3,0.003658536585365854
+"Antibiotics, Antineoplastic",Antioxidants,3,0.002523128679562658
+"Antibiotics, Antineoplastic",Signal Transduction,6,0.005046257359125316
+"Antibiotics, Antineoplastic",Antineoplastic Agents,2,0.00019434457292780098
+"Antibiotics, Antineoplastic",Antineoplastic Combined Chemotherapy Protocols,1,0.0005081300813008131
+"Antibiotics, Antineoplastic",Breast Neoplasms,5,0.0007390983000739098
+"Antibiotics, Antineoplastic",Cyclophosphamide,4,0.0025673940949935813
+"Antibiotics, Antineoplastic",Memory Disorders,5,0.00508130081300813
+"Antibiotics, Antineoplastic",Neurons,3,0.002613240418118467
+"Antibiotics, Antineoplastic",Neuroprotective Agents,9,0.0041417395306028535
+"Antibiotics, Antineoplastic",Hippocampus,9,0.0035405192761605035
+"Antibiotics, Antineoplastic",Maze Learning,3,0.003484320557491289
+"Antibiotics, Antineoplastic","Dose-Response Relationship, Drug",2,0.0032520325203252032
+"Antibiotics, Antineoplastic",Neurotoxicity Syndromes,2,0.003048780487804878
+"Antibiotics, Antineoplastic","Behavior, Animal",6,0.007702182284980745
+"Antibiotics, Antineoplastic",Spatial Memory,5,0.008130081300813009
+"Antibiotics, Antineoplastic",Inflammation,3,0.002926829268292683
+"Antibiotics, Antineoplastic",Risk Factors,2,0.0028694404591104736
+"Antibiotics, Antineoplastic",Neurogenesis,2,0.0027100271002710027
+"Antibiotics, Antineoplastic",Memory,2,0.0020325203252032522
+"Antibiotics, Antineoplastic",Drug-Related Side Effects and Adverse Reactions,1,0.0013550135501355014
+Methotrexate,Antineoplastic Combined Chemotherapy Protocols,2,0.0020833333333333333
+Methotrexate,Cyclophosphamide,2,0.002631578947368421
+Methotrexate,Fluorouracil,4,0.008695652173913044
+Methotrexate,Inflammation,1,0.002
+Methotrexate,Brain,3,0.0011811023622047244
+Methotrexate,Drug-Related Side Effects and Adverse Reactions,1,0.002777777777777778
+Methotrexate,Neurogenesis,1,0.002777777777777778
+Methotrexate,Neurons,3,0.005357142857142857
+Methotrexate,Signal Transduction,1,0.0017241379310344827
+Methotrexate,Cancer Survivors,1,0.0008928571428571428
+Methotrexate,Antineoplastic Agents,6,0.001195219123505976
+Methotrexate,"Dose-Response Relationship, Drug",1,0.0033333333333333335
+Methotrexate,Antioxidants,1,0.0017241379310344827
+Methotrexate,Hippocampus,5,0.004032258064516129
+Methotrexate,Maze Learning,3,0.007142857142857143
+Methotrexate,Neuroprotective Agents,1,0.0009433962264150943
+Methotrexate,Neurotoxicity Syndromes,2,0.00625
+Methotrexate,Spatial Memory,2,0.006666666666666667
+Methotrexate,"Behavior, Animal",1,0.002631578947368421
+"Behavior, Animal",Maze Learning,2,0.005012531328320802
+"Behavior, Animal",Memory,2,0.0043859649122807015
+"Behavior, Animal",Memory Disorders,4,0.008771929824561403
+"Behavior, Animal",Cyclophosphamide,4,0.00554016620498615
+"Behavior, Animal",Hippocampus,5,0.004244482173174873
+"Behavior, Animal",Neurons,1,0.0018796992481203006
+"Behavior, Animal",Antineoplastic Agents,6,0.0012581253931641854
+"Behavior, Animal",Spatial Memory,5,0.017543859649122806
+"Behavior, Animal",Brain,6,0.0024865312888520514
+"Behavior, Animal",Antineoplastic Combined Chemotherapy Protocols,1,0.0010964912280701754
+"Behavior, Animal",Antioxidants,1,0.0018148820326678765
+"Behavior, Animal",Doxorubicin,8,0.004210526315789474
+"Behavior, Animal",Inflammation,4,0.008421052631578947
+"Behavior, Animal",Neuroprotective Agents,5,0.004965243296921549
+"Behavior, Animal",Fluorouracil,2,0.004576659038901602
+"Behavior, Animal",Risk Factors,2,0.006191950464396285
+"Behavior, Animal",Signal Transduction,3,0.0054446460980036296
+"Behavior, Animal",Mitochondria,1,0.002631578947368421
+Antineoplastic Combined Chemotherapy Protocols,Cyclophosphamide,12,0.006578947368421052
+Antineoplastic Combined Chemotherapy Protocols,Breast Neoplasms,22,0.002777777777777778
+Antineoplastic Combined Chemotherapy Protocols,"Dose-Response Relationship, Drug",2,0.002777777777777778
+Antineoplastic Combined Chemotherapy Protocols,Fatigue,3,0.003676470588235294
+Antineoplastic Combined Chemotherapy Protocols,Randomized Controlled Trials as Topic,1,0.001388888888888889
+Antineoplastic Combined Chemotherapy Protocols,Self Report,3,0.004166666666666667
+Antineoplastic Combined Chemotherapy Protocols,Antioxidants,2,0.0014367816091954023
+Antineoplastic Combined Chemotherapy Protocols,Doxorubicin,7,0.0014583333333333334
+Antineoplastic Combined Chemotherapy Protocols,Antineoplastic Agents,8,0.0006640106241699867
+Antineoplastic Combined Chemotherapy Protocols,Neurotoxicity Syndromes,3,0.00390625
+Antineoplastic Combined Chemotherapy Protocols,Hippocampus,2,0.0006720430107526882
+Antineoplastic Combined Chemotherapy Protocols,Neurogenesis,2,0.0023148148148148147
+Antineoplastic Combined Chemotherapy Protocols,Fluorouracil,7,0.006340579710144928
+Antineoplastic Combined Chemotherapy Protocols,Pilot Projects,2,0.0023148148148148147
+Antineoplastic Combined Chemotherapy Protocols,Brain,5,0.0008202099737532808
+Antineoplastic Combined Chemotherapy Protocols,Memory,3,0.0026041666666666665
+Antineoplastic Combined Chemotherapy Protocols,Memory Disorders,1,0.0008680555555555555
+Antineoplastic Combined Chemotherapy Protocols,Inflammation,3,0.0025
+Antineoplastic Combined Chemotherapy Protocols,Spatial Memory,2,0.002777777777777778
+Antineoplastic Combined Chemotherapy Protocols,Drug-Related Side Effects and Adverse Reactions,2,0.0023148148148148147
+Antineoplastic Combined Chemotherapy Protocols,Neuroprotective Agents,2,0.0007861635220125787
+Antineoplastic Combined Chemotherapy Protocols,Cancer Survivors,3,0.0011160714285714285
+Antineoplastic Combined Chemotherapy Protocols,Signal Transduction,1,0.0007183908045977011
+Fatigue,Breast Neoplasms,10,0.0035650623885918
+Fatigue,Randomized Controlled Trials as Topic,2,0.00784313725490196
+Fatigue,Antineoplastic Agents,8,0.0018748535270681978
+Fatigue,Brain,2,0.0009263547938860583
+Fatigue,Memory,2,0.004901960784313725
+Fatigue,Memory Disorders,1,0.0024509803921568627
+Fatigue,Self Report,1,0.00392156862745098
+Fatigue,Cyclophosphamide,1,0.0015479876160990713
+Fatigue,Doxorubicin,1,0.000588235294117647
+Fatigue,Fluorouracil,1,0.0025575447570332483
+Fatigue,Inflammation,2,0.004705882352941176
+Fatigue,Risk Factors,1,0.0034602076124567475
+Drug-Related Side Effects and Adverse Reactions,Antineoplastic Agents,11,0.002434705621956618
+Drug-Related Side Effects and Adverse Reactions,Risk Factors,1,0.0032679738562091504
+Drug-Related Side Effects and Adverse Reactions,Neuroprotective Agents,2,0.0020964360587002098
+Drug-Related Side Effects and Adverse Reactions,Brain,5,0.0021872265966754157
+Drug-Related Side Effects and Adverse Reactions,Memory,1,0.0023148148148148147
+Drug-Related Side Effects and Adverse Reactions,Neurogenesis,3,0.009259259259259259
+Drug-Related Side Effects and Adverse Reactions,Breast Neoplasms,2,0.0006734006734006734
+Drug-Related Side Effects and Adverse Reactions,Cyclophosphamide,2,0.0029239766081871343
+Drug-Related Side Effects and Adverse Reactions,Fluorouracil,1,0.0024154589371980675
+Drug-Related Side Effects and Adverse Reactions,Neurons,1,0.001984126984126984
+Drug-Related Side Effects and Adverse Reactions,Inflammation,1,0.0022222222222222222
+Drug-Related Side Effects and Adverse Reactions,Doxorubicin,1,0.0005555555555555556
+Memory,Antineoplastic Agents,10,0.0016600265604249668
+Memory,Brain,6,0.001968503937007874
+Memory,Memory Disorders,3,0.005208333333333333
+Memory,Maze Learning,4,0.007936507936507936
+Memory,Breast Neoplasms,8,0.00202020202020202
+Memory,Cyclophosphamide,2,0.0021929824561403508
+Memory,Doxorubicin,5,0.0020833333333333333
+Memory,Hippocampus,4,0.002688172043010753
+Memory,Neurogenesis,2,0.004629629629629629
+Memory,Neurons,2,0.002976190476190476
+Memory,Self Report,2,0.005555555555555556
+Memory,Neuroprotective Agents,2,0.0015723270440251573
+Memory,Fluorouracil,1,0.0018115942028985507
+Memory,Spatial Memory,1,0.002777777777777778
+Memory,Cancer Survivors,3,0.002232142857142857
+Memory,Risk Factors,1,0.0024509803921568627
+Memory,Mitochondria,1,0.0020833333333333333
+Memory,Signal Transduction,1,0.0014367816091954023
+Spatial Memory,Antineoplastic Agents,5,0.0013280212483399733
+Spatial Memory,Memory Disorders,4,0.011111111111111112
+Spatial Memory,Cyclophosphamide,4,0.007017543859649123
+Spatial Memory,Doxorubicin,7,0.004666666666666667
+Spatial Memory,Antioxidants,1,0.0022988505747126436
+Spatial Memory,Hippocampus,4,0.004301075268817204
+Spatial Memory,Signal Transduction,1,0.0022988505747126436
+Spatial Memory,Brain,1,0.0005249343832020997
+Spatial Memory,Risk Factors,1,0.00392156862745098
+Spatial Memory,Maze Learning,3,0.009523809523809525
+Spatial Memory,Neurons,1,0.002380952380952381
+Spatial Memory,Breast Neoplasms,1,0.00040404040404040404
+Spatial Memory,Fluorouracil,2,0.005797101449275362
+Spatial Memory,Neurogenesis,1,0.003703703703703704
+Randomized Controlled Trials as Topic,Breast Neoplasms,11,0.0044444444444444444
+Randomized Controlled Trials as Topic,Antineoplastic Agents,9,0.002390438247011952
+Randomized Controlled Trials as Topic,Self Report,2,0.008888888888888889
+Randomized Controlled Trials as Topic,Inflammation,1,0.0026666666666666666
+Randomized Controlled Trials as Topic,Cancer Survivors,2,0.002380952380952381
+Randomized Controlled Trials as Topic,Pilot Projects,1,0.003703703703703704
+Maze Learning,Memory Disorders,5,0.00992063492063492
+Maze Learning,Antineoplastic Agents,9,0.001707455890722823
+Maze Learning,Cyclophosphamide,5,0.006265664160401002
+Maze Learning,Doxorubicin,7,0.0033333333333333335
+Maze Learning,Signal Transduction,1,0.0016420361247947454
+Maze Learning,Brain,2,0.0007499062617172854
+Maze Learning,Mitochondria,2,0.004761904761904762
+Maze Learning,Neurons,3,0.00510204081632653
+Maze Learning,Neuroprotective Agents,7,0.006289308176100629
+Maze Learning,Hippocampus,10,0.007680491551459293
+Maze Learning,Antioxidants,2,0.003284072249589491
+Maze Learning,Fluorouracil,2,0.004140786749482402
+Maze Learning,Neurogenesis,1,0.0026455026455026454
+Maze Learning,Neurotoxicity Syndromes,1,0.002976190476190476
+Pilot Projects,Antineoplastic Agents,7,0.0015493581230633024
+Pilot Projects,Fluorouracil,1,0.0024154589371980675
+Pilot Projects,Breast Neoplasms,6,0.00202020202020202
+Pilot Projects,Brain,2,0.0008748906386701663
+Pilot Projects,Cancer Survivors,5,0.00496031746031746
+Pilot Projects,Self Report,1,0.003703703703703704
+"Dose-Response Relationship, Drug",Breast Neoplasms,2,0.0008080808080808081
+"Dose-Response Relationship, Drug",Antineoplastic Agents,5,0.0013280212483399733
+"Dose-Response Relationship, Drug",Neurons,2,0.004761904761904762
+"Dose-Response Relationship, Drug",Neuroprotective Agents,4,0.005031446540880503
+"Dose-Response Relationship, Drug",Neurotoxicity Syndromes,2,0.008333333333333333
+"Dose-Response Relationship, Drug",Hippocampus,3,0.0032258064516129032
+"Dose-Response Relationship, Drug",Brain,3,0.0015748031496062992
+"Dose-Response Relationship, Drug",Cyclophosphamide,3,0.005263157894736842
+"Dose-Response Relationship, Drug",Fluorouracil,3,0.008695652173913044
+"Dose-Response Relationship, Drug",Doxorubicin,3,0.002
+"Dose-Response Relationship, Drug",Antioxidants,1,0.0022988505747126436
+"Dose-Response Relationship, Drug",Memory Disorders,1,0.002777777777777778
+"Dose-Response Relationship, Drug",Signal Transduction,1,0.0022988505747126436
+"Dose-Response Relationship, Drug",Mitochondria,1,0.0033333333333333335
+Self Report,Breast Neoplasms,9,0.0036363636363636364
+Self Report,Brain,2,0.0010498687664041995
+Self Report,Memory Disorders,1,0.002777777777777778
+Self Report,Antineoplastic Agents,5,0.0013280212483399733
+Self Report,Neuroprotective Agents,1,0.0012578616352201257
+Self Report,Neurotoxicity Syndromes,1,0.004166666666666667
+Self Report,Risk Factors,1,0.00392156862745098
+Self Report,Cancer Survivors,3,0.0035714285714285713
+Self Report,Signal Transduction,2,0.004597701149425287
+Cyclophosphamide,Antineoplastic Agents,9,0.000943594044873139
+Cyclophosphamide,Breast Neoplasms,7,0.0011164274322169058
+Cyclophosphamide,Doxorubicin,25,0.006578947368421052
+Cyclophosphamide,Fluorouracil,10,0.011441647597254004
+Cyclophosphamide,Hippocampus,7,0.0029711375212224107
+Cyclophosphamide,Neurogenesis,2,0.0029239766081871343
+Cyclophosphamide,Neurons,5,0.004699248120300752
+Cyclophosphamide,Inflammation,3,0.003157894736842105
+Cyclophosphamide,Memory Disorders,5,0.005482456140350877
+Cyclophosphamide,Neurotoxicity Syndromes,2,0.003289473684210526
+Cyclophosphamide,Neuroprotective Agents,8,0.003972194637537239
+Cyclophosphamide,Brain,2,0.0004144218814753419
+Cyclophosphamide,Cancer Survivors,1,0.00046992481203007516
+Cyclophosphamide,Antioxidants,5,0.004537205081669692
+Cyclophosphamide,Mitochondria,2,0.002631578947368421
+Cyclophosphamide,Signal Transduction,4,0.003629764065335753
+Antioxidants,Brain,4,0.0010860711376595167
+Antioxidants,Doxorubicin,12,0.004137931034482759
+Antioxidants,Hippocampus,7,0.00389321468298109
+Antioxidants,Signal Transduction,7,0.008323424494649227
+Antioxidants,Antineoplastic Agents,6,0.0008242890506937766
+Antioxidants,Mitochondria,2,0.0034482758620689655
+Antioxidants,Neurons,1,0.0012315270935960591
+Antioxidants,Inflammation,3,0.004137931034482759
+Antioxidants,Neuroprotective Agents,10,0.006506180871828237
+Antioxidants,Fluorouracil,2,0.0029985007496251873
+Antioxidants,Breast Neoplasms,3,0.0006269592476489029
+Antioxidants,Cancer Survivors,1,0.0006157635467980296
+Antioxidants,Memory Disorders,1,0.0014367816091954023
+Inflammation,Antineoplastic Agents,7,0.0011155378486055777
+Inflammation,Risk Factors,1,0.002352941176470588
+Inflammation,Fluorouracil,2,0.0034782608695652175
+Inflammation,Brain,5,0.0015748031496062992
+Inflammation,Doxorubicin,8,0.0032
+Inflammation,Hippocampus,6,0.003870967741935484
+Inflammation,Neuroprotective Agents,5,0.0037735849056603774
+Inflammation,Memory Disorders,3,0.005
+Inflammation,Neurogenesis,3,0.006666666666666667
+Inflammation,Breast Neoplasms,6,0.0014545454545454545
+Inflammation,Mitochondria,2,0.004
+Inflammation,Signal Transduction,2,0.002758620689655172
+Inflammation,Neurons,2,0.002857142857142857
+Inflammation,Cancer Survivors,1,0.0007142857142857143
+Neurons,Fluorouracil,3,0.004658385093167702
+Neurons,Hippocampus,10,0.00576036866359447
+Neurons,Antineoplastic Agents,10,0.0014228799089356858
+Neurons,Breast Neoplasms,1,0.00021645021645021645
+Neurons,Doxorubicin,9,0.0032142857142857142
+Neurons,Neurogenesis,3,0.005952380952380952
+Neurons,Neuroprotective Agents,7,0.0047169811320754715
+Neurons,Neurotoxicity Syndromes,3,0.006696428571428571
+Neurons,Brain,5,0.00140607424071991
+Neurons,Mitochondria,6,0.010714285714285714
+Neurons,Memory Disorders,1,0.001488095238095238
+Neurons,Signal Transduction,1,0.0012315270935960591
+Hippocampus,Fluorouracil,4,0.002805049088359046
+Hippocampus,Antineoplastic Agents,18,0.0011566636679090092
+Hippocampus,Neurogenesis,13,0.011648745519713262
+Hippocampus,Breast Neoplasms,5,0.0004887585532746823
+Hippocampus,Doxorubicin,23,0.003709677419354839
+Hippocampus,Signal Transduction,6,0.0033370411568409346
+Hippocampus,Brain,5,0.00063500127000254
+Hippocampus,Neuroprotective Agents,17,0.005173463177115033
+Hippocampus,Mitochondria,8,0.0064516129032258064
+Hippocampus,Neurotoxicity Syndromes,2,0.0020161290322580645
+Hippocampus,Memory Disorders,2,0.0013440860215053765
+Hippocampus,Risk Factors,1,0.0009487666034155598
+Cancer Survivors,Breast Neoplasms,27,0.002922077922077922
+Cancer Survivors,Antineoplastic Agents,23,0.0016363118952760387
+Cancer Survivors,Brain,12,0.001687289088863892
+Cancer Survivors,Memory Disorders,2,0.001488095238095238
+Cancer Survivors,Doxorubicin,1,0.00017857142857142857
+Cancer Survivors,Neurotoxicity Syndromes,2,0.002232142857142857
+Brain,Doxorubicin,19,0.0014960629921259843
+Brain,Antineoplastic Agents,55,0.0017253819368196505
+Brain,Breast Neoplasms,29,0.0013839179193509902
+Brain,Memory Disorders,4,0.0013123359580052493
+Brain,Neurotoxicity Syndromes,2,0.000984251968503937
+Brain,Signal Transduction,5,0.0013575889220743959
+Brain,Neurogenesis,5,0.0021872265966754157
+Brain,Neuroprotective Agents,9,0.0013370970138166691
+Brain,Mitochondria,6,0.002362204724409449
+Brain,Fluorouracil,2,0.0006846970215679561
+Brain,Risk Factors,1,0.0004631773969430292
+Mitochondria,Doxorubicin,8,0.004
+Mitochondria,Antineoplastic Agents,6,0.001195219123505976
+Mitochondria,Neuroprotective Agents,6,0.005660377358490566
+Mitochondria,Neurotoxicity Syndromes,1,0.003125
+Mitochondria,Neurogenesis,1,0.002777777777777778
+Mitochondria,Signal Transduction,4,0.006896551724137931
+Neurotoxicity Syndromes,Antineoplastic Agents,8,0.00199203187250996
+Neurotoxicity Syndromes,Risk Factors,2,0.007352941176470588
+Neurotoxicity Syndromes,Breast Neoplasms,2,0.0007575757575757576
+Neurotoxicity Syndromes,Neuroprotective Agents,3,0.003537735849056604
+Neurotoxicity Syndromes,Fluorouracil,1,0.002717391304347826
+Neurotoxicity Syndromes,Doxorubicin,4,0.0025
+Neuroprotective Agents,Antineoplastic Agents,15,0.0011275652108546945
+Neuroprotective Agents,Neurogenesis,2,0.0020964360587002098
+Neuroprotective Agents,Risk Factors,1,0.0011098779134295228
+Neuroprotective Agents,Fluorouracil,5,0.004101722723543888
+Neuroprotective Agents,Doxorubicin,17,0.0032075471698113206
+Neuroprotective Agents,Memory Disorders,1,0.0007861635220125787
+Neuroprotective Agents,Signal Transduction,9,0.005855562784645413
+Neuroprotective Agents,Breast Neoplasms,2,0.00022870211549456832
+Antineoplastic Agents,Breast Neoplasms,74,0.001786792225039237
+Antineoplastic Agents,Memory Disorders,9,0.00149402390438247
+Antineoplastic Agents,Risk Factors,11,0.002577923599718772
+Antineoplastic Agents,Doxorubicin,14,0.0005577689243027889
+Antineoplastic Agents,Fluorouracil,8,0.0013857613026156245
+Antineoplastic Agents,Neurogenesis,10,0.002213368747233289
+Antineoplastic Agents,Signal Transduction,5,0.0006869075422448139
+Breast Neoplasms,Doxorubicin,10,0.0006060606060606061
+Breast Neoplasms,Memory Disorders,5,0.0012626262626262627
+Breast Neoplasms,Neurogenesis,2,0.0006734006734006734
+Breast Neoplasms,Fluorouracil,1,0.00026350461133069827
+Breast Neoplasms,Risk Factors,5,0.0017825311942959
+Breast Neoplasms,Signal Transduction,3,0.0006269592476489029
+Doxorubicin,Fluorouracil,4,0.0017391304347826088
+Doxorubicin,Signal Transduction,14,0.004827586206896552
+Doxorubicin,Neurogenesis,5,0.002777777777777778
+Doxorubicin,Memory Disorders,9,0.00375
+Doxorubicin,Risk Factors,2,0.001176470588235294
+Neurogenesis,Memory Disorders,2,0.004629629629629629
+Memory Disorders,Signal Transduction,1,0.0014367816091954023

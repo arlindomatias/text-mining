@@ -1,0 +1,22 @@
+identifier,name,n_mentions,n_articles,mentions_found
+tmVar:c|SUB|A|2|A;HGVS:c.2A>A;VariantGroup:0;CorrespondingGene:135;CorrespondingSpecies:9606,c.2A>A,5,2,A2A
+tmVar:rs165599;VariantGroup:0;CorrespondingGene:1312;RS#:165599;CorrespondingSpecies:9606,rs165599,4,2,rs165599
+tmVar:rs3107669;VariantGroup:0;CorrespondingGene:2932;RS#:3107669;CorrespondingSpecies:9606,rs3107669,7,1,rs3107669
+tmVar:rs671;VariantGroup:0;CorrespondingGene:217;RS#:671;CorrespondingSpecies:9606,rs671,5,1,rs671
+tmVar:rs737865;VariantGroup:2;CorrespondingGene:1312;RS#:737865;CorrespondingSpecies:9606,rs737865,4,1,rs737865
+tmVar:rs737865;VariantGroup:1;CorrespondingGene:1312;RS#:737865;CorrespondingSpecies:9606,rs737865,3,1,rs737865
+tmVar:c|SUB|A|2|A;HGVS:c.2A>A;VariantGroup:0;OriginalGene:11540;CorrespondingGene:135;CorrespondingSpecies:10090,c.2A>A,2,1,A2A
+tmVar:c|SUB|A|3|A;HGVS:c.3A>A;VariantGroup:0;OriginalGene:14149;CorrespondingGene:2232;CorrespondingSpecies:10090,c.3A>A,2,1,A3 adenosine
+tmVar:c|SUB|C||C;VariantGroup:0;CorrespondingGene:2932;RS#:3107669;CorrespondingSpecies:9606,rs3107669,2,1,C/C
+tmVar:rs4648328;VariantGroup:1;CorrespondingGene:217;RS#:4648328;CorrespondingSpecies:9606,rs4648328,2,1,rs4648328
+tmVar:rs4767944;VariantGroup:3;CorrespondingGene:217;RS#:4767944;CorrespondingSpecies:9606,rs4767944,2,1,rs4767944
+tmVar:rs886205;VariantGroup:2;CorrespondingGene:217;RS#:886205;CorrespondingSpecies:9606,rs886205,2,1,rs886205
+tmVar:c|SUB|A||G;VariantGroup:3;CorrespondingGene:1312;CorrespondingSpecies:9606,#1312#,1,1,A/G
+tmVar:p|SUB|S|2808|A;HGVS:p.S2808A;VariantGroup:0;OriginalGene:20191;CorrespondingGene:6262;CorrespondingSpecies:10090,p.S2808A,1,1,S2808A
+tmVar:rs1154597;VariantGroup:2;CorrespondingGene:2932;RS#:1154597;CorrespondingSpecies:9606,rs1154597,1,1,rs1154597
+tmVar:rs334543;VariantGroup:3;RS#:334543,rs334543,1,1,rs334543
+tmVar:rs334558;VariantGroup:1;CorrespondingGene:2932;RS#:334558;CorrespondingSpecies:9606,rs334558,1,1,rs334558
+tmVar:rs3755557;VariantGroup:4;CorrespondingGene:2932;RS#:3755557;CorrespondingSpecies:9606,rs3755557,1,1,rs3755557
+tmVar:rs4680;VariantGroup:1;CorrespondingGene:1312;RS#:4680;CorrespondingSpecies:9606,rs4680,1,1,rs4680
+tmVar:rs4680;VariantGroup:2;CorrespondingGene:1312;RS#:4680;CorrespondingSpecies:9606,rs4680,1,1,rs4680
+tmVar:rs9365961;VariantGroup:0;RS#:9365961,rs9365961,1,1,rs9365961

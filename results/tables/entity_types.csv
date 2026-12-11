@@ -1,0 +1,8 @@
+type,n_mentions,n_articles,n_entities
+Disease,9164,734,351
+Chemical,4568,382,351
+Species,2652,618,36
+Gene,1717,244,357
+CellLine,84,44,28
+Variant,49,10,21
+Chromosome,5,2,1

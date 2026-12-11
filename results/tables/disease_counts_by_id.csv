@@ -1,0 +1,352 @@
+identifier,name,n_mentions,n_articles,mentions_found
+MESH:D003072,Cognition Disorders,1903,630,"altered cognitive functioning; and cognitive impairment; CI; Cognition; cognition; cognition impairment; Cognitive; cognitive; cognitive abilities; Cognitive adverse effects; cognitive adverse effects; cognitive alterations; cognitive and behavioral decline; cognitive and behavioral distortion; cognitive and cardiac impairments; cognitive and cardiac issues; cognitive and functional alterations; cognitive and male reproductive impairments; cognitive and memory deficits; cognitive and memory dysfunction; cognitive and motor dysfunction; cognitive and motor impairments; Cognitive and Motor Performance; cognitive and neuromuscular deficits; cognitive and other deficits; Cognitive and Proliferation Impairments; cognitive and sensorimotor deficits; cognitive and testicular impairments; cognitive changes; Cognitive complaints; cognitive complaints; Cognitive Complaints; cognitive decline; Cognitive Decline; Cognitive decline; cognitive defects; cognitive deficit; Cognitive deficit; Cognitive deficits; cognitive deficits; Cognitive Deficits; cognitive deficits in memory, attention, and executive function; cognitive deterioration; cognitive difficulties; Cognitive difficulties; cognitive difficulty; cognitive diseases; cognitive disorder; cognitive disorders; cognitive disturbance; cognitive disturbances; Cognitive Dysfunction; Cognitive dysfunction; cognitive dysfunction; Cognitive dysfunctions; cognitive dysfunctions; cognitive function; cognitive function damage; cognitive function deficits; cognitive function impairment; cognitive functional impairment; cognitive functions; Cognitive Functions; cognitive impact; cognitive impairement; Cognitive Impairment; Cognitive impairment; cognitive impairment; cognitive impairment and decline; cognitive impairments; Cognitive Impairments; Cognitive impairments; cognitive learning damage; cognitive loss; cognitive neurotoxicity; cognitive performance decline; cognitive problem; cognitive problems; Cognitive problems; cognitive processing deficits; cognitive sequela; cognitive sequelae; cognitive slowing; cognitive syndromes; cognitive weaknesses; cognitive, and behavioral deficits; cognitive/behavioral deficits; cognitive/memory deficits; cognitive/memory impairments; cognitively impaired; decline in cognition; decline in cognitive function; decline in cognitive functioning; decline in cognitive functions; decline in cognitive performance; declines in cognitive performance and; declines in cognitive processing; deficits in cognitive function; deleterious adverse effects on cognitive function; deterioration in cognitive function; deterioration of cognitive functioning; diminished cognitive function; Diminished cognitive functions; episodic cognitive deficit; Executive functioning impairment; function impairment; functional impairments; impaired cognition; impaired cognition and memory; Impaired cognitive function; impaired cognitive function; impaired cognitive functions; impaired cognitive skills; impaired executive function; impaired in cognitive performance; impairment in cognitive skills; impairment in memory, learning abilities, and cognitive functions; impairment in specific cognitive domains; impairment of cognitive function; impairment of cognitive impairment; impairment of executive function; impairment of functional status and cognitive functions; impairment of growth and cognitive abilities; impairment of integrated cognitive skills; impairment of multiple cognitive domains; impairments in aspects of cognition; impairments in cognitive function; impairments in key cognitive domains; Impairments in memory, attention and executive function; impairments in mitochondrial and cognitive function; in cognitive function; induced cognitive impairment; learning, memory and cognitive impairment; long-term cognitive impairment; memory and cognitive dysfunction; memory and cognitive dysfunctions; memory and cognitive impairment; memory, attention, and executive function impairments; memory, learning and motor function impairment; PCA; PCCI; PCI; physical and cognitive declines; postcancer cognitive impairment; Postcancer cognitive impairment; psychological and cognitive disorders; SCC; SCD; Spatial and episodic cognitive impairments; vascular cognitive impairments"
+MESH:D009369,Neoplasms,1688,515,bowel cancer; Cancer; CANCER; cancer; Cancer and; cancer drugs; Cancer related; cancer related; Cancer related cognitive impairment; cancer symptoms; Cancer Symptoms; cancer-; Cancer-; Cancer-related; cancer-related cognitive dysfunction; Cancer-Related Cognitive Dysfunction; Cancer-related Cognitive Dysfunction; Cancer-related cognitive dysfunction; Cancer-related cognitive impairment; Cancer-Related Cognitive Impairment; cancer-related cognitive impairment; cancer-related cognitive impairments; Cancer-related cognitive impairments; cancer-related diseases; cancer-related fatigue; Cancer-related fatigue; cancerous; cancers; carcinomas; central nervous system cancers; Childrens Cancer; CNS cancer; CNS cancers; cognitively impaired cancer; CRCD; CRCI; CRCIs; CRF; depressive cancer; female cancer; female cancers; female malignancy; Gynecologic Cancer; gynecologic cancer; gynecologic cancers; haematological cancer; haematological malignancies; haematological malignancy; Hematologic cancer; hematologic cancer; hematological cancers; hypertensive cancer; malignancies; Malignancies; malignancy; malignant; malignant cancer; malignant cancers; malignant diseases; malignant disorder; malignant tumors; Malignant tumors; neoplasms; neoplastic; nervous system cancer; neurologic malignancies; non-central nervous system (CNS) cancers; non-central nervous system cancer; non-central nervous system cancers; non-cerebral cancer; non-CNS cancers; non-leukemic cancers; noncentral nervous system cancers; pCRCI; solid tumours; system cancers; Tumor; tumor; tumors; Tumour; tumour; tumour disease; tumours
+MESH:D000084202,Chemotherapy-Related Cognitive Impairment,1223,353,CACI; chemo; Chemo; chemo brain; Chemo fog; chemo fog; chemo-brain; Chemo-brain; chemo-brain adverse; chemo-fog; Chemobrain; chemobrain; chemobrain impairments; chemobrain symptoms; Chemotherapy; chemotherapy; Chemotherapy related cognitive impairment; Chemotherapy-; chemotherapy-; Chemotherapy-induced cognitive impairment; chemotherapy-induced cognitive impairment; Chemotherapy-induced Neuropathy; Chemotherapy-Induced Neuropathy; chemotherapy-related adverse effects; Chemotherapy-related cognitive impairment; chemotherapy-related cognitive impairment; CICD; CICI; CIN; CRAE; CRCC; CRCD; CRCDs; CRCI; CRCI symptoms; CRCIs; CT; CTRC; PCCI; pCRCI; PCSCI
+MESH:D001943,Breast Neoplasms,867,255,"BC; breast and gynecologic cancer; breast and other cancers; breast and serous uterine cancer; Breast cancer; Breast Cancer; breast cancer; breAsT cancEr; breast cancer (; Breast cancer-related cognitive impairment; breast carcinoma; breast tumor; breast, gastrointestinal, gynecological, or lung cancer; invasive breast cancer; lung and breast cancer; Lungs and breast cancer; mammary cancer; Mammary Carcinoma; Mammary carcinoma; mammary carcinoma; stage I-III breast cancer; stage III breast cancer"
+MESH:D007249,Inflammation,310,140,cerebral inflammation; Immune-Inflammation; immune-inflammation; Inflammation; inflammation; inflammation of hippocampal neurons; inflammation of neurons; Inflammation of the; inflammatory; Inflammatory; inflammatory medications; intestinal and systemic inflammation; intestinal inflammation; neuro-inflammation; Neuro-inflammation; systemic inflammation
+MESH:D008569,Memory Disorders,205,109,"and memory; and memory deficits; behavioral deficits in social memory; Deficits in concentration and memory; deficits in memory and executive functioning; deficits in memory, concentration, and executive function; deficits in memory, executive function, and; deficits in spatial memory; deficits in working memory; deficits in working memory,; difficulties with memory, attention, executive function, and processing speed; dysfunctions in executive ability, memory, and attention; episodic memory deficit; Episodic memory deficit; episodic memory deficit and dysfunction; Episodic Memory Deficits; episodic memory deficits; impaired memory; impaired spatial and working memory; impaired spatial memory; impairment in memory, learning, executive function, and attention; impairment of episodic memory; impairment of memory, attention, or concentration; impairment of memory, executive function; impairment of spatial memory; impairment to memory, attention, and concentration; impairments in attention and memory; impairments in learning, reasoning, attention, and memory; impairments in spatial working memory; loss of memory; loss of spatial and episodic memory; loss of working memory; memory; memory (PM) deficits; memory and morphological deficits; memory defects; memory deficit; memory deficits; Memory Deficits; memory difficulties; memory difficulty; Memory Difficulty; memory disorders; memory disturbances; Memory Dysfunction; memory function; memory impairment; Memory Impairment; memory impairments; Memory loss; memory loss; memory problem; memory problems; Memory Problems; memory symptoms; PM impairment; speed and; SRMP; verbal and visuospatial memory deficits; with memory,; Working memory impairment; working-memory deficits"
+MESH:D020258,Neurotoxicity Syndromes,202,104,"neurotoxic; Neurotoxic; neurotoxic effects; neurotoxic symptom; Neurotoxic Symptoms; neurotoxic symptoms; neurotoxicities; Neurotoxicity; neurotoxicity; neurotoxicity,1"
+MESH:D000090862,Neuroinflammatory Diseases,177,92,neuroinflammation; Neuroinflammation; Neuroinflammation disorders; Neuroinflammatory; neuroinflammatory
+MESH:D001007,Anxiety,99,69,Anxiety; anxiety; Anxiety and Depression; anxiety and depression; Anxiety Depression
+MESH:D003866,Depressive Disorder,126,67,anxious or depressive symptoms; depressed mood; depression; Depression; depressive; depressive disorder; depressive state; depressive symptoms; mental depression
+MESH:D005221,Fatigue,117,57,fatigue; Fatigue; fatigue symptoms
+MESH:D064420,Drug-Related Side Effects and Adverse Reactions,86,51,cognitive side effects; cytotoxic; cytotoxic effect; Cytotoxicity; cytotoxicity; neuropsychiatric adverse; toxicities; Toxicity; toxicity; Toxics
+MESH:D019636,Neurodegenerative Diseases,76,51,age-related neurodegenerative disease; age-related neurodegenerative disorders; ARNDDs; cerebral degenerative changes; neurodegeneration; neurodegenerative; neurodegenerative changes; neurodegenerative conditions; neurodegenerative deficits; neurodegenerative disease; neurodegenerative diseases; neurodegenerative disorder; neurodegenerative disorders; Neurodegenerative disorders; neurodegenerative lesions; neurodegenerative neuroinflammation; neurological condition; neurological conditions; neuropathological conditions
+MESH:D028361,Mitochondrial Diseases,65,39,deficient neuronal mitochondrial function; mitochondrial; mitochondrial abnormalities; mitochondrial and synaptic dysfunction; mitochondrial and synaptic impairments; mitochondrial damage; Mitochondrial dysfunction; mitochondrial dysfunction; Mitochondrial Dysfunction; mitochondrial dyshomeostasis; mitochondrial function; mitochondrial functional defects; mitochondrial impairment; oxidative
+MESH:D009461,Neurologic Manifestations,37,30,deficit in; deficits; Deficits in; deficits in hippocampal; manual dexterity deficits; motor deficit; Neurocognitive deficits; neurocognitive deficits; Neurologic deficits; neurological; neurological and behavioral abnormalities; neurological decline; neurological deficits; neurological disorders; neurological dysfunction; neurological problems; neurological symptoms; neuronal dysfunction; neuropsychological deficits
+MESH:D010523,Peripheral Nervous System Diseases,73,26,central and peripheral neuropathies; CIPN; peripheral nervous system damage; Peripheral Neuropathy; Peripheral neuropathy; peripheral neuropathy; peripheral neurotoxicity
+MESH:D009410,Nerve Degeneration,30,26,loss of neuronal activity; neuronal; neuronal alterations; neuronal cytotoxicity; neuronal damage; neuronal death; neuronal degeneration; neuronal injury; neuronal loss; neuronal toxicity
+MESH:D000544,Alzheimer Disease,53,22,AD; Alzheimer; Alzheimer disease; Alzheimer's; Alzheimer's Disease; Alzheimer's disease; Alzheimer's related lesions
+MESH:D001927,Brain Diseases,37,22,abnormal brain activity; abnormal structural and functional brain alterations; brain; brain abnormalities; brain abnormality; brain aging; brain disorders; brain lesions; Brain network deficits; brain region; brain structural abnormalities; brain toxicity; brain-related disorders; encephalopathies; encephalopathy syndromes; functional brain abnormality; functional brain alteration; hippocampal dysfunction; injured brain; structural abnormalities in the brain
+MESH:D060825,Cognitive Dysfunction,34,22,"Balance Impairment; balance impairment; balance impairments; Cognitive Abnormalities; cognitive pathologies; decline; decline in executive function; decline in memory, concentration; functional decline; impairments; Impairments; impairments in; MCI; memory decline; Neurocognitive decline; NeuroCognitive decline; neurocognitive decline; neurologic and cognitive problems; neuropsychological impairment; neuropsychological impairments"
+MESH:D009422,Nervous System Diseases,31,22,dopaminergic; dopaminergic dysfunction; nervous system; neurological and neuropsychiatric symptoms; neurological impairment; neurological sequelae; neuropathy; Neuropathy
+MESH:D001289,Attention Deficit Disorder with Hyperactivity,26,22,"attention; attention and processing speed impairment; attention deficit disorder; attention deficits; attention impairments; attention, memory; decreased memory, attention, and; defective attention and processing; deficits in attention; deficits in attention, concentration; deficits in attention, concentration, memory, and; deficits in attention, memory, and; deficits in attention, memory, and executive functioning; deficits in attention/working memory; deficits in executive function; deficits in executive functioning; deficits in neuropsychological functioning; deficits in working memory, attention and language; Hyperactivity in Biotype 2; in attention, memory; memory and attention; memory and attention problems; problems with attention and memory"
+MESH:D001523,Mental Disorders,22,22,behavior disorders; behavioral and molecular abnormalities; behavioral and neurobiological abnormalities; behavioral defects; behavioral disorders; behavioural dysfunctions; impaired locomotor function; irritation; locomotor impairment; Locomotor Impairments; mental disorders; mental dysfunction; neurologic and psychiatric conditions; psychiatric; psychiatric comorbidity; psychiatric disorders; psychiatric symptoms; reduced attention
+MESH:D007859,Learning Disabilities,22,21,"attention and learning coordination problems; deficits in learning,; deficits in short-term learning and memory; difficulties in learning; diminution of learning and memory, concentration and attention; dysfunction in memory, learning, concentration; impaired learning and memory; impairment in learning and memory; impairments of learning and memory; learning and memory; learning and memory deficits; learning and memory difficulties; learning and memory impairment; learning impairment; learning, memory; learning/memory dysfunction; memory and learning impairment; memory, learning, and motor function deficits"
+MESH:D019965,Neurocognitive Disorders,30,19,Deterioration in the neurocognitive function; impairment of neurocognitive functions; neurocognitive disorder; Neurocognitive disorders; neurocognitive disorders; Neurocognitive Disorders; neurocognitive dysfunction; Neurocognitive dysfunction; Neurocognitive impairment; neurocognitive impairment; neurocognitive impairments; neurocognitive sequelae; Neurocognitive toxicity; organ toxicity
+MESH:D015179,Colorectal Neoplasms,49,16,"breast, prostate, cervical, and colorectal cancers; colon and rectal cancer; Colon Cancer; colon cancer; colorectal; Colorectal cancer; Colorectal Cancer; colorectal cancer; colorectal digestive cancer; Colorectal Digestive Cancers; colorectal digestive cancers; colorectal, testicular, and lung cancer; colorectal, testicular, lung, prostate, and hematological cancers; CRC; stage II and III CRC; stage III colon cancer; stomach, colorectal, and lung cancers"
+MESH:D056784,Leukoencephalopathies,30,16,leukoencephalopathy; matter; matter volume loss; Toxic leukoencephalopathy; toxic leukoencephalopathy; white matter; white matter (WM) lesions; white matter abnormalities; white matter damage; white matter dysfunction; white matter injury
+MESH:D002493,Central Nervous System Diseases,22,16,central nervous dysfunction; central nervous system (CNS) toxicity; central nervous system (non-CNS) cancer; Central Nervous System Injury; central nervous system malignancies; Central nervous system neurotoxicity; central nervous system toxicity; CNS toxicity; Neurologic complications; neurologic complications; Neurological Complications; neurological complications; Non-Central Nervous System
+MESH:D010146,Pain,23,15,pain; Pain; pain empathy
+MESH:D003291,Conversion Disorder,32,13,decreased executive function; disturbance of executive functions; Function; function; functional disorder; functions
+MESH:D003704,Dementia,24,13,age-related dementia; Dementia; dementia; dementias
+MESH:D012128,Respiratory Distress Syndrome,28,10,", neurological, and distress-related; Distress; emotional distress; gastrointestinal (GI) distress; Psychological Distress; Psychological distress; psychological distress; psychosocial distress; Psychosocial distress"
+MESH:D015431,Weight Loss,14,10,reduction in; volume reduction; weight; weight loss
+MESH:D001925,Brain Damage Chronic,12,10,Brain Damage; brain damage; damage in the brain
+MESH:D012893,Sleep Wake Disorders,11,10,quality; sleep difficulties; sleep disorders; sleep disturbance; sleep disturbances; trouble sleeping
+MESH:D008175,Lung Neoplasms,32,9,LCa; Lung Cancer; lung cancer; Lung cancer
+MESH:D006331,Heart Diseases,15,9,and dysfunction; cardiac dysfunction; cardiac issues; cardiac problems; CRCD; dysfunction in empathy; Executive dysfunction; executive dysfunction; microglial dysfunction
+MESH:D008223,Lymphoma,14,9,lymphoma; lymphomas; primary central nervous system lymphoma
+MESH:D019958,Attention Deficit and Disruptive Behavior Disorders,13,9,behavioral deficits; DIPs; disruption; disruptions in information processing; memory disruption; mitochondrial disruption
+MESH:D003711,Demyelinating Diseases,12,9,demyelinating diseases; Demyelination; demyelination; demyelination of; dysmyelination; myelin abnormalities; Myelin dysfunction; myelin dysfunction; neural demyelination
+MESH:D066126,Cardiotoxicity,9,9,cardiotoxic; cardiotoxicity
+MESH:D001932,Brain Neoplasms,11,8,brain cancer; brain malignancies; brain tumors; embryonal brain tumors; tumor recurrence
+MESH:D019954,Neurobehavioral Manifestations,9,8,cognitive symptoms; neurobehavioral deficits; SCD symptoms
+MESH:D006689,Hodgkin Disease,33,7,HD; HL; Hodgkin disease; Hodgkin lymphoma; Hodgkin Lymphoma; Hodgkin's lymphoma; Hodgkin-lymphoma; Hodgkins lymphoma
+MESH:D002289,Carcinoma Non-Small-Cell Lung,21,7,non-CNS cancer; Non-small cell lung cancer; non-small cell lung cancer; non-small cell lung carcinoma; non-small-cell lung cancer; NSCLC
+MESH:D010300,Parkinson Disease,13,7,Alzheimer's and Parkinson's disease; Parkinson disease; Parkinson's disease; PD
+MESH:D000740,Anemia,11,7,anemia
+MESH:D001930,Brain Injuries,9,7,brain bystander injury; brain injuries; brain injury; Brain Injury; hippocampal neuronal injury; ischemic brain injury
+MESH:D009437,Neuralgia,8,7,neuralgia; neuropathic; neuropathic pain; Neuropathic toxicity
+MESH:D019964,Mood Disorders,8,7,mood; mood alterations; mood disorders; mood dysregulation; mood symptoms
+MESH:D054198,Precursor Cell Lymphoblastic Leukemia-Lymphoma,16,6,Acute Lymphoblastic Leukemia; acute lymphoblastic leukemia
+MESH:D061325,Hereditary Breast and Ovarian Cancer Syndrome,7,6,"breast; breast and ovarian cancers; breast, colon, lymphoma, or ovarian cancer; breast, ovarian, and bladder cancer; breast, ovarian, and other cancers; breast, ovarian, and related cancers; lung, breast, and ovarian cancer"
+MESH:C567712,Retinitis Pigmentosa Concentric,6,6,attention and concentration problems; decreased concentration; difficulty concentrating; loss of concentration; problems with concentration
+MESH:D000014,Abnormalities Drug-Induced,6,6,abnormalities; behavioural abnormalities; histopathological abnormalities; neurobiological abnormalities
+MESH:D009325,Nausea,6,6,nausea
+MESH:D014839,Vomiting,6,6,emesis; vomiting
+MESH:D007319,Sleep Initiation and Maintenance Disorders,16,5,Insomnia; insomnia
+MESH:D005910,Glioma,14,5,glioma; Gliomas; gliomas; LGG
+MESH:D008228,Lymphoma Non-Hodgkin,11,5,LGGs; NHL; non-Hodgkin lymphoma; Non-Hodgkin Lymphoma; Non-Hodgkin's lymphoma
+MESH:D019337,Hematologic Neoplasms,10,5,blood cancers; hematologic malignancies; hematologic malignancy; hematological malignancies; hematological malignancy
+MESH:D000086382,COVID-19,9,5,COVID-; COVID-19
+MESH:D003643,Death,7,5,cellular death; death
+MESH:D000072716,Cancer Pain,6,5,oncologic diseases; oncological disease; Oncology; oncology
+MESH:D013274,Stomach Neoplasms,6,5,gastric adenocarcinoma; Gastric Adenocarcinoma; gastric cancer; gastric cancers
+MESH:C565376,Mitochondrial Myopathy with a Defect in Mitochondrial Protein Transport,5,5,impaired mitochondrial transport; Mitochondrial Defects; mitochondrial defects
+MESH:D003967,Diarrhea,5,5,diarrhea; diarrhoea
+MESH:D004194,Disease,5,5,glial dysfunction; glial dysmorphologies; glial dysregulation; neoplastic diseases; neuropsychological diseases
+MESH:D007938,Leukemia,5,5,leukemia; Leukemia; Leukemia & Lymphoma
+MESH:D012640,Seizures,5,5,seizures
+MESH:D010051,Ovarian Neoplasms,11,4,ovarian and lung cancer; ovarian cancer
+MESH:D012004,Rectal Neoplasms,11,4,oesophageal or rectal cancers; RC; rectal cancer
+MESH:D009190,Myelodysplastic Syndromes,10,4,MDS; myelodysplastic syndrome; myelodysplastic syndromes
+MESH:D065703,Malformations of Cortical Development Group I,9,4,apoptosis; neuronal apoptosis
+MESH:D008594,Menopause Premature,8,4,menopausal; menopausal symptoms; menopause; Menopause
+MESH:D020233,Gait Disorders Neurologic,7,4,frontal hypometabolism; Frontal hypometabolism; Locomotion; sensorimotor abnormalities; sensorimotor deficits
+MESH:D002561,Cerebrovascular Disorders,6,4,cerebrovascular complications; cerebrovascular damage; cerebrovascular dysfunction; vascular dysfunction
+MESH:D001259,Ataxia,5,4,lack of concentration
+MESH:D006261,Headache,5,4,headache; headaches
+MESH:D009103,Multiple Sclerosis,5,4,ETHICS AND DISSEMINATION; multiple sclerosis
+MESH:D002494,Central Nervous System Infections,4,4,CNS injury; disorders of the CNS; to the CNS
+MESH:D002908,Chronic Disease,4,4,chronic diseases; Chronic Illness; Illness
+MESH:D012183,Retrograde Degeneration,4,4,neuronal and synaptic loss; synaptic damage; synaptic loss
+MESH:D016609,Neoplasms Second Primary,17,3,CRND
+MESH:D015470,Leukemia Myeloid Acute,15,3,acute myelogenous leukemia; acute myeloid leukemia; Acute myeloid leukemia; AML
+MESH:D005222,Mental Fatigue,12,3,brain fog; Brain Fog; Brain fog; mental fatigue
+MESH:D002318,Cardiovascular Diseases,9,3,cardiovascular and metabolic diseases; cardiovascular disease; cardiovascular diseases; cardiovascular toxicity; Cardiovascular Toxicity
+MESH:D055752,Small Cell Lung Carcinoma,9,3,SCLC; small-cell lung cancer
+MESH:D007333,Insulin Resistance,7,3,insulin resistance
+MESH:D059445,Anhedonia,6,3,anhedonia; decrease in physical
+MESH:D000094024,Post-Acute COVID-19 Syndrome,5,3,long COVID; long-; Long-COVID syndrome; long-COVID syndrome; Long-COVID syndrome symptoms
+MESH:D004408,Dysgeusia,5,3,Alterations; alterations
+MESH:D005598,Fractures Spontaneous,5,3,brain pathologies; memory pathologies; pathology
+MESH:D007239,Infections,5,3,infection; Infection; infections
+MESH:D013733,Testicular Diseases,5,3,chemo-brain and testicular damage; chemo-brain and testicular damages; testicular dysfunction; testicular malignancies
+MESH:D034381,Hearing Loss,5,3,hearing loss; Hearing loss
+MESH:D000092223,Hippocampal Sclerosis,4,3,hippocampal damage; hippocampal impairments
+MESH:D005911,Gliosis,4,3,astrogliosis; gliosis
+MESH:D012559,Schizophrenia,4,3,schizophrenia
+MESH:D012816,Signs and Symptoms,4,3,emotional symptoms; neurocognitive symptoms; psychoneurologic symptoms
+MESH:D014947,Wounds and Injuries,4,3,Injuries; synapse injury; Trauma
+MESH:D000070642,Brain Injuries Traumatic,3,3,traumatic brain injury
+MESH:D003221,Confusion,3,3,confusion; confusional states
+MESH:D004416,Dysplastic Nevus Syndrome,3,3,Dysplasticity; hippocampal dysplasticity
+MESH:D004660,Encephalitis,3,3,brain inflammation; encephalitis; Inflammation of the brain
+MESH:D005767,Gastrointestinal Diseases,3,3,gastrointestinal toxicities; gastrointestinal toxicity
+MESH:D006970,Disorders of Excessive Somnolence,3,3,daytime dysfunction; somnolence
+MESH:D006973,Hypertension,3,3,hypertension; Hypertension
+MESH:D006987,Hypesthesia,3,3,numbing; numbness; numbness in limbs
+MESH:D009202,Cardiomyopathies,3,3,cardiomyopathy
+MESH:D010524,Peripheral Nervous System Neoplasms,3,3,central and peripheral nervous system pathologies; nervous system malignancies; noncentral nervous system malignancies
+MESH:D013118,Spinal Cord Diseases,3,3,myelopathy
+MESH:D016543,Central Nervous System Neoplasms,3,3,non-central nervous system (CNS) solid tumors; non-central nervous system malignancy; non-central nervous system tumors
+MESH:D019588,Aging Premature,3,3,age; Aging; aging
+MESH:D020271,Heredodegenerative Disorders Nervous System,3,3,neurodegenerative and neurological diseases; neurological disease; neurological diseases
+MESH:D020521,Stroke,3,3,stroke; strokes
+MESH:D051437,Renal Insufficiency,3,3,Cognitive Failure; cognitive failure; renal failure
+MESH:D062706,Prodromal Symptoms,3,3,stage I-III; stage III; stages II and III
+MESH:D006319,Hearing Loss Sensorineural,21,2,sensorineural hearing loss; SNHL
+MESH:D000073496,Frailty,20,2,frail; Frailty; frailty
+MESH:C537863,Ocular Albinism type 1,15,2,falls
+MESH:D003924,Diabetes Mellitus Type 2,12,2,T2DM; Type 2 Diabetes; Type 2 diabetes mellitus; type 2 diabetes mellitus
+MESH:C536599,Alzheimer's disease without Neurofibrillary tangles,10,2,tau; tau deposits
+MESH:D054218,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,9,2,acute lymphoblastic leukaemia; acute myeloid leukaemia; AML
+MESH:D007674,Kidney Diseases,7,2,KD; kidney diseases; kidney dysfunction; renal impairment
+MESH:D064726,Triple Negative Breast Neoplasms,7,2,invasive ductal or lobular triple-negative breast cancer; TNBC; Triple-negative breast cancer; triple-negative breast cancer
+MESH:C536830,Glut1 Deficiency Syndrome,6,2,BBB disruption; BBB dysfunction
+MESH:D005770,Gastrointestinal Neoplasms,6,2,Gastrointestinal Cancer; gastrointestinal cancer; Gastrointestinal Cancers; gastrointestinal cancers
+MESH:D006948,Hyperkinesis,6,2,hyperactivity; neural hyperactivity; Neural hyperactivity
+MESH:D000092182,Calcinosis Cutis,5,2,metastatic; metastatic disease
+MESH:D000505,Alopecia,5,2,hair loss; Hair loss; Hair Loss
+MESH:D006333,Heart Failure,5,2,heart failure; HF; HHF; hypertensive HF
+MESH:D009101,Multiple Myeloma,5,2,Multiple Myeloma; multiple myeloma
+MESH:D012509,Sarcoma,5,2,bone and soft tissue sarcoma; sarcomas
+MESH:D020196,Trauma Nervous System,5,2,nervous system injury; neurologic injuries; Neurologic injury; Neurologic Injury
+MESH:C537419,Bohring syndrome,4,2,anxious-like behaviour; despair-like
+MESH:D005909,Glioblastoma,4,2,glioblastoma; glioblastoma multiforme
+MESH:D009135,Muscular Diseases,4,2,"memory, learning, and muscle coordination dysfunctions; muscle disorders; Myopathy; myopathy"
+MESH:D015673,Fatigue Syndrome Chronic,4,2,ME/CFS; myalgic encephalomyelitis/chronic fatigue syndrome; myalgic enchepalomyelitis/chronic fatigue syndrome
+MESH:C531667,5 alpha Fluorouracil toxicity,3,2,FAC; FEC
+MESH:C536122,Night blindness congenital stationary,3,2,synaptic dysfunction; Synaptic Dysfunction
+MESH:D000080424,Cytokine Release Syndrome,3,2,inflammatory cytokines
+MESH:D001480,Basal Ganglia Diseases,3,2,axonal damage; axonal injury
+MESH:D003920,Diabetes Mellitus,3,2,diabetic
+MESH:D004314,Down Syndrome,3,2,Down syndrome; DS
+MESH:D006402,Hematologic Diseases,3,2,blood disorders; hematological diseases; Malignant blood disorders
+MESH:D009069,Movement Disorders,3,2,disability; movement disorders
+MESH:D009447,Neuroblastoma,3,2,neuroblastoma
+MESH:D010049,Ovarian Diseases,3,2,ovarian damage; Ovarian Symptoms
+MESH:D011832,Radiation Injuries,3,2,radiation; radiation-induced injury
+MESH:D014652,Vascular Diseases,3,2,endothelial damage; vascular disease
+MESH:D016388,Tooth Loss,3,2,loss; loss of higher
+MESH:D016393,Lymphoma B-Cell,3,2,B-cell non-Hodgkin lymphoma; B-cell non-Hodgkin's lymphoma
+MESH:D019973,Alcohol-Related Disorders,3,2,problems with; related
+MESH:D024801,Tauopathies,3,2,age-related tauopathy; tauopathy
+MESH:D051346,Mobility Limitation,3,2,difficulty in; neuropsychological difficulties
+MESH:D000690,Amyotrophic Lateral Sclerosis,2,2,amyotrophic lateral sclerosis
+MESH:D001008,Anxiety Disorders,2,2,anxiety disorder; mood and anxiety disorders
+MESH:D001068,Feeding and Eating Disorders,2,2,loss of appetite; poor appetite
+MESH:D001327,Autoimmune Diseases,2,2,autoimmune; autoimmune disorders
+MESH:D002526,Cerebellar Diseases,2,2,cerebellar dysfunction; cerebellar syndromes
+MESH:D003693,Delirium,2,2,delirium
+MESH:D007154,Immune System Diseases,2,2,immune; immune decline
+MESH:D007806,Language Disorders,2,2,difficulty in language; language deficits
+MESH:D009358,Congenital Hereditary and Neonatal Diseases and Abnormalities,2,2,geriatric disorders; Neuropsychological disorders
+MESH:D009362,Neoplasm Metastasis,2,2,metastasis
+MESH:D010190,Pancreatic Neoplasms,2,2,"pancreatic cancer; stage II-III colon, gastric, or pancreatic cancer"
+MESH:D010468,Perceptual Disorders,2,2,impairments in temporal discrimination; object discrimination
+MESH:D011596,Psychomotor Disorders,2,2,depressive behaviors; speech and psychomotor deceleration
+MESH:D013064,Speech Disorders,2,2,"deficits in memory, verbal fluency, and attention; speech problems"
+MESH:D013313,Stress Disorders Post-Traumatic,2,2,posttraumatic stress disorder; PTSD
+MESH:D013901,Thoracic Outlet Syndrome,2,2,neurovascular syndromes; NVC dysfunction
+MESH:D013959,Thyroid Diseases,2,2,thyroid abnormality; thyroid toxicity
+MESH:D014786,Vision Disorders,2,2,impairment of visual memory; visual loss
+MESH:D015430,Weight Gain,2,2,weight gain
+MESH:D015526,AIDS Dementia Complex,2,2,HIV-dementia
+MESH:D017093,Liver Failure,2,2,heart and liver injury; liver dysfunction
+MESH:D017695,Soft Tissue Injuries,2,2,neuronal tissue damage; tissue injury
+MESH:D054038,Posterior Leukoencephalopathy Syndrome,2,2,posterior reversible encephalopathy; posterior reversible encephalopathy syndrome
+MESH:D056486,Chemical and Drug Induced Liver Injury,2,2,liver damage; liver toxicity
+MESH:D063806,Myalgia,2,2,muscle pain; muscle soreness
+MESH:C563236,Testicular Germ Cell Tumor,7,1,Testicular germ cell tumors; testicular germ cell tumors; TGCT; TGCTs
+MESH:D018242,Neuroectodermal Tumors Primitive,7,1,PNET; PNETs
+MESH:D006258,Head and Neck Neoplasms,6,1,head and neck cancer; HNCa
+MESH:D022124,Hyperammonemia,6,1,hyperammonemia; Hyperammonemia
+MESH:D015464,Leukemia Myelogenous Chronic BCR-ABL Positive,5,1,chronic myelogenous leukemia; CML
+MESH:D018288,Carcinoma Small Cell,5,1,SCLC
+MESH:C535296,Recombinant chromosome 8 syndrome,4,1,homologous recombination deficiency; HRD; HRD stage III
+MESH:D000071075,Small Fiber Neuropathy,4,1,SFN; Small Fiber Neuropathy; Small fiber neuropathy
+MESH:D004806,Ependymoma,4,1,ependymoma; ependymomas
+MESH:C538184,Acrofacial dysostosis Nager type,3,1,AFD
+MESH:D004620,Embolism Fat,3,1,fat
+MESH:D006086,Graft vs Host Disease,3,1,central nervous system graft versus host disease; CNS-GVHD
+MESH:D007174,Disruptive Impulse Control and Conduct Disorders,3,1,impulsiveness
+MESH:D009133,Muscular Atrophy,3,1,muscle wasting
+MESH:D020886,Somatosensory Disorders,3,1,Impaired Proprioception; impaired proprioception
+MESH:C580150,Hereditary Diffuse Leukoencephalopathy with Spheroids,2,1,axonal spheroids
+MESH:D000090267,Mast Cell Activation Syndrome,2,1,mast cell activation syndrome; MCAS
+MESH:D000377,Agnosia,2,1,detriment in visuospatial working memory; impairment of visuospatial working memory
+MESH:D000741,Anemia Aplastic,2,1,Aplastic myelin; myelin aplasticity
+MESH:D004342,Drug Hypersensitivity,2,1,drug reaction; hypersensitivity
+MESH:D004714,Endometrial Hyperplasia,2,1,endometrial or ovarian cancer; endometrial versus ovarian cancer
+MESH:D007037,Hypothyroidism,2,1,hypothyroidism
+MESH:D009102,Multiple Organ Failure,2,1,organ dysfunction
+MESH:D012871,Skin Diseases,2,1,skin changes
+MESH:D015433,Glomerulonephritis Membranous,2,1,membrane
+MESH:D017599,Neuroectodermal Tumors,2,1,neuroectodermal tumors
+MESH:D017887,Ossification of Posterior Longitudinal Ligament,2,1,SLF; superior longitudinal fasciculus
+MESH:D018781,Tension-Type Headache,2,1,tension
+MESH:D018908,Muscle Weakness,2,1,chemo-brain and muscle weakness; Muscular Weakness
+MESH:D018923,Persian Gulf Syndrome,2,1,Gulf War Illness; GWI
+MESH:D021081,Chronobiology Disorders,2,1,Dysregulation; dysregulation
+MESH:D053578,Opsoclonus-Myoclonus Syndrome,2,1,ADANC
+MESH:C000631768,Pediatric acute-onset neuropsychiatric syndrome,1,1,neuropsychiatric issues
+MESH:C000718787,AA amyloidosis,1,1,amyloid accumulation
+MESH:C000719195,Belonephobia,1,1,pins and needles
+MESH:C000726807,non-verbal learning disabilities,1,1,Verbal learning
+MESH:C000726808,general anxiety disorder,1,1,Generalized Anxiety Disorder
+MESH:C535460,Chylomicron retention disease,1,1,MD Anderson
+MESH:C535542,Isotretinoin embryopathy like syndrome,1,1,teratogenic
+MESH:C535672,Acute cholinergic dysautonomia,1,1,Cholinergic Dysfunction
+MESH:C537245,Prostatic stromal proliferation of uncertain malignant potential,1,1,potentiation impairment
+MESH:C537475,Mitochondrial complex I deficiency,1,1,mitochondrial complex I and II
+MESH:C538142,Summitt syndrome,1,1,impairments in intelligence
+MESH:C562378,Hepatic Fibrosis Congenital,1,1,liver fibroses
+MESH:C562643,amyloidosis IX,1,1,PCA
+MESH:C562856,Cerebral Palsy Ataxic Autosomal Recessive,1,1,ACP
+MESH:C564765,Thyrotropin Biologically Inactive,1,1,physical inactivity
+MESH:C564971,Myopathy with Giant Abnormal Mitochondria,1,1,to mitochondria
+MESH:C565406,Mental Retardation Autosomal Recessive 1,1,1,impaired intellectual performance
+MESH:C566342,Diabetes Mellitus Noninsulin-Dependent 3,1,1,type 3 diabetes
+MESH:C566527,Muscular Dystrophy Congenital Megaconial Type,1,1,structural abnormalities
+MESH:C567307,Complement Component 6 Deficiency,1,1,C6 glioma
+MESH:D000067073,Psychological Trauma,1,1,psychological disturbance
+MESH:D000069544,Infectious Encephalitis,1,1,infectious encephalitis
+MESH:D000071257,Emergence Delirium,1,1,postoperative delirium
+MESH:D000072659,Hypophysitis,1,1,hypophysitis
+MESH:D000073397,Occupational Stress,1,1,working disability
+MESH:D000075902,Clinical Deterioration,1,1,clinical disorder
+MESH:D000079690,Postoperative Cognitive Complications,1,1,cognitive complications
+MESH:D000084063,Reinfection,1,1,re-infection
+MESH:D000092124,Organizing Pneumonia,1,1,organize
+MESH:D000647,Amnesia,1,1,amnesia
+MESH:D000848,Anodontia,1,1,pNF-H.
+MESH:D000860,Hypoxia,1,1,hypoxia
+MESH:D001247,Asthenia,1,1,asthenia
+MESH:D001284,Atrophy,1,1,atrophy
+MESH:D001308,Auditory Perceptual Disorders,1,1,impaired processing speed
+MESH:D001750,Urinary Bladder Neurogenic,1,1,neurogenic dysfunction
+MESH:D001946,Breech Presentation,1,1,PRESENTATION
+MESH:D002100,Cachexia,1,1,cachexia
+MESH:D002545,Brain Ischemia,1,1,cerebral ischemia
+MESH:D002547,Cerebral Palsy,1,1,Cerebral Chemotoxicity
+MESH:D002637,Chest Pain,1,1,chest pain
+MESH:D002658,Developmental Disabilities,1,1,neurodevelopmental disorders
+MESH:D002869,Chromosome Aberrations,1,1,Neuronal Aberration
+MESH:D003244,Consciousness Disorders,1,1,deterioration of consciousness
+MESH:D003554,Cystinosis,1,1,nephropathic
+MESH:D003645,Death Sudden,1,1,sudden death
+MESH:D003925,Diabetic Angiopathies,1,1,vascular complications
+MESH:D004244,Dizziness,1,1,dizziness
+MESH:D004266,DNA Virus Infections,1,1,DNA damage
+MESH:D004700,Endocrine System Diseases,1,1,endocrine disruption
+MESH:D005076,Exanthema,1,1,rash
+MESH:D005234,Fatty Liver,1,1,liver steatosis
+MESH:D005334,Fever,1,1,fever
+MESH:D005483,Flushing,1,1,hot flushes
+MESH:D005833,Genital Neoplasms Female,1,1,gynecologic malignancy
+MESH:D006073,Gout,1,1,gout
+MESH:D006311,Hearing Disorders,1,1,ototoxicity
+MESH:D006330,Heart Defects Congenital,1,1,congenital heart diseases
+MESH:D006816,Huntington Disease,1,1,Huntington's disease
+MESH:D006930,Hyperalgesia,1,1,mechanical allodynia
+MESH:D007006,Hypogonadism,1,1,hypogonadism
+MESH:D007238,Infarction,1,1,infarctions
+MESH:D007246,Infertility,1,1,sterility
+MESH:D007410,Intestinal Diseases,1,1,intestinal damage
+MESH:D007418,Intestinal Pseudo-Obstruction,1,1,enteric neuropathy
+MESH:D007635,Keratitis Dendritic,1,1,dendritic damage
+MESH:D008107,Liver Diseases,1,1,neurotoxic complication
+MESH:D008171,Lung Diseases,1,1,pulmonary toxicity
+MESH:D008580,Meningism,1,1,meningitis
+MESH:D008607,Intellectual Disability,1,1,intellectual disability
+MESH:D008881,Migraine Disorders,1,1,migraine
+MESH:D009041,Motion Sickness,1,1,decreased range of motion
+MESH:D009059,Mouth Diseases,1,1,mouth sores
+MESH:D009140,Musculoskeletal Diseases,1,1,musculoskeletal disturbances
+MESH:D009336,Necrosis,1,1,necrosis
+MESH:D009421,Nervous System Malformations,1,1,and neurological anomalies
+MESH:D009423,Nervous System Neoplasms,1,1,nervous system tumors
+MESH:D009477,Hereditary Sensory and Autonomic Neuropathies,1,1,sensory axonopathy
+MESH:D009765,Obesity,1,1,obesity
+MESH:D010020,Osteonecrosis,1,1,avascular necrosis
+MESH:D010257,Paraneoplastic Syndromes,1,1,paraneoplastic
+MESH:D010292,Paresthesia,1,1,paresthesia
+MESH:D010411,Penile Induration,1,1,of synaptic plasticity
+MESH:D010554,Personality Disorders,1,1,impulsive behavior
+MESH:D011230,Precancerous Conditions,1,1,carcinogenic
+MESH:D011471,Prostatic Neoplasms,1,1,prostate cancer
+MESH:D011565,Psoriasis,1,1,psoriasis
+MESH:D012131,Respiratory Insufficiency,1,1,respiratory
+MESH:D012851,Sinus Thrombosis Intracranial,1,1,dural sinus thrombosis
+MESH:D012878,Skin Neoplasms,1,1,nonmelanoma skin cancers
+MESH:D012897,Slow Virus Diseases,1,1,Motor slowing
+MESH:D013119,Spinal Cord Injuries,1,1,spinal cord injury
+MESH:D013966,Thyroiditis,1,1,thyroid dysregulation
+MESH:D014012,Tinnitus,1,1,tinnitus
+MESH:D014086,Tooth Mobility,1,1,declines in strength and mobility
+MESH:D014202,Tremor,1,1,fine motor dexterity
+MESH:D014777,Virus Diseases,1,1,viral infection
+MESH:D014832,Voice Disorders,1,1,emotional disturbances
+MESH:D014987,Xerostomia,1,1,dry mouth
+MESH:D015211,Zellweger Syndrome,1,1,"hepato-, nephro-"
+MESH:D015451,Leukemia Lymphocytic Chronic B-Cell,1,1,chronic myeloid leukaemia
+MESH:D015458,Leukemia T-Cell,1,1,leukaemia
+MESH:D015461,Leukemia Prolymphocytic T-Cell,1,1,chronic lymphocytic leukaemia
+MESH:D015658,HIV Infections,1,1,HIV
+MESH:D016110,Epidermolysis Bullosa Simplex,1,1,sore hands and feet
+MESH:D016472,Motor Neuron Disease,1,1,axonopathy
+MESH:D017566,Microvascular Angina,1,1,microvascular fragility
+MESH:D018149,Glucose Intolerance,1,1,glucose
+MESH:D018335,Rhabdoid Tumor,1,1,rhabdoid tumors
+MESH:D018458,Persistent Vegetative State,1,1,hyperarousal states
+MESH:D018489,Space Motion Sickness,1,1,Loss of Adaptive Myelination
+MESH:D019294,Xanthomatosis Cerebrotendinous,1,1,CTX
+MESH:D019966,Substance-Related Disorders,1,1,substance abuse
+MESH:D020178,Sleep Disorders Circadian Rhythm,1,1,impaired attentional shifting
+MESH:D020250,Postoperative Nausea and Vomiting,1,1,nausea and vomiting
+MESH:D020263,Lead Poisoning Nervous System,1,1,damage
+MESH:D020274,Autoimmune Diseases of the Nervous System,1,1,autoimmune encephalitis
+MESH:D020734,Parkinsonian Disorders,1,1,parkinsonian syndromes
+MESH:D020759,Anterior Spinal Artery Syndrome,1,1,Frontal and anterior temporal hypometabolism
+MESH:D020773,Headache Disorders,1,1,deterioration of daily functioning
+MESH:D020918,Complex Regional Pain Syndromes,1,1,regions
+MESH:D030401,Cytochrome-c Oxidase Deficiency,1,1,"Complex (I, II, and IV)"
+MESH:D038062,Upper Extremity Deformities Congenital,1,1,upper limb dysfunction
+MESH:D044342,Malnutrition,1,1,malnutrition
+MESH:D051436,Renal Insufficiency Chronic,1,1,chronic kidney disease
+MESH:D052016,Mucositis,1,1,mucositis
+MESH:D054220,Malformations of Cortical Development,1,1,cortical
+MESH:D054318,No-Reflow Phenomenon,1,1,flow dysregulation
+MESH:D055956,Diffuse Neurofibrillary Tangles with Calcification,1,1,neurofibrillary tangles
+MESH:D056828,Hereditary Angioedema Type III,1,1,estrogen deficiency
+MESH:D057215,Body Dysmorphic Disorders,1,1,deterioration of body image
+MESH:D057772,Vascular System Injuries,1,1,vascular injury
+MESH:D058225,Plaque Amyloid,1,1,amyloid plaque
+MESH:D058497,Fraser Syndrome,1,1,other
+MESH:D059347,Cardio-Renal Syndrome,1,1,"hepato-, cardio- and nephrotoxicity"
+MESH:D064806,Dysbiosis,1,1,dysbiosis
+MESH:D065606,Metabolic Side Effects of Drugs and Substances,1,1,detrimental effect on the
+MESH:D066253,Vascular Remodeling,1,1,vascular remodeling
+OMIM:614878,614878,1,1,immune dysregulation

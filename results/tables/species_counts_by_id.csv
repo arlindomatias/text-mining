@@ -1,0 +1,37 @@
+identifier,name,n_mentions,n_articles,mentions_found
+9606,9606,1881,511,Human; human; humans; men; outpatient; participant; Participant; participants; Participants; patient; Patient; patients; Patients; PATIENTS; people; People; woman; women; Women
+10116,10116,317,106,Rat; rat; rats; Rats
+10090,10090,352,100,Mice; mice; mouse; Mouse; murine; Murine
+7955,7955,11,4,Danio rerio; Zebrafish; zebrafish
+749906,749906,5,3,gut microbiome; Gut microbiome
+7227,7227,11,2,Drosophila; Drosophila melanogaster
+65561,65561,2,2,Hypericum perforatum L.
+39367,39367,5,1,Rosmarinus officinalis
+1205822,1205822,4,1,BCP
+1904765,1904765,4,1,HP L.
+429701,429701,3,1,T. impetiginosa; Tabebuia impetiginosa
+44588,44588,3,1,Panax quinquefolius
+76287,76287,3,1,Thunbergia erecta
+9989,9989,3,1,rodent; Rodent
+153348,153348,2,1,Lepidium meyenii
+175694,175694,2,1,Andrographis paniculata; AP
+263974,263974,2,1,Bacopa monnieri
+41396,41396,2,1,Tectona grandis
+590,590,2,1,Salmonella
+1239,1239,1,1,Firmicutes
+1308,1308,1,1,Streptococcus thermophilus
+1506577,1506577,1,1,Tyzzerella
+16926;555479,16926,1,1,N. sativa
+210380,210380,1,1,Mesua ferrea
+210380;1375088;2561512,210380,1,1,M. Ferrea
+219868,219868,1,1,S. aromaticum
+4054,4054,1,1,ginseng
+4097,4097,1,1,tobacco
+469930,469930,1,1,Garcinia kola
+49992,49992,1,1,Thymus vulgaris
+50304,50304,1,1,Eleutherococcus
+5315,5315,1,1,Ganoderma lucidum
+555479,555479,1,1,Nigella sativa
+73501,73501,1,1,Cordyceps militaris
+821,821,1,1,Bacteroides vulgatus
+84112,84112,1,1,Eggerthella lenta

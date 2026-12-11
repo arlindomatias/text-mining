@@ -1,0 +1,352 @@
+identifier,name,n_mentions,n_articles,mentions_found
+MESH:D004317,Doxorubicin,866,139,Adriamycin; ADRIAMYCIN; adriamycin; Dox; DOX; DOXO; doxorubicin; Doxorubicin; doxorubicine
+MESH:D002945,Cisplatin,362,63,CIS; Cisplatin; cisplatin; CISPLATIN; CP
+MESH:D003520,Cyclophosphamide,179,58,CHOP; CP; CPA; CPP; CPS; Cyclophosphamide; cyclophosphamide; CYP; Cytoxan
+MESH:D005472,Fluorouracil,126,38,5- fluorouracil; 5-FLU; 5-Fluorouracil; 5-fluorouracil; 5-FU; 5-Fu; 5FU; fluorouracil
+MESH:D005978,Glutathione,64,37,glutathione; Glutathione; GSH; reducedglutathione
+MESH:D008727,Methotrexate,109,34,Methotrexate; METHOTREXATE; methotrexate; MTX
+MESH:D017382,Reactive Oxygen Species,70,33,oxygen radical; prooxidants; Reactive Oxygen Species; reactive oxygen species; ROS
+MESH:D008055,Lipids,47,27,Lipid; lipid; lipids; Lipids
+MESH:D017239,Paclitaxel,135,24,PAC; Paclitaxel; paclitaxel; PTX; Px; Taxol
+MESH:D008315,Malondialdehyde,28,16,malonaldehyde; malondialdehyde; MDA
+MESH:D010984,Platinum,21,15,platinum; Platinum
+MESH:D005947,Glucose,26,14,glucose
+MESH:D018943,Anthracyclines,18,13,Anthracycline; anthracycline; anthracyclines
+MESH:D000109,Acetylcholine,23,10,Acetylcholine; acetylcholine; Ach; ACh
+MESH:D000077143,Docetaxel,24,9,Docetaxel; docetaxel; DTX; Taxotere
+MESH:D008687,Metformin,52,8,Met; MET; Metformin; metformin
+MESH:D000077150,Oxaliplatin,32,8,Oxaliplatin; oxaliplatin
+MESH:D004298,Dopamine,30,8,DA; dopamine; Dopamine
+MESH:D019788,Fluorodeoxyglucose F18,29,8,18F-FDG; 18F-fluorodeoxyglucose; [(18)F]fluorodeoxyglucose; [18F]fluorodeoxyglucose; FDG; Fluorodeoxyglucose; fluorodeoxyglucose
+MESH:D000077265,Donepezil,20,8,donepezil; Donepezil; DPZ
+MESH:D005419,Flavonoids,14,8,flavonoid; flavonoids
+MESH:D015104,3 4-Methylenedioxyamphetamine,9,8,MDA
+MESH:D000255,Adenosine Triphosphate,7,7,ATP
+MESH:D012431,Rutin,30,6,RUT; rutin; Rutin
+MESH:D008094,Lithium,24,6,lithium; Lithium
+MESH:D002118,Calcium,18,6,calcium; Calcium
+MESH:D002794,Choline,18,6,choline; Choline
+MESH:D015251,Epirubicin,17,6,EPI; epirubicin
+MESH:D043823,Taxoids,11,6,taxanes
+MESH:D001599,Berberine,29,5,BBR; Berberine; berberine
+MESH:D000111,Acetylcysteine,27,5,N-acetyl-l-cysteine; N-Acetylcysteine; N-acetylcysteine; NAC
+MESH:C080625,taxane,9,5,taxane; Taxane
+MESH:D005609,Free Radicals,7,5,free radical; Free radical; free radicals
+MESH:C005274,naringin,32,4,Nar; NAR; naringin; Naringin
+MESH:D000077204,Temozolomide,24,4,temozolomide; Temozolomide; TMZ
+MESH:D016190,Carboplatin,14,4,carboplatin; Carboplatin
+MESH:D018698,Glutamic Acid,13,4,Glutamate; glutamate
+MESH:D002955,Leucovorin,12,4,leucovorin; LV
+MESH:D003561,Cytarabine,9,4,Ara-C; cytarabine; cytosine arabinoside
+MESH:D001205,Ascorbic Acid,7,4,ascorbic acid; Vit C; vitamin C; Vitamin C
+MESH:D012701,Serotonin,7,4,5-HT; Serotonin; serotonin
+MESH:D059808,Polyphenols,6,4,polyphenol; polyphenols
+MESH:D004121,Dimethyl Sulfoxide,5,4,dimethyl sulfoxide; DMSO
+MESH:D006371,Helium,5,4,H&E; HE
+MESH:D011344,Procarbazine,5,4,PCB; procarbazine
+MESH:D002784,Cholesterol,4,4,cholesterol
+MESH:D009569,Nitric Oxide,4,4,nitric oxide
+MESH:D008942,Mitoxantrone,30,3,Mitoxantrone; mitoxantrone; MTX
+MESH:C024989,coenzyme Q10,29,3,coenzyme Q10; Coenzyme Q10; CoQ10
+MESH:D000068878,Trastuzumab,18,3,Trastuzumab; trastuzumab; TZB
+MESH:D000077185,Resveratrol,16,3,resveratrol; Resveratrol; RSV
+MESH:D007501,Iron,9,3,Fe; iron
+MESH:C005948,astaxanthine,8,3,AST; astaxanthin; Astaxanthin
+MESH:C030419,andrographolide,8,3,AND; andrographolide
+MESH:C538178,Acrodermatitis enteropathica,7,3,AE
+MESH:D009243,NAD,6,3,NAD+; nicotinamide adenine dinucleotide
+MESH:D010100,Oxygen,6,3,oxygen
+MESH:D015525,Fatty Acids Omega-3,6,3,omega 3 fatty acid; Omega-3 fatty acids; omega-3 fatty acids
+MESH:D017392,Thiobarbituric Acid Reactive Substances,6,3,TBARS; thiobarbituric acid reactive substances
+MESH:D000069286,Bortezomib,5,3,Bortezomib; bortezomib
+MESH:D009538,Nicotine,5,3,nicotine
+MESH:D012965,Sodium Chloride,5,3,Saline
+MESH:D014284,Triiodothyronine,5,3,T3
+MESH:D019803,Glutathione Disulfide,5,3,GSSG
+MESH:C027576,4-hydroxy-2-nonenal,4,3,4-hydroxy-2-trans-nonenal; 4-hydroxynonenal; HNE
+MESH:C070243,monooxyethylene trimethylolpropane tristearate,4,3,MTT
+MESH:D000431,Ethanol,4,3,ethanol
+MESH:D001973,Bromodeoxyuridine,4,3,BrdU; Bromodeoxyuridine; bromodeoxyuridine
+MESH:D007854,Lead,4,3,PBS
+MESH:C004532,quinone,3,3,quinone
+MESH:D006861,Hydrogen Peroxide,3,3,H2O2; hydrogen peroxide
+MESH:D008054,Lipid Peroxides,3,3,LPO
+MESH:D013792,Thalidomide,3,3,thalidomide
+MESH:D014048,Tolonium Chloride,3,3,toluidine blue
+MESH:D014748,Vinca Alkaloids,3,3,vinca alkaloids
+MESH:D002066,Busulfan,25,2,busulfan; Busulfan
+MESH:D000077205,Pioglitazone,23,2,PIO; Pioglitazone; pioglitazone
+MESH:C529054,dapagliflozin,22,2,DAPA; Dapagliflozin
+MESH:D000077210,Sunitinib,21,2,SUN; sunitinib; Sunitinib; sunitinib malate
+MESH:C570240,empagliflozin,20,2,EMPA; Empagliflozin; empagliflozin
+MESH:D000069059,Atorvastatin,19,2,atorvastatin; Atorvastatin; ATV
+MESH:C495575,monomethyl auristatin E,17,2,MMAE; monomethyl auristatin E; Monomethyl auristatin E; Monomethyl Auristatin E; monomethyl Auristatin E
+MESH:D005702,Galantamine,17,2,GAL; galantamine; Galantamine
+MESH:D008550,Melatonin,16,2,Mel; melatonin; Melatonin
+MESH:C045492,kolaviron,15,2,Kolaviron; kolaviron; KV
+MESH:D002974,Clemastine,14,2,CLE; clemastine; Clemastine; Clemastine fumarate; clemastine fumarate
+MESH:D004958,Estradiol,14,2,E2; Estradiol; estradiol
+MESH:C052933,methyl-3-methoxy-4-hydroxystyryl ketone,12,2,Dehydrozingerone; dehydrozingerone; DHZ
+MESH:D002330,Carmustine,10,2,BCNU; Carmustine; carmustine
+MESH:D013395,Sucrose,10,2,sucrose
+MESH:D002392,Catechin,9,2,catechin; Catechin
+MESH:D003474,Curcumin,9,2,CUR; curcumin
+MESH:D019782,Riluzole,9,2,riluzole; Riluzole; RZ
+MESH:C000722501,diroximel fumarate,8,2,diroximel fumarate; DRF
+MESH:C043561,chrysin,8,2,"5,7 dihydroxyflavone; Chrysin; chrysin"
+MESH:D000068338,Everolimus,8,2,everolimus; Everolimus
+MESH:D000069285,Infliximab,8,2,Infliximab; infliximab
+MESH:C080955,N-(2-cyclohexyloxy-4-nitrophenyl)methanesulfonamide,7,2,NS-398; NS398
+MESH:D004281,Docosahexaenoic Acids,7,2,DHA; docosahexaenoic acid
+MESH:D008670,Metals,7,2,metal
+MESH:D015118,Eicosapentaenoic Acid,7,2,eicosapentaenoic acid; EPA
+MESH:C034632,ABVD protocol,6,2,ABVD
+MESH:C509058,monomethyl fumarate,6,2,MMF; monomethyl fumarate
+MESH:D003367,Cotinine,6,2,Cotinine; cotinine
+MESH:D020889,Rolipram,6,2,rolipram; Rolipram
+MESH:C000630231,PLX5622,5,2,PLX5622
+MESH:D000069283,Rituximab,5,2,rituximab
+MESH:D000077269,Lenalidomide,5,2,Lenalidomide; lenalidomide
+MESH:D006854,Hydrocortisone,5,2,cortisol
+MESH:D015232,Dinoprostone,5,2,PGE2; prostaglandin E2
+MESH:C528561,navitoclax,4,2,ABT-263; ABT263; Navitoclax
+MESH:D026361,Reactive Nitrogen Species,4,2,reactive nitrogen species; RNS
+MESH:D048271,Chitosan,4,2,chitosan
+MESH:D003911,Dextrans,3,2,dextran
+MESH:D005473,Fluoxetine,3,2,Fluoxetine; fluoxetine
+MESH:D008070,Lipopolysaccharides,3,2,lipopolysaccharide
+MESH:D010713,Phosphatidylcholines,3,2,phosphatidylcholine; PtdCho
+MESH:D014867,Water,3,2,water
+MESH:C017616,phenolic acid,2,2,phenolic acid; phenolic acids
+MESH:C030583,ceric oxide,2,2,Nanoceria
+MESH:C058229,polydatin,2,2,polydatin; Polydatin
+MESH:D000165,Acridine Orange,2,2,acridine orange
+MESH:D003401,Creatine,2,2,creatine
+MESH:D004996,Ethidium,2,2,ethidium bromide
+MESH:D005650,Fumarates,2,2,fumarates
+MESH:D008345,Manganese,2,2,manganese
+MESH:D008774,Methylphenidate,2,2,methylphenidate
+MESH:D009638,Norepinephrine,2,2,noradrenaline; Norepinephrine
+MESH:D011188,Potassium,2,2,potassium
+MESH:D013455,Sulfur,2,2,S; sulfur
+MESH:D014315,Triterpenes,2,2,triterpene; triterpenes
+MESH:D017671,Platinum Compounds,2,2,platinum compounds
+MESH:D060766,Drinking Water,2,2,drinking water
+MESH:C004541,biochanin A,14,1,BIO-A; BIO-A.; Biochanin A; biochanin-A
+MESH:C026423,3 8-dihydroxy-6H-dibenzo(b d)pyran-6-one,13,1,UA; Urolithin A
+MESH:C005865,troxerutin,11,1,troxerutin; Troxerutin
+MESH:C514463,avenanthramide-2C,11,1,Avenanthramide C; AVN-C; AVN-C.
+MESH:D000077276,Lycopene,11,1,Lycopene; lycopene
+MESH:D000077608,Aprepitant,11,1,aprepitant; Aprepitant
+MESH:D000547,Amantadine,11,1,AMA; Amantadine
+MESH:D000584,Amiloride,11,1,Amiloride; amiloride; AML
+MESH:D002331,Carnitine,11,1,L-carnitine
+MESH:D015080,Mesna,11,1,2-Mercaptoethane sulfonate; 2-mercaptoethane sulfonate; MESNA
+MESH:D017294,Ondansetron,11,1,ondansetron; Ondansetron
+MESH:C575881,imeglimin,10,1,imeglimin; Imeglimin
+MESH:D000077597,Vildagliptin,10,1,Vilda; Vildagliptin; vildagliptin
+MESH:D002216,Captopril,10,1,Captopril; captopril
+MESH:D012838,Silymarin,10,1,Silymarin; silymarin
+MESH:D016666,Fluvoxamine,10,1,Fluvoxamine; fluvoxamine; Flv
+MESH:C006952,cerebrolysin,9,1,CBN; Cerebrolysin; cerebrolysin
+MESH:C024714,caryophyllene,9,1,Beta-Caryophyllene; beta-caryophyllene
+MESH:C037032,galangin,9,1,GAL; Galangin
+MESH:C556862,ganoderic acid,9,1,GA; ganoderic acid; Ganoderic acid
+MESH:D000077157,Sorafenib,9,1,sorafenib
+MESH:D000077550,Ivabradine,9,1,Ivabradine; ivabradine
+MESH:D000077592,Maraviroc,9,1,maraviroc; Maraviroc
+MESH:D002185,Cannabidiol,9,1,Cannabidiol; CBD
+MESH:D064699,Dexmethylphenidate Hydrochloride,9,1,D-MPH; Dexmethylphenidate; dexmethylphenidate
+MESH:C004999,ferulic acid,8,1,FA; ferulic acid; Ferulic acid
+MESH:C056035,phenyl-2-aminoethylselenide,8,1,PAESe; phenyl-2-aminoethyl selenide; Phenyl-2-aminoethyl selenide
+MESH:C549068,sacubitril and valsartan sodium hydrate drug combination,8,1,Entresto; LCZ696; Sacubitril/valsartan
+MESH:D000077610,Bexarotene,8,1,bexarotene; Bexarotene
+MESH:D007736,Kynurenic Acid,8,1,KYNA; Kynurenic Acid; kynurenic acid
+MESH:D014292,Trimetazidine,8,1,TMZ; Trimetazidine
+MESH:D014810,Vitamin E,8,1,Vit. E; vitamin E
+MESH:C008922,piperine,7,1,PIP; Piperine; piperine
+MESH:C055494,caffeic acid phenethyl ester,7,1,Caffeic acid phenethyl ester; CAPE
+MESH:C424423,Roflumilast,7,1,Roflumilast; roflumilast
+MESH:C483321,6-bromoindirubin-3'-oxime,7,1,6-bromoindirubin-3'-oxime; 6BIO
+MESH:C498077,piperlongumine,7,1,Piperlongumine; piperlongumine; PL
+MESH:C572255,ricolinostat,7,1,ACY-1215; ACY1215; Ricolinostat
+MESH:D008063,Thioctic Acid,7,1,ALA; alpha-lipoic acid
+MESH:D008926,Plicamycin,7,1,mithramycin; MTR
+MESH:D009537,Nicotinamide Mononucleotide,7,1,nicotinamide mononucleotide; Nicotinamide Mononucleotide; NMN
+MESH:D011794,Quercetin,7,1,Quercetin; quercetin
+MESH:D013691,Tellurium,7,1,TE
+MESH:C027493,dehydroacetic acid,6,1,DHA
+MESH:C081643,candesartan,6,1,Candesartan; candesartan
+MESH:D000077287,Levetiracetam,6,1,LEVE; Levetiracetam; levetiracetam
+MESH:D010889,Piracetam,6,1,Piracetam
+MESH:D014635,Valproic Acid,6,1,Sodium valproate; sodium valproate; valproic acid
+MESH:C009497,2 6-TNS,5,1,TNS
+MESH:D001464,Barium,5,1,BA
+MESH:D004976,Ethacrynic Acid,5,1,EA
+MESH:C000179,N-acetylaspartate,4,1,N-acetylaspartate; NAA
+MESH:C009924,phytobacteriomycin,4,1,PBM
+MESH:C032208,perillyl alcohol,4,1,"p-Mentha-1,8-dien-7-ol"
+MESH:C545747,2-phenylacetylenesulfonamide,4,1,PFT)-mu; PFT-mu; Pifithrin-mu
+MESH:C583310,cheirolin,4,1,CH; cheirolin
+MESH:D000069287,Capecitabine,4,1,Capecitabine; capecitabine
+MESH:D000073893,Sugars,4,1,sugars
+MESH:D003513,Cycloheximide,4,1,CHX; cycloheximide
+MESH:D003907,Dexamethasone,4,1,dexamethasone
+MESH:D009499,Neutral Red,4,1,neutral red; NR
+MESH:D014508,Urea,4,1,urea
+MESH:D015742,Propofol,4,1,Propofol; propofol
+MESH:C000597426,N-(1 2 3 5 6 7-hexahydro-S-indacen-4-ylcarbamoyl)-4-(2-hydroxy-2-propanyl)-2-furansulfonamide,3,1,MCC950
+MESH:C000723896,Mdivi-1,3,1,Mdivi-1
+MESH:C016766,sulforaphane,3,1,SFN; sulforaphane
+MESH:C023716,acceleratory factor from growth hormone,3,1,ACG
+MESH:C025946,3-methyladenine,3,1,3-MA; 3-methyladenine
+MESH:C400939,methylone,3,1,M1
+MESH:D000069462,Dimethyl Fumarate,3,1,dimethyl fumarate; DMF
+MESH:D001241,Aspirin,3,1,Aspirin; aspirin
+MESH:D005232,Fatty Acids Volatile,3,1,SCFA; SCFAs; short-chain fatty acids
+MESH:D005690,Galactose,3,1,D-galactose
+MESH:D011522,Protons,3,1,Proton; proton
+MESH:D019311,Staurosporine,3,1,Staurosporine; staurosporine
+MESH:D020123,Sirolimus,3,1,RAP; rapamycin
+MESH:C016527,isoquercitrin,2,1,isoquercetin; Isoquercetin
+MESH:C028505,cysteinylglycine,2,1,CysGly; cysteinylglycine
+MESH:C029569,diacetyldichlorofluorescein,2,1,2-7-dichlorofluorescein-diacetate; DCFH-DA
+MESH:C030985,purine,2,1,purine
+MESH:C035054,ginsenoside Rg1,2,1,ginsenoside Rg1; Ginsenoside Rg1
+MESH:C041376,rosmarinic acid,2,1,rosmarinic acid
+MESH:C083832,N N-dipropyl-2-(4-methoxy-3-(2-phenylethoxy)phenyl)ethylamine monohydrochloride,2,1,NE100
+MESH:C099158,acetyl-aspartyl-glutamyl-valyl-aspartal,2,1,Ac-DEVD-CHO
+MESH:C414782,2H 3H 6aH-pyrrolidino(2'' 1''-3' 2')1 3-oxazino(6' 5'-5 4)benzo(e)1 4-dioxan-10-one,2,1,CX614
+MESH:C443080,1-(1 4-benzodioxan-6-ylcarbonyl)piperidine,2,1,CX546
+MESH:C498513,PNU-282987,2,1,PNU-282987
+MESH:D000069461,Bendamustine Hydrochloride,2,1,bendamustine
+MESH:D000535,Aluminum,2,1,Al
+MESH:D000596,Amino Acids,2,1,amino acid
+MESH:D000641,Ammonia,2,1,ammonia
+MESH:D001120,Arginine,2,1,R
+MESH:D001569,Benzodiazepines,2,1,benzodiazepine
+MESH:D001966,Bromine,2,1,BR
+MESH:D003545,Cysteine,2,1,Cys; cysteine
+MESH:D004540,Einsteinium,2,1,ES
+MESH:D007099,Imipramine,2,1,imipramine
+MESH:D007294,Inositol,2,1,MI; myo-inositol
+MESH:D008274,Magnesium,2,1,magnesium
+MESH:D008770,Methylnitrosourea,2,1,N-methyl-N-nitrosourea; N-Methyl-N-Nitrosourea
+MESH:D009249,NADP,2,1,NADP; NADPH
+MESH:D010767,Phosphorylcholine,2,1,PCho; phosphocholine
+MESH:D011422,Propionates,2,1,propionate
+MESH:D012601,Scopolamine,2,1,scopolamine
+MESH:D014013,1 2-Dihydroxybenzene-3 5-Disulfonic Acid Disodium Salt,2,1,tiron
+MESH:D014191,Tranylcypromine,2,1,tranylcypromine
+MESH:D016685,Mitomycin,2,1,mitomycin C; MMC
+MESH:D018723,Bethanechol,2,1,bethanechol
+MESH:D028441,F2-Isoprostanes,2,1,F2-isoprostanes; F2-Isoprostanes
+MESH:D047311,Luteolin,2,1,luteolin; Luteolin
+MESH:D047348,Hydrolyzable Tannins,2,1,Ellagitannins; ellagitannins
+MESH:C000717211,sacubitril,1,1,Sacubitril
+MESH:C002744,3-nitrotyrosine,1,1,nitrotyrosine
+MESH:C004931,1 1-diphenyl-2-picrylhydrazyl,1,1,DPPH
+MESH:C006680,baicalein,1,1,Baicalein
+MESH:C007650,ethyl acetate,1,1,ethyl acetate
+MESH:C011272,perfosfamide,1,1,4-hydroperoxycyclophosphamide
+MESH:C013411,biocytin,1,1,Biocytin
+MESH:C016299,chelerythrine,1,1,chelerythrine
+MESH:C018588,Luxol Fast Blue MBS,1,1,Luxol Fast Blue
+MESH:C022616,thiazolyl blue,1,1,"3-[4,5 dimethyl thiazol-2-yl]-2,5-diphenyl tetrazolium bromide"
+MESH:C023863,1-aminocyclopropane-1-carboxylic acid,1,1,1-aminocyclopropane-1-carboxylic acid
+MESH:C024352,fludarabine,1,1,fludarabine
+MESH:C025953,amsonic acid,1,1,DA
+MESH:C027078,deoxyuridine triphosphate,1,1,dUTP
+MESH:C030986,pyrimidine,1,1,pyrimidine
+MESH:C034482,CAV protocol,1,1,Cho
+MESH:C038334,AC protocol,1,1,"doxorubicin, cyclophosphamide,"
+MESH:C056516,exemestane,1,1,exemestane
+MESH:C061950,GYKI 52466,1,1,GYKI 52466
+MESH:C062865,2 3-dioxo-6-nitro-7-sulfamoylbenzo(f)quinoxaline,1,1,NBQX
+MESH:C080669,5 7-dihydroxy-6-methoxy-2-phenylchromen-4-one,1,1,Oroxylin A
+MESH:C109984,indium tin oxide,1,1,indium-tin oxide
+MESH:C110747,cyclopropapyrroloindole,1,1,CPIs
+MESH:C111599,istradefylline,1,1,KW-6002
+MESH:C121565,pifithrin,1,1,pifithrin (
+MESH:C121848,Black-Gold,1,1,Black Gold
+MESH:C401859,temsirolimus,1,1,Temsirolimus
+MESH:C410216,Folfox protocol,1,1,FOLFOX
+MESH:C417521,SB 216763,1,1,sb216763
+MESH:C483858,phosphatidylethanolamine,1,1,phosphatidylethanolamine
+MESH:D000068258,Bevacizumab,1,1,bevacizumab
+MESH:D000068437,Pemetrexed,1,1,pemetrexed
+MESH:D000068736,Duloxetine Hydrochloride,1,1,duloxetine
+MESH:D000069439,Dasatinib,1,1,Dasatinib
+MESH:D000077146,Irinotecan,1,1,Irinotecan
+MESH:D000077384,Anastrozole,1,1,anastrozole
+MESH:D000077410,Aluminum Chloride,1,1,AlCl3
+MESH:D000077487,Pramipexole,1,1,pramipexole
+MESH:D000080044,Ado-Trastuzumab Emtansine,1,1,trastuzumab emtansine
+MESH:D000080242,8-Hydroxy-2'-Deoxyguanosine,1,1,8-hydroxy-2'-deoxyguanosine
+MESH:D000093542,Gemcitabine,1,1,gemcitabine
+MESH:D000241,Adenosine,1,1,adenosine
+MESH:D000447,Aldehydes,1,1,aldehyde
+MESH:D000470,Alkaloids,1,1,alkaloid
+MESH:D000493,Allopurinol,1,1,allopurinol
+MESH:D001374,Azacitidine,1,1,azacitidine
+MESH:D001761,Bleomycin,1,1,bleomycin
+MESH:D001971,Bromocriptine,1,1,Bromocriptine
+MESH:D002241,Carbohydrates,1,1,carbohydrate
+MESH:D002244,Carbon,1,1,carbon
+MESH:D002245,Carbon Dioxide,1,1,CO2
+MESH:D002338,Carotenoids,1,1,carotenoid
+MESH:D002395,Catecholamines,1,1,catecholamines
+MESH:D002738,Chloroquine,1,1,chloroquine
+MESH:D002857,Chromium,1,1,Cr
+MESH:D003224,Congo Red,1,1,Congo red
+MESH:D003300,Copper,1,1,Cu
+MESH:D003471,Cuprizone,1,1,cuprizone
+MESH:D003609,Dactinomycin,1,1,Dactinomycin
+MESH:D003630,Daunorubicin,1,1,daunorubicin
+MESH:D005047,Etoposide,1,1,etoposide
+MESH:D005223,Fats,1,1,Fat
+MESH:D005227,Fatty Acids,1,1,fatty acid
+MESH:D005231,Fatty Acids Unsaturated,1,1,unsaturated fatty acids
+MESH:D005492,Folic Acid,1,1,folic acid
+MESH:D005680,gamma-Aminobutyric Acid,1,1,GABA
+MESH:D005973,Glutamine,1,1,glutamine
+MESH:D006859,Hydrogen,1,1,hydrogen
+MESH:D006918,Hydroxyurea,1,1,hydroxyurea
+MESH:D007069,Ifosfamide,1,1,ifosfamide
+MESH:D007737,Kynurenine,1,1,kynurenine
+MESH:D008130,Lomustine,1,1,lomustine
+MESH:D008559,Memantine,1,1,memantine
+MESH:D008715,Methionine,1,1,l-Methionine
+MESH:D008911,Minocycline,1,1,minocycline
+MESH:D009573,Nitrites,1,1,nitrite
+MESH:D009712,Nucleotides Cyclic,1,1,Cyclic Nucleotide
+MESH:D010455,Peptides,1,1,peptides
+MESH:D010545,Peroxides,1,1,peroxide
+MESH:D010743,Phospholipids,1,1,phospholipid
+MESH:D010758,Phosphorus,1,1,P
+MESH:D011108,Polymers,1,1,Polymer
+MESH:D011136,Polysorbates,1,1,Tween 20
+MESH:D011189,Potassium Chloride,1,1,KCl
+MESH:D011241,Prednisone,1,1,prednisone
+MESH:D011419,Propidium,1,1,propidium iodide
+MESH:D013431,Sulfates,1,1,sulphates
+MESH:D013629,Tamoxifen,1,1,tamoxifen
+MESH:D013634,Tannins,1,1,tannins
+MESH:D013667,Technetium,1,1,technetium-99m
+MESH:D013713,Teniposide,1,1,teniposide
+MESH:D013729,Terpenes,1,1,terpenoids
+MESH:D013739,Testosterone,1,1,testosterone
+MESH:D013852,Thiotepa,1,1,thiotepa
+MESH:D013972,Thyrotropin,1,1,thyroid stimulating hormone
+MESH:D014052,Toluidines,1,1,toluidine
+MESH:D014280,Triglycerides,1,1,triglycerides
+MESH:D014520,Urethane,1,1,urethane
+MESH:D014750,Vincristine,1,1,vincristine
+MESH:D015649,Pentostatin,1,1,DCF
+MESH:D015774,Ganciclovir,1,1,ganciclovir
+MESH:D016650,Fluorescein-5-isothiocyanate,1,1,FITC
+MESH:D019344,Lactic Acid,1,1,lactic acid
+MESH:D036145,Ginsenosides,1,1,ginsenoside
+MESH:D039821,Monoterpenes,1,1,monoterpenes
+MESH:D039823,Iridoids,1,1,iridoids
+MESH:D063388,Endocannabinoids,1,1,endocannabinoid

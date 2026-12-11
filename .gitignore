@@ -1,0 +1,5 @@
+# PubTator3 responses downloaded by scripts/entities.py
+cache/
+
+__pycache__/
+.env

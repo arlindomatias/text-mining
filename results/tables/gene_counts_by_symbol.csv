@@ -1,0 +1,262 @@
+symbol,n_mentions,n_articles,ncbi_gene_ids,mentions_found
+TNF,140,70,21926; 24835; 7124,Tnf; TNF; TNF alpha; TNF- alpha; TNF-alpha; TNFAlpha; TNFalpha; tumor necrosis factor; tumor necrosis factor alpha; tumor necrosis factor-alpha; tumour necrosis factor
+IL1B,69,38,16176; 24494; 3553,IL-1beta; Il-1beta; interleukin (IL)-1beta; interleukin 1 beta; interleukin 1beta; interleukin-1 beta; Interleukin-1 beta; interleukin-1beta; Interleukin-1beta
+BDNF,104,35,12064; 24225; 627,Bdnf; BDNF; brain derived neurotrophic factor; brain-derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor
+IL6,58,35,16193; 24498; 3569,IL-6; IL6; interleukin 6; Interleukin-6; interleukin-6
+CASP3,36,28,12367; 25402; 25402;58918; 836; 836;840,caspase 3; caspase-3; Caspase-3; caspase-3/7; caspases -3 and -9
+ACHE,46,25,11423; 114549; 43; 83817,acetylcholinesterase; Acetylcholinesterase; AChE; AchE
+CAT,31,23,12359; 24248; 40048; 847,CAT; catalase
+NFE2L2,55,20,18024; 4780; 83619,NRF-2; Nrf-2; Nrf2; nuclear factor E2-related factor 2; nuclear factor erythroid 2-related factor 2; nuclear factor erythroid 2-related factor-2; nuclear factor-erythroid 2-related factor 2
+GFAP,41,20,14580; 24387; 2670,GFAP; glial fibrillary acid protein; Glial fibrillary acidic protein; glial fibrillary acidic protein
+AKT1,22,14,11651; 207; 24185,Akt; AKT; AKT1
+IL10,18,14,16153; 25325; 3586,IL-10; Interleukin-10; interleukin-10
+IL4,27,12,16189; 287287; 3565,IL-4; interleukin 4
+NFKB1,19,11,18033; 4790; 81736,NF-kappaB; NF-kB; NF-KB; nuclear factor kappa B; Nuclear factor kappa B
+BAX,14,11,12028; 24887; 581,BAX; Bax
+HMOX1,19,10,24451; 3162,heme oxygenase-1; hemeoxygenase-1; HO-1
+BCL2,11,10,24224; 596,Bcl-2; BCL2; Bcl2
+APOE,26,9,25728; 348,APOE; ApoE; APOE2; APOE4; apolipoprotein; apolipoprotein E; Apolipoprotein E; apolipoprotein E 4; apolipoprotein E epsilon4; apolipoprotein E4
+GSK3B,41,8,2932; 56637; 84027,glycogen synthase kinase 3beta; glycogen synthase kinase-3 beta; Glycogen Synthase Kinase-3 beta; glycogen synthase kinase-3beta; Glycogen synthase kinase-3beta; GSK-3beta; GSK3 beta; GSK3beta
+SIRT1,21,8,23411; 309757,Sirt-1; SIRT-1; SIRT1; Sirtuin 1; Sirtuin-1; Sirtuin1
+RELA,9,7,309165; 5970,NF-kB; p65
+VEGFA,24,6,7422,Vascular endothelial growth factor; vascular endothelial growth factor; VEGF
+NTRK2,12,6,18212; 25054; 4915,TrkB; TrKB; tropomyosin receptor kinase B; tropomyosin-related kinase B
+CASP1,9,6,25166; 834,caspase-1; Cysteinyl Aspartate Protease-1
+PPARGC1A,9,6,19017; 83516,peroxisome proliferator-activated receptor gamma coactivator 1-alpha; PGC-1alpha; PGC1-alpha
+DLG4,6,6,13385; 29495,Postsynaptic density protein 95; postsynaptic density protein 95; PSD95
+ERBB2,26,5,2064,epidermal growth factor receptor 2; HER 2; HER-2; HER2
+NLRP3,20,5,216799; 287362,NLRP3; Nod-like receptor pyrin containing 3; NOD-like receptor-3; nucleotide-binding oligomerization domain-like receptor protein 3
+CTNNB1,15,5,12387; 84353,beta-catenin; beta-Catenin
+MTOR,13,5,2475; 56717; 56718,mammalian target of rapamycin; mTOR
+DFNA34,12,5,114548,NLR Family Pyrin Domain Containing 3; NLRP3; nucleotide-binding oligomerization domain-like receptor family pyrin domain-containing 3
+AIF1,9,5,199; 29427,IBA-1; Iba-1; Iba1; ionized calcium-binding adaptor molecule 1
+COX2,9,5,17709; 26198,COX-2; COX-II; COX2; cyclooxygenase (COX-2
+CREB1,8,5,12912; 1385; 81646,cAMP response element binding protein; cAMP response element-binding protein; CREB
+MAPK1,8,5,26413; 5594,ERK; ERK2; extracellular signal regulated kinase; extracellular signal-regulated kinase 1/2; extracellular-regulated kinase
+SYT1,5,5,25716,p65
+APOA1,18,4,11806; 335,ApoA-I; APOA1; ApoA1; Apolipoprotein A-I; apolipoprotein A-I; apolipoprotein A1
+IGF1,12,4,24482; 3479,IGF-1; insulin-like growth factor 1; insulin-like growth factor-1
+PTGS2,12,4,19225; 29527; 5743,COX-2; Cyclooxygenase-2; cyclooxygenase-2
+CXCL8,7,4,3576,IL-8; interleukin-8
+IL1A,7,4,24493; 3552; 3552;3569,IL-1alpha; Interleukin-1 alpha; interleukins 1 and 6
+NOS2,6,4,18126; 24599,inducible nitric oxide synthase; iNOS
+IBA1,5,4,114737,IBA-1; Iba-1; IBA1; Iba1
+IFNG,5,4,3458,IFN-gamma; IFNgamma; interferon-gamma
+IL18,5,4,29197; 3606,IL-18; interleukin-18
+MAPK3,5,4,26417;26413; 50689;116590; 5595;5594,ERK1/2; Erk1/2
+SYP,4,4,20977; 24804,synaptophysin
+TP53,4,4,24842; 7157,p53; TP-53
+ADORA2A,12,3,11540; 135, receptor; A2AR
+CSF2,10,3,1437,GM-CSF; granulocyte-macrophage colony stimulating factor; granulocyte-macrophage colony-stimulating factor
+EPO,10,3,2056; 24335,EPO; erythropoietin
+DDIT3,8,3,1649,C/EBP homologous protein; CHOP
+GSR,8,3,116686; 14782,glutathione reductase; GR
+NEFL,8,3,4747; 83613,Neurofilament light chain; neurofilament light-chain; NF-L; NfL
+TLR4,8,3,29260,TLR-4; TLR4; Tol-like receptor 4; toll-like receptor-4
+PRKAA2,7,3,5563; 78975,adenosine monophosphate-activated protein kinase; AMPK
+WNT2,7,3,114487,Wnt; wnt
+HMGB1,6,3,25459; 3146,HMGB1
+SOD2,6,3,20656; 24787; 6648,manganese superoxide dismutase; MnSOD
+CSF1R,5,3,12978; 1436,colony stimulating factor 1 receptor; colony stimulating factor-1 receptor; colony-stimulating factor 1 receptor; CSF1R
+IL2,5,3,3558,IL-2
+MAPK14,5,3,1432; 81649,p-38 MAPK; p-38 mitogen-activated protein kinase; p38 mitogen-activated protein kinase
+TJP1,5,3,21872; 292994; 7082,ZO-1; zonula occludens-1
+TRP53-PS,5,3,22060,p53
+CRP,4,3,1401,C-reactive protein; CRP
+HSPA5,4,3,25617; 3309,BiP; GRP-78; GRP78; immunoglobulin heavy-chain binding protein
+SOD1,4,3,39251; 6647,SOD; superoxide dismutase
+MBP,3,3,17196; 24547; 4155,MBP; myelin basic protein
+COMT,17,2,1312,catechol-O-methyltransferase; COMT
+DNM1,11,2,13429; 1759,DNM1; dynamin-1; Dynamin-1
+HDAC6,11,2,15185,HDAC6; histone deacetylase 6
+AGER,9,2,177; 81722,RAGE; Receptor for Advanced Glycation Endproducts
+HPGDS,7,2,54486,glutathione-S-transferase; GST
+CHRNA4,6,2,1137,nAChR; nicotinic acetylcholine receptor
+WNT3A,6,2,22416; 303181,Wnt-3a; Wnt3a
+ABCC1,5,2,17250,MRP-1; MRP1; multidrug-resistant protein-1
+CASP4,5,2,837,caspase 4
+H2BC1,5,2,24829,histone
+PIK3R1,5,2,5295,phosphatidylinositol 3-kinase; phosphoinositol-3-kinase; PI3K
+APP,4,2,351,Abeta
+DCX,4,2,13193; 84394,DCX; doublecortin
+ESR1,4,2,2099,ER; Estrogen Receptor; estrogen-receptor
+MLKL,4,2,690743; 74568,MLKL
+PYCARD,4,2,282817; 29108,apoptosis-associated speck-like protein; ASC
+CAMK2G,3,2,12325; 818,calmodulin-dependent protein kinase II; CaMKII
+CD68,3,2,968,CD68
+CXCL1,3,2,14825; 81503,CXCL-1; CXCL1; GRO
+CYP2B10,3,2,13088,p16
+EIF2A,3,2,83939,eIF-2alpha; eIF2alpha
+GPX1,3,2,24404,GPx-1; GSH-Px
+MAOA,3,2,29253; 29253;25750,MAO; monoamine oxidase-A and B
+MAPK8,3,2,116554; 5599,c-jun N-terminal kinases; JNK
+MKI67,3,2,17345,Ki-67
+SLC5A2,3,2,64522; 6524,SGLT-2; sodium glucose co-transporter-2; sodium-glucose co-transporter-2
+AQP4,2,2,11829,Aqp4; aquaporin 4
+BECN1,2,2,114558; 8678,Beclin-1; beclin-1
+FGF2,2,2,2247; 54250,FGF-2; FGF2
+NUP62,2,2,18226; 23636,p62
+P53-PS,2,2,301300,p53; P53
+PCNA,2,2,5111,PCNA
+TNFA,2,2,405785,TNF-alpha
+TOP2A,2,2,7153,topoisomerase II
+TXK,2,2,7294,tyrosine kinase
+PTPRO,13,1,19277,PTPRO; Ptpro
+RYR2,12,1,20191,ryanodine receptor type 2; RyR2
+EPHX2,11,1,13850; 2053,sEH; soluble epoxide hydrolase
+PRSS12,11,1,19142,Motopsin; motopsin
+ALDH2,10,1,217,Aldehyde dehydrogenase 2; aldehyde dehydrogenase 2; ALDH2
+NR4A1,10,1,3164,hormone receptor; HR
+ASCL1,9,1,17172,Ascl1
+MET,8,1,24553,MET
+NAMPT,8,1,10135,NAMPT; nicotinamide phosphoribosyl transferase
+KDR,6,1,3791,vascular endothelial growth factor receptor 2; VEGFR; VEGFR2
+SIGMAR1,6,1,10280,Sig-1R; Sig-1R.; sigma-1 receptor
+SLC6A3,6,1,6531,DAT; dopamine transporter
+BRCA1,5,1,672,BRCA; BRCA1
+CHAT,5,1,12647,ChAT
+AADAT,4,1,29416,KATII; kynurenine aminotransferase II
+BRCA2,4,1,675,BRCA2
+GSDMD,4,1,79792,gasdermin-D; GSDMD
+MME,4,1,4311,NEP; neprilysin
+NCS1,4,1,23413,NCS-1; neuronal calcium sensor 1
+OXT,4,1,5020,oxytocin
+PIEZO2,4,1,63895,PIEZO2
+AGTR1,3,1,185,Agtr1b; angiotensin II type 1 receptor; AT1R
+CCR5,3,1,12774,C-C chemokine receptor 5; CCR5
+DLGAP2,3,1,116681,postsynaptic density-95; PSD-95
+ITPR1,3,1,16438,InsP3R
+MYD88,3,1,301059,MYD88
+PGR,3,1,5241,PR; Progesterone Receptor
+PTN,3,1,19242,Pleiotrophin; PTN
+SLC9C1,3,1,285335,Na+/H+ exchanger; NHE
+TAC1,3,1,6863,SP; substance P
+TACR1,3,1,6869,neurokinin-1 receptor; NK-1R
+TLR2,3,1,310553,TLR2
+TNP2,3,1,7142,TP2
+TSPO,3,1,706,TSPO
+VTN,3,1,22370,Vitronectin; VTN
+ADA,2,1,24165,ADA; adenosine deaminase
+AGTR2,2,1,186,Agtr2; angiotensin II type 2 receptor
+ATF6,2,1,22926,activating Transcription Factor 6; ATF-6
+CASP9,2,1,58918,caspase-9
+CCL2,2,1,6347,MCP-1
+CCL5,2,1,6352,"RANTES; regulated on activation, normal T cell expressed and secreted"
+CDKN1A,2,1,12575,p21
+CLDN5,2,1,12741,Claudin-5
+CX3CR1,2,1,171056,Cx3cr1; fractalkine receptor
+EPHB1,2,1,24338,ERK
+F11R,2,1,16456,JAM; Junctional Adhesion Molecule
+FOXO3,2,1,294515,FoxO3a
+H2AX,2,1,15270,gamma-H2AX
+IGKV4-1,2,1,28908,beta 3
+INS,2,1,3630,insulin
+IRS1,2,1,25467,IRS-1
+MAP2,2,1,17756,MAP-2; microtubule associated protein-2
+MIR132,2,1,406921,miR-132
+MIR146A,2,1,406938,miR-146a
+MPRIP,2,1,26936,RIP3
+NOX1,2,1,114243,NOX-1
+NOX4,2,1,85431,NADPH oxidase 4; NOX4
+NR1I3,2,1,9970,CAR; chimeric antigen receptor
+PARP1,2,1,25591,PARP-1
+PDE4A,2,1,5141,PDE-4; phosphodiesterase-4
+PLP1,2,1,18823,Plp
+PRDX1,2,1,18477,peroxiredoxin 1; PRX-1
+PRKCA,2,1,18750,PKCalpha; protein kinase C alpha
+PVALB,2,1,19293,Parvalbumin; parvalbumin
+SDC2,2,1,15529,syndecan-2
+SLC31A1,2,1,171135,copper transporter-1; CTR1
+SOD3,2,1,20657,SOD3
+TFAM,2,1,83474,TFAM
+TPI1,2,1,21991,TPI; Triose phosphate isomerase
+TRIM63,2,1,140939,MuRF-1
+VSNL1,2,1,26950,Visinin like protein 1; VLP1
+ACE2,1,1,59272,ACE2
+ADORA3,1,1,11542,Adora3
+ANXA5,1,1,308,annexin V
+ATF4,1,1,468,ATF-4
+ATG5,1,1,9474,Atg5
+ATXN3,1,1,110616,Atxn3
+CAMK2D,1,1,108058,CaMKII
+CCL3,1,1,20302,CCL3
+CCL4,1,1,20303,CCL4
+CDKN2A,1,1,12578,p16
+CHRNA2,1,1,170945,AChR
+CLDN1,1,1,9076,claudin-1
+CPOX,1,1,304024,COX
+CRMP1,1,1,12933,DRP1
+DGKA,1,1,1606,DGKA
+DHFR,1,1,1719,dihydrofolate reductase
+DNMT1,1,1,1786,DNMT1
+DNTT,1,1,21673,terminal deoxynucleotidyl transferase
+DPP4,1,1,1803,DPP-4
+ECE2,1,1,9718,ECE2
+EGR1,1,1,13653,Egr-1
+EIF2AK3,1,1,9451,PERK
+ELANE,1,1,1991,HNE
+EPHA4,1,1,13838,EPHA4
+ERBB4,1,1,13869,Erbb4
+ETFA,1,1,2108,ETFA
+FDXR,1,1,14149,AR
+FIS1,1,1,66437,FIS1
+FKBP1B,1,1,14226,calstabin2
+FOS,1,1,14281,c-Fos
+FOXO1,1,1,84482,FOXO-1
+FOXP2,1,1,93986,FOXP2
+GPT,1,1,76282,ALT
+GRIA1,1,1,14799,GluA1
+GRIA2,1,1,14800,Gria2
+GSTK1,1,1,373156,glutathione S-transferases
+HMGCR,1,1,25675,3-hydroxy 3-methylglutaryl co-enzyme A (HMG Co-A) reductase
+HNF1A,1,1,21405,TCF-1
+HTR3A,1,1,79246,5-HT3
+IGF1R,1,1,3480,IGF-IR
+IL1RN,1,1,3557,Interleukin-1 receptor antagonist
+IL6ST,1,1,16195,gp130
+KCNB1,1,1,16500,Kcnb1
+KHDRBS1,1,1,117268,P62
+KLF5,1,1,688,KLF5
+LRRTM4,1,1,243499,Lrrtm4
+MAP1LC3A,1,1,66734,LC3
+MAPKAPK2,1,1,17164,Mapkapk2
+MAPT,1,1,4137,Tau
+MCPT1,1,1,17224,MCP-1
+MECP2,1,1,4204,MeCP2
+MFN2,1,1,170731,MFN2
+MIR199A2,1,1,100314245,miR-199a-
+MIR21,1,1,100314000,miR-21-
+MYT1L,1,1,23040,MYT1L.
+NEFM,1,1,24588,NF-M
+NEUROD1,1,1,18012,NeuroD1
+NOTCH1,1,1,18128,NOTCH1
+NRG1,1,1,211323,Nrg1
+NRXN3,1,1,18191,Nrxn3
+OLIG2,1,1,304103,Olig2
+OPALIN,1,1,361757,Opalin
+OXTR,1,1,5021,oxytocin receptor
+PECAM1,1,1,18613,CD31
+PIN1,1,1,23988,Pin1
+PON3,1,1,312086,PON-3
+PPARG,1,1,19016,peroxisome proliferator activated receptor (PPAR)-gamma
+PPFIBP2,1,1,8495,PPFIBP2
+PTK2B,1,1,2185,protein kinase B
+RBFOX3,1,1,287847,NeuN
+REN,1,1,5972,renin
+RHOT1,1,1,55288,Miro-1
+RIPK1,1,1,306886,RIPK1
+RIPK3,1,1,246240,RIPK3
+RPS6KA1,1,1,6195,RPS6KA1
+S100B,1,1,20203,s100b
+SLC17A5,1,1,235504,AST
+SLC17A6,1,1,140919,vGlut2
+SLC25A2,1,1,83884,ORNT2
+SLC32A1,1,1,22348,vGAT
+SOX10,1,1,20665,Sox10
+SOX2,1,1,20674,Sox2
+SRC,1,1,20779,SRC
+STING1,1,1,498840,STING
+SYN1,1,1,24949,synapsin-1
+TGM2,1,1,7052,transglutaminase 2
+UBE2V1,1,1,7335,UBE2V1
+USP6NL,1,1,9712,USP6NL
