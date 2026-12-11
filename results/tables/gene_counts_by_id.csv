@@ -1,21 +1,21 @@
 ncbi_gene_id,name,n_mentions,n_articles,mentions_found
-7124,TNF,65,31,Tnf; TNF; TNF alpha; TNF-alpha; TNFAlpha; TNFalpha; tumor necrosis factor; tumor necrosis factor alpha; tumor necrosis factor-alpha; tumour necrosis factor
+7124,TNF,65,31,TNF; Tnf; TNF alpha; TNF-alpha; TNFAlpha; TNFalpha; tumor necrosis factor; tumor necrosis factor alpha; tumor necrosis factor-alpha; tumour necrosis factor
 24835,Tnf,41,25,TNF- alpha; TNF-alpha; TNFalpha; tumor necrosis factor alpha; tumor necrosis factor-alpha
-83817,Ache,39,20,acetylcholinesterase; Acetylcholinesterase; AChE; AchE
-3553,IL1B,42,19,IL-1beta; interleukin (IL)-1beta; interleukin 1 beta; interleukin-1 beta; Interleukin-1 beta; interleukin-1beta
-3569,IL6,29,18,IL-6; interleukin-6; Interleukin-6
-24494,Il1b,26,18,IL-1beta; Il-1beta; interleukin (IL)-1beta; interleukin 1beta; interleukin-1beta; Interleukin-1beta
+83817,Ache,39,20,Acetylcholinesterase; acetylcholinesterase; AChE; AchE
+3553,IL1B,42,19,IL-1beta; interleukin (IL)-1beta; interleukin 1 beta; Interleukin-1 beta; interleukin-1 beta; interleukin-1beta
+3569,IL6,29,18,IL-6; Interleukin-6; interleukin-6
+24494,Il1b,26,18,IL-1beta; Il-1beta; interleukin (IL)-1beta; interleukin 1beta; Interleukin-1beta; interleukin-1beta
 21926,Tnf,34,16,TNF; TNF-alpha; TNFalpha; tumor necrosis factor alpha; tumor necrosis factor-alpha
 25402,Casp3,19,16,caspase 3; caspase-3
-627,BDNF,47,15,BDNF; brain derived neurotrophic factor; brain-derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor
+627,BDNF,47,15,BDNF; brain derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor; brain-derived neurotrophic factor
 24248,Cat,20,14,CAT; catalase
-24225,Bdnf,41,12,BDNF; brain derived neurotrophic factor; brain-derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor
+24225,Bdnf,41,12,BDNF; brain derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor; brain-derived neurotrophic factor
 24498,Il6,18,11,IL-6; IL6; interleukin 6; interleukin-6
 4780,NFE2L2,28,10,Nrf-2; Nrf2; nuclear factor E2-related factor 2; nuclear factor erythroid 2-related factor 2; nuclear factor erythroid 2-related factor-2; nuclear factor-erythroid 2-related factor 2
 12064,Bdnf,16,9,BDNF; Bdnf; brain-derived neurotrophic factor
 24387,Gfap,15,9,GFAP; glial fibrillary acid protein; glial fibrillary acidic protein
 836,CASP3,14,9,caspase 3; Caspase-3; caspase-3
-348,APOE,22,8,APOE; APOE2; APOE4; apolipoprotein; apolipoprotein E; Apolipoprotein E; apolipoprotein E 4; apolipoprotein E epsilon4; apolipoprotein E4
+348,APOE,22,8,APOE; APOE2; APOE4; apolipoprotein; Apolipoprotein E; apolipoprotein E; apolipoprotein E 4; apolipoprotein E epsilon4; apolipoprotein E4
 4790,NFKB1,12,7,NF-kappaB; nuclear factor kappa B
 24887,Bax,10,7,BAX; Bax
 3586,IL10,10,7,IL-10; Interleukin-10; interleukin-10
@@ -26,14 +26,14 @@ ncbi_gene_id,name,n_mentions,n_articles,mentions_found
 16193,Il6,11,6,IL-6; interleukin 6; interleukin-6
 847,CAT,8,6,catalase
 2064,ERBB2,26,5,epidermal growth factor receptor 2; HER 2; HER-2; HER2
-84027,Gsk3b,19,5,glycogen synthase kinase 3beta; glycogen synthase kinase-3 beta; Glycogen Synthase Kinase-3 beta; glycogen synthase kinase-3beta; GSK-3beta
+84027,Gsk3b,19,5,glycogen synthase kinase 3beta; Glycogen Synthase Kinase-3 beta; glycogen synthase kinase-3 beta; glycogen synthase kinase-3beta; GSK-3beta
 2670,GFAP,14,5,GFAP; Glial fibrillary acidic protein
 114548,DFNA34,12,5,NLR Family Pyrin Domain Containing 3; NLRP3; nucleotide-binding oligomerization domain-like receptor family pyrin domain-containing 3
-309757,Sirt1,12,5,Sirt-1; SIRT-1; SIRT1; Sirtuin1
+309757,Sirt1,12,5,SIRT-1; Sirt-1; SIRT1; Sirtuin1
 3162,HMOX1,10,5,heme oxygenase-1; hemeoxygenase-1; HO-1
 207,AKT1,9,5,Akt; AKT1
 24451,Hmox1,9,5,heme oxygenase-1; HO-1
-24185,Akt1,8,5,Akt; AKT
+24185,Akt1,8,5,AKT; Akt
 83516,Ppargc1a,8,5,peroxisome proliferator-activated receptor gamma coactivator 1-alpha; PGC-1alpha; PGC1-alpha
 16189,Il4,7,5,IL-4
 309165,Rela,7,5,NF-kB
@@ -43,12 +43,12 @@ ncbi_gene_id,name,n_mentions,n_articles,mentions_found
 596,BCL2,5,5,Bcl-2; BCL2
 287362,Nlrp3,17,4,NLRP3; Nod-like receptor pyrin containing 3; NOD-like receptor-3; nucleotide-binding oligomerization domain-like receptor protein 3
 18024,Nfe2l2,14,4,Nrf2; nuclear factor E2-related factor 2
-84353,Ctnnb1,10,4,beta-catenin; beta-Catenin
+84353,Ctnnb1,10,4,beta-Catenin; beta-catenin
 3576,CXCL8,7,4,IL-8; interleukin-8
 26198,COX2,6,4,COX-2; COX-II; cyclooxygenase (COX-2
 29427,Aif1,6,4,IBA-1; Iba-1; Iba1; ionized calcium-binding adaptor molecule 1
 114737,Iba1,5,4,IBA-1; Iba-1; IBA1; Iba1
-11651,Akt1,5,4,Akt; AKT
+11651,Akt1,5,4,AKT; Akt
 3458,IFNG,5,4,IFN-gamma; IFNgamma; interferon-gamma
 16153,Il10,4,4,IL-10
 335,APOA1,15,3,ApoA-I; APOA1; ApoA1; Apolipoprotein A-I; apolipoprotein A-I; apolipoprotein A1
@@ -72,7 +72,7 @@ ncbi_gene_id,name,n_mentions,n_articles,mentions_found
 7157,TP53,3,3,p53
 1312,COMT,17,2,catechol-O-methyltransferase; COMT
 15185,Hdac6,11,2,HDAC6; histone deacetylase 6
-1759,DNM1,9,2,DNM1; dynamin-1; Dynamin-1
+1759,DNM1,9,2,DNM1; Dynamin-1; dynamin-1
 56637,Gsk3b,9,2,GSK3 beta; GSK3beta
 4747,NEFL,7,2,Neurofilament light chain; neurofilament light-chain; NfL
 54486,Hpgds,7,2,glutathione-S-transferase; GST
@@ -102,10 +102,10 @@ ncbi_gene_id,name,n_mentions,n_articles,mentions_found
 24404,Gpx1,3,2,GPx-1; GSH-Px
 25054,Ntrk2,3,2,TrkB; tropomyosin-related kinase B
 3309,HSPA5,3,2,BiP; GRP-78; immunoglobulin heavy-chain binding protein
-4915,NTRK2,3,2,TrkB; TrKB
+4915,NTRK2,3,2,TrKB; TrkB
 50689;116590,Mapk3,3,2,ERK1/2; Erk1/2
 6647,SOD1,3,2,SOD; superoxide dismutase
-81736,Nfkb1,3,2,NF-kB; NF-KB; Nuclear factor kappa B
+81736,Nfkb1,3,2,NF-KB; NF-kB; Nuclear factor kappa B
 83939,EIF2A,3,2,eIF-2alpha; eIF2alpha
 968,CD68,3,2,CD68
 11829,Aqp4,2,2,Aqp4; aquaporin 4
@@ -115,7 +115,7 @@ ncbi_gene_id,name,n_mentions,n_articles,mentions_found
 18126,Nos2,2,2,iNOS
 20977,Syp,2,2,synaptophysin
 24804,Syp,2,2,synaptophysin
-301300,p53-ps,2,2,p53; P53
+301300,p53-ps,2,2,P53; p53
 3552,IL1A,2,2,IL-1alpha; Interleukin-1 alpha
 405785,tnfa,2,2,TNF-alpha
 5111,PCNA,2,2,PCNA

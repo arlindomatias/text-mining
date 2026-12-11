@@ -132,6 +132,12 @@ MESH_CHECK_TAGS = {
 }
 
 
+def most_common(counter, n=None):
+    """Counter.most_common with ties broken alphabetically, so results are reproducible."""
+    items = sorted(counter.items(), key=lambda kv: (-kv[1], str(kv[0])))
+    return items if n is None else items[:n]
+
+
 def norm_keyword(k):
     return re.sub(r'\s+', ' ', k.strip().lower())
 

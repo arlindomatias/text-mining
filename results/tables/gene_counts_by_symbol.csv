@@ -1,32 +1,32 @@
 symbol,n_mentions,n_articles,ncbi_gene_ids,mentions_found
-TNF,140,70,21926; 24835; 7124,Tnf; TNF; TNF alpha; TNF- alpha; TNF-alpha; TNFAlpha; TNFalpha; tumor necrosis factor; tumor necrosis factor alpha; tumor necrosis factor-alpha; tumour necrosis factor
-IL1B,69,38,16176; 24494; 3553,IL-1beta; Il-1beta; interleukin (IL)-1beta; interleukin 1 beta; interleukin 1beta; interleukin-1 beta; Interleukin-1 beta; interleukin-1beta; Interleukin-1beta
-BDNF,104,35,12064; 24225; 627,Bdnf; BDNF; brain derived neurotrophic factor; brain-derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor
+TNF,140,70,21926; 24835; 7124,TNF; Tnf; TNF alpha; TNF- alpha; TNF-alpha; TNFAlpha; TNFalpha; tumor necrosis factor; tumor necrosis factor alpha; tumor necrosis factor-alpha; tumour necrosis factor
+IL1B,69,38,16176; 24494; 3553,IL-1beta; Il-1beta; interleukin (IL)-1beta; interleukin 1 beta; interleukin 1beta; Interleukin-1 beta; interleukin-1 beta; Interleukin-1beta; interleukin-1beta
+BDNF,104,35,12064; 24225; 627,BDNF; Bdnf; brain derived neurotrophic factor; Brain-Derived Neurotrophic Factor; Brain-derived neurotrophic factor; brain-derived neurotrophic factor
 IL6,58,35,16193; 24498; 3569,IL-6; IL6; interleukin 6; Interleukin-6; interleukin-6
-CASP3,36,28,12367; 25402; 25402;58918; 836; 836;840,caspase 3; caspase-3; Caspase-3; caspase-3/7; caspases -3 and -9
-ACHE,46,25,11423; 114549; 43; 83817,acetylcholinesterase; Acetylcholinesterase; AChE; AchE
+CASP3,36,28,12367; 25402; 25402;58918; 836; 836;840,caspase 3; Caspase-3; caspase-3; caspase-3/7; caspases -3 and -9
+ACHE,46,25,11423; 114549; 43; 83817,Acetylcholinesterase; acetylcholinesterase; AChE; AchE
 CAT,31,23,12359; 24248; 40048; 847,CAT; catalase
 NFE2L2,55,20,18024; 4780; 83619,NRF-2; Nrf-2; Nrf2; nuclear factor E2-related factor 2; nuclear factor erythroid 2-related factor 2; nuclear factor erythroid 2-related factor-2; nuclear factor-erythroid 2-related factor 2
 GFAP,41,20,14580; 24387; 2670,GFAP; glial fibrillary acid protein; Glial fibrillary acidic protein; glial fibrillary acidic protein
-AKT1,22,14,11651; 207; 24185,Akt; AKT; AKT1
+AKT1,22,14,11651; 207; 24185,AKT; Akt; AKT1
 IL10,18,14,16153; 25325; 3586,IL-10; Interleukin-10; interleukin-10
 IL4,27,12,16189; 287287; 3565,IL-4; interleukin 4
-NFKB1,19,11,18033; 4790; 81736,NF-kappaB; NF-kB; NF-KB; nuclear factor kappa B; Nuclear factor kappa B
+NFKB1,19,11,18033; 4790; 81736,NF-kappaB; NF-KB; NF-kB; Nuclear factor kappa B; nuclear factor kappa B
 BAX,14,11,12028; 24887; 581,BAX; Bax
 HMOX1,19,10,24451; 3162,heme oxygenase-1; hemeoxygenase-1; HO-1
 BCL2,11,10,24224; 596,Bcl-2; BCL2; Bcl2
-APOE,26,9,25728; 348,APOE; ApoE; APOE2; APOE4; apolipoprotein; apolipoprotein E; Apolipoprotein E; apolipoprotein E 4; apolipoprotein E epsilon4; apolipoprotein E4
-GSK3B,41,8,2932; 56637; 84027,glycogen synthase kinase 3beta; glycogen synthase kinase-3 beta; Glycogen Synthase Kinase-3 beta; glycogen synthase kinase-3beta; Glycogen synthase kinase-3beta; GSK-3beta; GSK3 beta; GSK3beta
-SIRT1,21,8,23411; 309757,Sirt-1; SIRT-1; SIRT1; Sirtuin 1; Sirtuin-1; Sirtuin1
+APOE,26,9,25728; 348,APOE; ApoE; APOE2; APOE4; apolipoprotein; Apolipoprotein E; apolipoprotein E; apolipoprotein E 4; apolipoprotein E epsilon4; apolipoprotein E4
+GSK3B,41,8,2932; 56637; 84027,glycogen synthase kinase 3beta; Glycogen Synthase Kinase-3 beta; glycogen synthase kinase-3 beta; Glycogen synthase kinase-3beta; glycogen synthase kinase-3beta; GSK-3beta; GSK3 beta; GSK3beta
+SIRT1,21,8,23411; 309757,SIRT-1; Sirt-1; SIRT1; Sirtuin 1; Sirtuin-1; Sirtuin1
 RELA,9,7,309165; 5970,NF-kB; p65
 VEGFA,24,6,7422,Vascular endothelial growth factor; vascular endothelial growth factor; VEGF
-NTRK2,12,6,18212; 25054; 4915,TrkB; TrKB; tropomyosin receptor kinase B; tropomyosin-related kinase B
+NTRK2,12,6,18212; 25054; 4915,TrKB; TrkB; tropomyosin receptor kinase B; tropomyosin-related kinase B
 CASP1,9,6,25166; 834,caspase-1; Cysteinyl Aspartate Protease-1
 PPARGC1A,9,6,19017; 83516,peroxisome proliferator-activated receptor gamma coactivator 1-alpha; PGC-1alpha; PGC1-alpha
 DLG4,6,6,13385; 29495,Postsynaptic density protein 95; postsynaptic density protein 95; PSD95
 ERBB2,26,5,2064,epidermal growth factor receptor 2; HER 2; HER-2; HER2
 NLRP3,20,5,216799; 287362,NLRP3; Nod-like receptor pyrin containing 3; NOD-like receptor-3; nucleotide-binding oligomerization domain-like receptor protein 3
-CTNNB1,15,5,12387; 84353,beta-catenin; beta-Catenin
+CTNNB1,15,5,12387; 84353,beta-Catenin; beta-catenin
 MTOR,13,5,2475; 56717; 56718,mammalian target of rapamycin; mTOR
 DFNA34,12,5,114548,NLR Family Pyrin Domain Containing 3; NLRP3; nucleotide-binding oligomerization domain-like receptor family pyrin domain-containing 3
 AIF1,9,5,199; 29427,IBA-1; Iba-1; Iba1; ionized calcium-binding adaptor molecule 1
@@ -67,7 +67,7 @@ HSPA5,4,3,25617; 3309,BiP; GRP-78; GRP78; immunoglobulin heavy-chain binding pro
 SOD1,4,3,39251; 6647,SOD; superoxide dismutase
 MBP,3,3,17196; 24547; 4155,MBP; myelin basic protein
 COMT,17,2,1312,catechol-O-methyltransferase; COMT
-DNM1,11,2,13429; 1759,DNM1; dynamin-1; Dynamin-1
+DNM1,11,2,13429; 1759,DNM1; Dynamin-1; dynamin-1
 HDAC6,11,2,15185,HDAC6; histone deacetylase 6
 AGER,9,2,177; 81722,RAGE; Receptor for Advanced Glycation Endproducts
 HPGDS,7,2,54486,glutathione-S-transferase; GST
@@ -96,7 +96,7 @@ AQP4,2,2,11829,Aqp4; aquaporin 4
 BECN1,2,2,114558; 8678,Beclin-1; beclin-1
 FGF2,2,2,2247; 54250,FGF-2; FGF2
 NUP62,2,2,18226; 23636,p62
-P53-PS,2,2,301300,p53; P53
+P53-PS,2,2,301300,P53; p53
 PCNA,2,2,5111,PCNA
 TNFA,2,2,405785,TNF-alpha
 TOP2A,2,2,7153,topoisomerase II

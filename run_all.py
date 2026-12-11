@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / 'scripts'))
 
 import bibliometrics  # noqa: E402
 import entities  # noqa: E402
+import string_network  # noqa: E402
 import topics  # noqa: E402
 import word_frequency  # noqa: E402
 
@@ -16,6 +17,7 @@ STEPS = [
     ('Word frequency', word_frequency.main),
     ('Topic modelling', topics.main),
     ('Biomedical entities (PubTator3)', entities.main),
+    ('Protein interaction map (STRING)', string_network.main),
 ]
 
 if __name__ == '__main__':

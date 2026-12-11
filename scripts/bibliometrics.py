@@ -11,7 +11,7 @@ import itertools
 import re
 from collections import Counter
 
-from common import (FIGURES, MESH_CHECK_TAGS, PERIODS, SERIES, BLUE, TEXT, TEXT_2,
+from common import (FIGURES, most_common, MESH_CHECK_TAGS, PERIODS, SERIES, BLUE, TEXT, TEXT_2,
                     barh, clean_mesh, ensure_package, load_corpus, norm_keyword,
                     np, pd, plt, save_table)
 
@@ -120,7 +120,7 @@ def main_information(df):
 def counts_table(items_per_doc, name):
     """Count in how many documents each item appears."""
     counts = Counter(item for items in items_per_doc for item in set(items))
-    return pd.DataFrame(counts.most_common(), columns=[name, 'Articles'])
+    return pd.DataFrame(most_common(counts), columns=[name, 'Articles'])
 
 
 ### Lotka's law
@@ -162,9 +162,10 @@ def plot_lotka(table, beta):
 def cooccurrence_graph(items_per_doc, top_n):
     """Graph of the top_n most frequent items, edges weighted by co-occurrence."""
     freq = Counter(i for items in items_per_doc for i in set(items))
-    keep = {i for i, _ in freq.most_common(top_n)}
+    ranked = [i for i, _ in most_common(freq, top_n)]
+    keep = set(ranked)
     g = nx.Graph()
-    for item in keep:
+    for item in ranked:
         g.add_node(item, freq=freq[item])
     for items in items_per_doc:
         for a, b in itertools.combinations(sorted(set(items) & keep), 2):
@@ -198,11 +199,11 @@ def draw_network(g, title, path, communities=None, label_top=None, seed=42):
                            edgecolors='white', linewidths=1.5)
     labels = {n: n for n in g.nodes}
     if label_top:
-        top = sorted(g.nodes, key=lambda n: -g.nodes[n]['freq'])[:label_top]
+        top = sorted(g.nodes, key=lambda n: (-g.nodes[n]['freq'], n))[:label_top]
         labels = {n: n for n in top}
     texts = [ax.text(*pos[n], lab, fontsize=8, color=TEXT, ha='center', va='center')
              for n, lab in labels.items()]
-    adjust_text(texts, ax=ax)
+    adjust_text(texts, ax=ax, iter_lim=500)
     ax.set_title(title, loc='left', fontweight='bold')
     fig.savefig(path)
     plt.close(fig)
@@ -210,7 +211,7 @@ def draw_network(g, title, path, communities=None, label_top=None, seed=42):
 
 def louvain(g, weight='association', seed=42):
     comms = nx.community.louvain_communities(g, weight=weight, seed=seed, resolution=1.0)
-    comms = sorted(comms, key=lambda c: -sum(g.nodes[n]['freq'] for n in c))
+    comms = sorted(comms, key=lambda c: (-sum(g.nodes[n]['freq'] for n in c), min(c)))
     return {n: i for i, c in enumerate(comms) for n in c}, comms
 
 
@@ -222,7 +223,7 @@ def thematic_map(g, comms):
         nodes = set(nodes)
         internal = sum(d['association'] for a, b, d in g.edges(data=True) if a in nodes and b in nodes)
         external = sum(d['association'] for a, b, d in g.edges(data=True) if (a in nodes) != (b in nodes))
-        top = sorted(nodes, key=lambda n: -g.nodes[n]['freq'])
+        top = sorted(nodes, key=lambda n: (-g.nodes[n]['freq'], n))
         rows.append({
             'cluster': i + 1,
             'label': ' / '.join(top[:2]),
@@ -246,7 +247,7 @@ def plot_thematic_map(tm):
     texts = [ax.text(r['centrality'], r['density'], r['label'], fontsize=8, color=TEXT,
                      ha='center', va='center') for _, r in tm.iterrows()]
     ax.margins(0.15)
-    adjust_text(texts, ax=ax)
+    adjust_text(texts, ax=ax, iter_lim=500)
     ax.axvline(tm['centrality'].median(), color=TEXT_2, lw=1, ls='--')
     ax.axhline(tm['density'].median(), color=TEXT_2, lw=1, ls='--')
     kw = dict(transform=ax.transAxes, fontsize=9, color=TEXT_2, style='italic')
@@ -275,7 +276,7 @@ def thematic_evolution(df, mesh_docs, top=15):
     wide = long.pivot_table(index='term', columns='period', values='share', fill_value=0)
     wide = wide[[p[2] for p in PERIODS]]
     overall = Counter(t for terms in mesh_docs for t in set(terms))
-    keep = [t for t, _ in overall.most_common(top)]
+    keep = [t for t, _ in most_common(overall, top)]
     return long, wide.loc[keep]
 
 
@@ -327,7 +328,7 @@ def plot_ca(ca, inertia):
                    label=f'Cluster {k}', edgecolors='white', linewidths=1)
     texts = [ax.text(r['dim1'], r['dim2'], r['term'], fontsize=7, color=TEXT)
              for _, r in ca.iterrows()]
-    adjust_text(texts, ax=ax, arrowprops=dict(arrowstyle='-', color='#9c9c9c', lw=0.5))
+    adjust_text(texts, ax=ax, iter_lim=500, arrowprops=dict(arrowstyle='-', color='#9c9c9c', lw=0.5))
     ax.axhline(0, color=TEXT_2, lw=0.8)
     ax.axvline(0, color=TEXT_2, lw=0.8)
     ax.set_xlabel(f'Dim 1 ({inertia[0] * 100:.1f}%)')
@@ -429,7 +430,7 @@ def main():
     plot_thematic_map(tm)
 
     long, wide = thematic_evolution(df, mesh_docs)
-    save_table(long.sort_values(['period', 'articles'], ascending=[True, False]),
+    save_table(long.sort_values(['period', 'articles', 'term'], ascending=[True, False, True]),
                'thematic_evolution.csv')
     plot_thematic_evolution(wide)
 

@@ -1,0 +1,63 @@
+string_id,n_articles,n_mentions,corpus_symbols,string_name,annotation,degree,cluster
+9606.ENSP00000398698,70,140,TNF,TNF,"Tumor necrosis factor, membrane form",39,1
+9606.ENSP00000263341,38,69,IL1B,IL1B,Interleukin-1 beta,40,1
+9606.ENSP00000385675,35,58,IL6,IL6,Interleukin-6,41,1
+9606.ENSP00000414303,35,104,BDNF,BDNF,Brain-derived neurotrophic factor,21,3
+9606.ENSP00000311032,28,36,CASP3,CASP3,Caspase-3 subunit p12,31,2
+9606.ENSP00000303211,25,46,ACHE,ACHE,Acetylcholinesterase,1,3
+9606.ENSP00000241052,23,31,CAT,CAT,Catalase,3,4
+9606.ENSP00000253408,20,41,GFAP,GFAP,Glial fibrillary acidic protein,15,3
+9606.ENSP00000380252,20,55,NFE2L2,NFE2L2,Nuclear factor erythroid 2-related factor 2,21,4
+9606.ENSP00000412237,14,18,IL10,IL10,Interleukin-10,30,1
+9606.ENSP00000451828,14,22,AKT1,AKT1,RAC-alpha serine/threonine-protein kinase,32,2
+9606.ENSP00000231449,12,27,IL4,IL4,Interleukin-4,17,1
+9606.ENSP00000293288,11,14,BAX,BAX,Apoptosis regulator BAX,14,2
+9606.ENSP00000226574,11,19,NFKB1,NFKB1,Nuclear factor NF-kappa-B p105 subunit,35,1
+9606.ENSP00000337383,10,32,NLRP3,NLRP3,"NACHT, LRR and PYD domains-containing protein 3",15,1
+9606.ENSP00000216117,10,19,HMOX1,HMOX1,Heme oxygenase 1,18,4
+9606.ENSP00000381185,10,11,BCL2,BCL2,Apoptosis regulator Bcl-2,30,2
+9606.ENSP00000269305,9,11,TP53,TP53,Cellular tumor antigen p53,28,2
+9606.ENSP00000356438,9,21,PTGS2,PTGS2,Prostaglandin G/H synthase 2,25,1
+9606.ENSP00000365227,9,14,AIF1,AIF1,Allograft inflammatory factor 1,12,3
+9606.ENSP00000252486,9,26,APOE,APOE,Apolipoprotein E,11,1
+9606.ENSP00000324806,8,41,GSK3B,GSK3B,Glycogen synthase kinase-3 beta,17,2
+9606.ENSP00000212015,8,21,SIRT1,SIRT1,NAD-dependent protein deacetylase sirtuin-1,19,2
+9606.ENSP00000384273,7,9,RELA,RELA,Transcription factor p65,26,1
+9606.ENSP00000433138,6,9,CASP1,CASP1,Caspase-1 subunit p10,16,1
+9606.ENSP00000352798,6,24,VEGFA,COL18A1,Collagen alpha-1(XVIII) chain,0,0
+9606.ENSP00000497806,6,6,DLG4,DLG4,Disks large homolog 4,8,3
+9606.ENSP00000264867,6,9,PPARGC1A,PPARGC1A,Peroxisome proliferator-activated receptor gamma coactivator 1-alpha,13,2
+9606.ENSP00000277120,6,12,NTRK2,NTRK2,BDNF/NT-3 growth factors receptor,6,2
+9606.ENSP00000215832,5,8,MAPK1,MAPK1,Mitogen-activated protein kinase 1,17,2
+9606.ENSP00000354558,5,13,MTOR,MTOR,Serine/threonine-protein kinase mTOR,24,2
+9606.ENSP00000387699,5,8,CREB1,CREB1,Cyclic AMP-responsive element-binding protein 1,18,2
+9606.ENSP00000495360,5,15,CTNNB1,CTNNB1,Catenin beta-1,21,2
+9606.ENSP00000269571,5,26,ERBB2,ERBB2,Receptor tyrosine-protein kinase erbB-2,10,2
+9606.ENSP00000261205,5,5,SYT1,SYT1,Synaptotagmin-1,2,3
+9606.ENSP00000327251,4,6,NOS2,NOS2,"Nitric oxide synthase, inducible",11,1
+9606.ENSP00000376637,4,12,IGF1,IGF1,Insulin-like growth factor I,16,2
+9606.ENSP00000306512,4,7,CXCL8,CXCL8,Interleukin-8,18,1
+9606.ENSP00000263025,4,5,MAPK3,MAPK3,Mitogen-activated protein kinase 3,25,2
+9606.ENSP00000263233,4,4,SYP,SYP,Synaptophysin,6,3
+9606.ENSP00000229135,4,5,IFNG,IFNG,Interferon gamma,29,1
+9606.ENSP00000236850,4,18,APOA1,APOA1,Truncated apolipoprotein A-I,2,1
+9606.ENSP00000263339,4,7,IL1A,IL1A,Interleukin-1 alpha,19,1
+9606.ENSP00000280357,4,5,IL18,IL18,Interleukin-18,18,1
+9606.ENSP00000229795,3,5,MAPK14,MAPK14,Mitogen-activated protein kinase 14,18,2
+9606.ENSP00000252723,3,10,EPO,EPO,Erythropoietin,5,1
+9606.ENSP00000296871,3,10,CSF2,CSF2,Granulocyte-macrophage colony-stimulating factor,14,1
+9606.ENSP00000286301,3,5,CSF1R,CSF1R,Macrophage colony-stimulating factor 1 receptor,6,3
+9606.ENSP00000270142,3,4,SOD1,SOD1,Superoxide dismutase [Cu-Zn],10,4
+9606.ENSP00000255030,3,4,CRP,CRP,C-reactive protein(1-205),16,1
+9606.ENSP00000226730,3,5,IL2,IL2,Interleukin-2,18,1
+9606.ENSP00000221130,3,8,GSR,GSR,"Glutathione reductase, mitochondrial",7,4
+9606.ENSP00000324173,3,4,HSPA5,HSPA5,Endoplasmic reticulum chaperone BiP,8,2
+9606.ENSP00000348416,3,5,TJP1,TJP1,Tight junction protein ZO-1,6,2
+9606.ENSP00000363089,3,8,TLR4,TLR4,Toll-like receptor 4,27,1
+9606.ENSP00000360290,3,7,PRKAA2,PRKAA2,5'-AMP-activated protein kinase catalytic subunit alpha-2,4,2
+9606.ENSP00000345347,3,6,HMGB1,HMGB1,High mobility group protein B1,12,1
+9606.ENSP00000380958,3,3,MBP,MBP,Myelin basic protein,8,3
+9606.ENSP00000448665,3,8,DDIT3,DDIT3,DNA damage-inducible transcript 3 protein,5,2
+9606.ENSP00000446252,3,6,SOD2,SOD2,"Superoxide dismutase [Mn], mitochondrial",12,4
+9606.ENSP00000482169,3,8,NEFL,NEFL,Neurofilament light polypeptide,5,3
+9606.ENSP00000480012,3,12,ADORA2A,ADORA2A,Adenosine receptor A2a,1,2

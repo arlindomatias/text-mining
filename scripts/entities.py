@@ -97,7 +97,7 @@ def counts_by_id(ann):
            .agg(name=('name', lambda s: s.dropna().mode().iat[0] if s.notna().any() else None),
                 n_mentions=('mention', 'size'),
                 n_articles=('pmid', 'nunique'),
-                mentions_found=('mention', lambda s: '; '.join(sorted(set(s), key=str.lower))))
+                mentions_found=('mention', lambda s: '; '.join(sorted(set(s), key=lambda m: (m.lower(), m)))))
            .reset_index()
            .sort_values(['n_articles', 'n_mentions'], ascending=False))
     return out
@@ -133,7 +133,7 @@ def main():
     by_symbol = (genes.groupby('symbol')
                  .agg(n_mentions=('mention', 'size'), n_articles=('pmid', 'nunique'),
                       ncbi_gene_ids=('identifier', lambda s: '; '.join(sorted(set(s.dropna())))),
-                      mentions_found=('mention', lambda s: '; '.join(sorted(set(s), key=str.lower))))
+                      mentions_found=('mention', lambda s: '; '.join(sorted(set(s), key=lambda m: (m.lower(), m)))))
                  .reset_index()
                  .sort_values(['n_articles', 'n_mentions'], ascending=False))
     save_table(by_symbol, 'gene_counts_by_symbol.csv')
