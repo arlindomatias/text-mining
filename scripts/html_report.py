@@ -349,7 +349,7 @@ class Report:
                          "exact versions": f"envs/{os.path.basename(pin)}" if os.path.exists(pin) else "versions in the YAML"})
         if envs:
             import pandas as pd
-            self.table(pd.DataFrame(envs), "Conda environments (`envs/`). Snakemake builds one per rule with `--use-conda`.")
+            self.table(pd.DataFrame(envs), "Conda environments in `envs/`. Snakemake builds one per rule with `--use-conda`.")
 
         self.h3("Configuration")
         for f in config_files:

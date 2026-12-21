@@ -176,21 +176,23 @@ rule report:
         title="Chemobrain literature: text mining of PubMed abstracts",
         subtitle=config["title"],
         design="""
-The corpus is a PubMed export in MEDLINE format (`data/abstracts.txt`) of articles on chemotherapy-related
-cognitive impairment ("chemobrain"): title, abstract, authors, affiliations, journal, publication date, MeSH
-terms and author keywords of each record. It can be rebuilt or replaced with `../scripts/pubmed/fetch_pubmed.py`
-(NCBI E-utilities) or the PubMed website (*Save → Format: PubMed*).
+The corpus is a PubMed export on chemotherapy-related cognitive impairment, or chemobrain.
+The file is `data/abstracts.txt`, in MEDLINE format.
+
+* Fields: title, abstract, authors, affiliations, journal, date, MeSH terms and author keywords.
+* Rebuild with `../scripts/pubmed/fetch_pubmed.py`, which uses NCBI E-utilities.
+* The PubMed website also works: *Save → Format: PubMed*.
 """,
         pipeline="""
-1. **bibliometrics**: production, authors, journals, countries, MeSH terms and keywords, Lotka's law,
-   collaboration and MeSH co-occurrence networks, thematic map and evolution, correspondence analysis.
+1. **bibliometrics**: production, authors, journals, countries, MeSH terms, keywords and Lotka's law.
+   It also makes the networks, the thematic map and the correspondence analysis.
 2. **word_frequency**: word and bigram frequencies, overall and by period.
-3. **topics**: TF-IDF + NMF topic model.
-4. **entities**: PubTator3 annotations (genes, diseases, chemicals…), downloaded once into `cache/pubtator/`.
-5. **string_network**: STRING interaction map and enrichment of the cited genes (cached in `cache/string/`).
-6. **session_info** / **report**: package versions and this page.
+3. **topics**: TF-IDF and NMF topic model.
+4. **entities**: PubTator3 annotations, downloaded once into `cache/pubtator/`.
+5. **string_network**: STRING map and enrichment of the cited genes, cached in `cache/string/`.
+6. **session_info** and **report**: package versions and this page.
 
-The scripts are in `../scripts/pubmed/`; corpus-specific values are in `config.yaml`.
+The scripts are in `../scripts/pubmed/`. Corpus-specific values are in `config.yaml`.
 """,
     conda: ENV_REPORT
     log: "logs/report.log"
