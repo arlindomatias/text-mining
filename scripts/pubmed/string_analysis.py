@@ -114,28 +114,40 @@ def centrality(nodes, edges):
     return cen, text_free, summary
 
 
-def spread(pos, names, size, fig, ax, pad=1.25, rounds=300):
-    """Push overlapping nodes apart, keeping the layout: no circle covers another."""
+def spread(pos, names, size, labels, fig, ax, pad=0.012, rounds=600, passes=6):
+    """Push nodes apart until neither the circles nor the labels inside them overlap."""
     p = np.array([pos[n] for n in names], dtype=float)
-    span = p.max(0) - p.min(0)
-    # Node radius in data units: area is in points squared, the axes are as wide as the figure
-    width_points = fig.get_size_inches()[0] * fig.dpi * 0.8
-    r = pad * np.sqrt(size / np.pi) * span.max() / width_points
-    for _ in range(rounds):
-        moved = False
-        d = p[:, None, :] - p[None, :, :]
-        dist = np.hypot(d[..., 0], d[..., 1])
-        overlap = (r[:, None] + r[None, :]) - dist
-        np.fill_diagonal(overlap, -1)
-        for i, j in zip(*np.where(overlap > 1e-4)):
-            if i >= j:
-                continue
-            step = d[i, j] / max(dist[i, j], 1e-9) * overlap[i, j] / 2
-            p[i] += step
-            p[j] -= step
-            moved = True
-        if not moved:
-            break
+    renderer = fig.canvas.get_renderer()
+    box = np.array([[t.get_window_extent(renderer).width, t.get_window_extent(renderer).height]
+                    for t in labels])
+    for _ in range(passes):
+        span = (p.max(0) - p.min(0)).max()
+        scale = span / ax.get_window_extent().width   # data units per pixel
+        radius = np.sqrt(size / np.pi) * fig.dpi / 72 * scale
+        half = np.maximum(np.stack([radius, radius], 1), box * scale / 2) + pad * span
+        for _ in range(rounds):
+            moved = False
+            for i, j in zip(*np.triu_indices(len(p), 1)):
+                d = p[i] - p[j]
+                over = half[i] + half[j] - np.abs(d)
+                if over[0] > 1e-5 and over[1] > 1e-5:
+                    k = 0 if over[0] < over[1] else 1   # separate along the shorter way out
+                    step = np.copysign(over[k] / 2, d[k] if d[k] else 1.0)
+                    p[i, k] += step
+                    p[j, k] -= step
+                    moved = True
+            if not moved:
+                break
+    return dict(zip(names, p))
+
+
+def pull_in(pos, names, power=0.45):
+    """Bring the outlying nodes closer to the rest, keeping their direction and their order."""
+    p = np.array([pos[n] for n in names], dtype=float)
+    centre = p.mean(0)
+    d = p - centre
+    r = np.hypot(d[:, 0], d[:, 1])
+    p = centre + d * (((r / r.max()) ** power) * r.max() / np.maximum(r, 1e-9))[:, None]
     return dict(zip(names, p))
 
 
@@ -153,16 +165,18 @@ def plot_network(g, cen):
     fig, ax = plt.subplots(figsize=(15, 13))
     ax.axis('off')
     pos = nx.spring_layout(sub, weight='weight', seed=7, k=7.0 / np.sqrt(len(sub)), iterations=400)
-    pos = spread(pos, list(sub), size, fig, ax)
+    pos = pull_in(pos, list(sub))
+    texts = [ax.text(0, 0, n, fontsize=8.5, color=TEXT, ha='center', va='center',
+                     fontweight='bold' if cen.loc[n, 'degree'] >= 25 else 'normal') for n in sub]
+    pos = spread(pos, list(sub), size, texts, fig, ax)
+    for n, text in zip(sub, texts):
+        text.set_position(pos[n])
     w = np.array([d['weight'] for _, _, d in sub.edges(data=True)])
     nx.draw_networkx_edges(sub, pos, ax=ax, edge_color='#bdbdbd', alpha=0.7,
                            width=0.3 + 2.5 * (w - w.min()) / max(w.max() - w.min(), 1e-9))
     nodes = nx.draw_networkx_nodes(sub, pos, ax=ax, node_size=size,
                                    node_color=bet, cmap=cmap, vmin=bet.min(), vmax=bet.max(),
                                    edgecolors='#666666', linewidths=0.8)
-    texts = [ax.text(*pos[n], n, fontsize=8.5, color=TEXT, ha='center', va='center',
-                     fontweight='bold' if cen.loc[n, 'degree'] >= 25 else 'normal') for n in sub]
-    adjust_text(texts, ax=ax, iter_lim=500)
     bar = fig.colorbar(nodes, ax=ax, fraction=0.025, pad=0.01)
     bar.set_label('Betweenness centrality', color=TEXT_2)
     bar.outline.set_visible(False)
