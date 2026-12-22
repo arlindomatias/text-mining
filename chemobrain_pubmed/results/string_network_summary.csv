@@ -1,0 +1,5 @@
+measure,value
+degree_vs_articles_spearman,0.46601487218011023
+degree_vs_articles_p,0.00013497856115851566
+cluster_ari_100_seeds_median,0.8352963204885913
+cluster_ari_100_seeds_min,0.700658852825834

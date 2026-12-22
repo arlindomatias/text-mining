@@ -44,6 +44,7 @@ The Python scripts are shared and live in [`../scripts/pubmed/`](../scripts/pubm
 | `topics` | `topics.py` | `results/topics.csv`, `results/article_topics.csv`, `results/topic_share_by_period.csv` |
 | `entities` | `entities.py` | `results/entity_types.csv`, `results/all_annotations.csv`, `results/gene_counts_by_*.csv`, `results/chemical_counts_by_id.csv`, `results/disease_counts_by_id.csv` |
 | `string_network` | `string_network.py` | `results/string_nodes.csv`, `results/string_interactions.csv`, `results/string_enrichment.csv` |
+| `string_analysis` | `string_analysis.py` | `results/string_centrality.csv`, `results/string_robustness.csv`, `results/string_cluster_enrichment.csv`, `results/string_cocitation_*.csv`, `results/string_expansion_*.csv` |
 | `session_info` | `session_info.py` | `reports/sessionInfo.txt` |
 | `report` | `report.py` | `reports/report.html` |
 
@@ -77,6 +78,17 @@ snakemake --use-conda --cores 2
   `string_network.py`): COX-2 → *PTGS2* (not mitochondrial *MT-CO2*), Iba1 → *AIF1*, *DFNA34* → *NLRP3*, p53
   pseudogenes → *TP53*; generic "Wnt" mentions are left out. Enrichment is STRING's, against the whole human
   genome, so inflammation-heavy sets also hit infection pathways in KEGG.
+- **Network analyses:** degree, betweenness and eigenvector centrality of each protein. The network is
+  rebuilt at scores 0.4, 0.7 and 0.9 and without STRING's text-mining channel, which reads PubMed and is
+  therefore not independent of this corpus; degree and clusters of each version are compared with the main
+  one (Spearman and adjusted Rand). Each Louvain cluster is tested for enrichment on its own, against the
+  genome and against the rest of the network. **Co-citation:** pairs of proteins cited in the same abstract
+  are compared with STRING interactions, against a null model that shuffles which proteins each article
+  cites, keeping articles per protein and proteins per article (2,000 permutations). **Expansion:** proteins
+  outside the network with at least 8 direct links to it (experiments or curated databases), ranked by a
+  hypergeometric p-value that accounts for how connected each is in STRING. Expansion is inferred from
+  STRING alone: the corpus says nothing about those proteins, and every table and figure marks which values
+  are inferred.
 - **Reproducibility:** a fixed seed (`seed` in `config.yaml`), ties broken alphabetically, label placement with a
   fixed number of iterations, and package versions pinned in `envs/text-mining.linux-64.pin.txt`: every run gives
   the same tables and figures.
@@ -91,6 +103,10 @@ snakemake --use-conda --cores 2
 ![Top biomedical entities](plots/top_entities.png)
 
 ![STRING protein interaction map](plots/string_network.png)
+
+![Centrality and robustness](plots/string_centrality.png)
+
+![Enrichment of each cluster](plots/string_cluster_enrichment.png)
 
 ## Data
 

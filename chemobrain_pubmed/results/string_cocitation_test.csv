@@ -1,0 +1,3 @@
+string_channels,pairs,cocited_pairs,string_pairs,both,both_expected,both_null_2.5%,both_null_97.5%,p_permutation,string_share_if_cocited,string_share_if_not_cocited
+all channels,1891,563,501,277,241.613,224.0,259.0,0.0009995002498750624,0.4920071047957371,0.1686746987951807
+no text mining,1891,563,140,84,59.495,50.0,69.0,0.0004997501249375312,0.1492007104795737,0.04216867469879518

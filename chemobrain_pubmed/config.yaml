@@ -37,5 +37,10 @@ string:
   species: 9606             # human; rat and mouse genes are mapped to their human orthologs
   score: 700                # combined score (700 = high confidence)
   min_articles: 3           # genes cited in at least this many articles enter the network
+  cutoffs: [400, 700, 900]  # score cut-offs compared in the robustness check
+  permutations: 2000        # permutations of the co-citation test
+  expand_min_links: 8       # direct links to the network needed to be a candidate protein
+  expand_top: 25            # candidate proteins in the figure
+  proteome: 19699           # human proteins in STRING 12.5 (9606.protein.info.v12.5.txt)
 
 seed: 42

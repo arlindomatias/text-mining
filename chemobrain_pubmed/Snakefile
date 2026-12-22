@@ -28,6 +28,7 @@ rule all:
         "results/topics.csv",
         "results/entity_types.csv",
         "results/string_interactions.csv",
+        "results/string_centrality.csv",
         "reports/report.html",
 
 
@@ -147,6 +148,32 @@ rule string_network:
 
 
 # ------------------------------------------------------------
+# Centrality and robustness, enrichment per cluster, co-citation and expansion of the STRING network
+# ------------------------------------------------------------
+rule string_analysis:
+    input:
+        nodes=rules.string_network.output.nodes,
+        edges=rules.string_network.output.edges,
+        genes=rules.entities.output.genes,
+    output:
+        centrality="results/string_centrality.csv",
+        robustness="results/string_robustness.csv",
+        summary="results/string_network_summary.csv",
+        cluster_enrichment="results/string_cluster_enrichment.csv",
+        cocitation="results/string_cocitation_pairs.csv",
+        cocitation_test="results/string_cocitation_test.csv",
+        candidates="results/string_expansion_candidates.csv",
+        candidate_links="results/string_expansion_links.csv",
+        p_centrality="plots/string_centrality.png",
+        p_clusters="plots/string_cluster_enrichment.png",
+        p_cocitation="plots/string_cocitation.png",
+        p_expansion="plots/string_expansion.png",
+    conda: ENV
+    log: "logs/string_analysis.log"
+    script: f"{S}/string_analysis.py"
+
+
+# ------------------------------------------------------------
 # Package versions of the analysis environment (appendix of the report)
 # ------------------------------------------------------------
 rule session_info:
@@ -163,9 +190,9 @@ rule session_info:
 rule report:
     input:
         tables=[f for r in (rules.bibliometrics, rules.word_frequency, rules.topics, rules.entities,
-                            rules.string_network) for f in r.output if f.endswith(".csv")],
+                            rules.string_network, rules.string_analysis) for f in r.output if f.endswith(".csv")],
         plots=[f for r in (rules.bibliometrics, rules.word_frequency, rules.topics, rules.entities,
-                           rules.string_network) for f in r.output if f.endswith(".png")],
+                           rules.string_network, rules.string_analysis) for f in r.output if f.endswith(".png")],
         session=rules.session_info.output[0],
         config=["config.yaml"],
         envs=["envs/text-mining.yaml", "envs/report.yaml"],
@@ -190,7 +217,9 @@ The file is `data/abstracts.txt`, in MEDLINE format.
 3. **topics**: TF-IDF and NMF topic model.
 4. **entities**: PubTator3 annotations, downloaded once into `cache/pubtator/`.
 5. **string_network**: STRING map and enrichment of the cited genes, cached in `cache/string/`.
-6. **session_info** and **report**: package versions and this page.
+6. **string_analysis**: centrality and robustness, enrichment per cluster, co-citation against STRING
+   and candidate proteins outside the network.
+7. **session_info** and **report**: package versions and this page.
 
 The scripts are in `../scripts/pubmed/`. Corpus-specific values are in `config.yaml`.
 """,

@@ -7,11 +7,12 @@ genes cited in the literature.
 
 | Folder | Corpus | Input | What it does |
 |---|---|---|---|
-| [`chemobrain_pubmed/`](chemobrain_pubmed) | 774 PubMed records, 1994–2026 | PubMed export in MEDLINE format | Bibliometrics (bibliometrix-style), word/bigram frequencies, NMF topics, PubTator3 entities, STRING interaction map and enrichment |
+| [`chemobrain_pubmed/`](chemobrain_pubmed) | 774 PubMed records, 1994–2026 | PubMed export in MEDLINE format | Bibliometrics (bibliometrix-style), word/bigram frequencies, NMF topics, PubTator3 entities, STRING interaction map, enrichment and network analyses |
 
 ```
 PubMed (MEDLINE export) ──► chemobrain_pubmed ─► bibliometrics, words, topics
                                                └► PubTator3 entities ─► STRING interaction map + enrichment
+                                                                        └► centrality, clusters, co-citation
 ```
 
 ## Reports

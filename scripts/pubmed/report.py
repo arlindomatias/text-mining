@@ -33,6 +33,11 @@ types = read("entity_types.csv")
 genes = read("gene_counts_by_symbol.csv")
 chem, dis = read("chemical_counts_by_id.csv"), read("disease_counts_by_id.csv")
 nodes, edges, enr = read("string_nodes.csv"), read("string_interactions.csv"), read("string_enrichment.csv")
+cen, rob = read("string_centrality.csv"), read("string_robustness.csv")
+net_summary = dict(zip(*read("string_network_summary.csv").to_dict("list").values()))
+cluster_enr = read("string_cluster_enrichment.csv")
+coc, coc_test = read("string_cocitation_pairs.csv"), read("string_cocitation_test.csv")
+cand = read("string_expansion_candidates.csv")
 bcfg, tcfg, scfg = cfg["bibliometrics"], cfg["topics"], cfg["string"]
 
 r = Report(prm.title, subtitle=prm.subtitle)
@@ -199,6 +204,96 @@ top = (enr[enr["category"].isin(["Process", "KEGG", "RCTM"])].sort_values("fdr")
        .groupby("category", sort=False).head(5))
 r.table(top[["category", "term", "description", "genes_in_set", "fdr"]], "Top 5 terms per category.")
 
+r.h3("Centrality and robustness")
+rob_ref = rob[(rob["channels"] == "all") & (rob["min_score"] == scfg["score"] / 1000)].iloc[0]
+rob_free = rob[(rob["channels"] == "no text mining") & (rob["min_score"] == scfg["score"] / 1000)].iloc[0]
+r.md(f"""
+* Degree and citations agree only in part: Spearman **{net_summary["degree_vs_articles_spearman"]:.2f}**
+  (p = {net_summary["degree_vs_articles_p"]:.1g}). Connections are not a count of citations.
+* The widest bridges between parts of the network are {", ".join(cen.nlargest(5, "betweenness")["string_name"])}.
+* STRING mines PubMed too, so the text-mining channel is not independent of this corpus.
+  Without it, {int(rob_free["interactions"]):,} of the {int(rob_ref["interactions"]):,} interactions remain
+  and {int(rob_free["isolated"])} proteins have none.
+* Degree survives that cut (Spearman **{rob_free["degree_spearman"]:.2f}**); the clusters do not
+  (adjusted Rand **{rob_free["cluster_ari"]:.2f}**).
+* With 100 Louvain seeds on the main network, the clusters have a median adjusted Rand of
+  **{net_summary["cluster_ari_100_seeds_median"]:.2f}** against the published ones (lowest
+  {net_summary["cluster_ari_100_seeds_min"]:.2f}).
+
+Betweenness is the share of shortest paths through a protein. Eigenvector centrality weighs a protein by
+how connected its partners are. The adjusted Rand index compares two partitions: 1 is the same partition,
+0 is chance.
+""")
+r.figure(f"{P}/string_centrality.png",
+         "Left: citations and connections. Middle: proteins that bridge the network. Right: agreement "
+         f"with the main network (all channels, score ≥ {scfg['score'] / 1000:.1f}) at other cut-offs and "
+         "without the text-mining channel.")
+r.table(cen.head(20), "Centrality of the 20 most connected proteins.", collapsed=True)
+r.table(rob, "Robustness of the network to the score cut-off and to the text-mining channel.")
+
+r.h3("What each cluster does")
+r.md("""
+Each Louvain cluster is tested on its own, against the whole human genome and against the other proteins of
+the network. The second test asks what separates a cluster from the rest of the set, not from the genome.
+*Signal* is STRING's own score: it joins the observed/expected ratio with the significance.
+""")
+r.figure(f"{P}/string_cluster_enrichment.png",
+         "Up to 7 terms per cluster, by signal, dropping terms that repeat the proteins of a term already "
+         "shown. * marks terms still enriched against the other proteins of the network.")
+top_c = (cluster_enr[cluster_enr["fdr_vs_network"] < 0.05].sort_values("signal", ascending=False)
+         .groupby("cluster", sort=True).head(3).sort_values(["cluster", "signal"], ascending=[True, False]))
+r.table(top_c[["cluster", "category", "description", "genes_in_set", "fdr_vs_genome", "fdr_vs_network", "proteins"]],
+        "Top 3 terms per cluster against the rest of the network.")
+
+r.h3("Co-citation and interaction")
+t_all = coc_test[coc_test["string_channels"] == "all channels"].iloc[0]
+t_free = coc_test[coc_test["string_channels"] == "no text mining"].iloc[0]
+never = coc[(coc["group"] == "STRING only")].head(10)
+r.md(f"""
+* Of the {int(t_all["pairs"]):,} protein pairs, {int(t_all["cocited_pairs"])} appear in the same abstract and
+  {int(t_all["string_pairs"])} interact in STRING. Both: **{int(t_all["both"])}**, against
+  {t_all["both_expected"]:.0f} expected by chance (p = {t_all["p_permutation"]:.3g}).
+* Co-cited pairs interact more often: {t_all["string_share_if_cocited"]:.0%} against
+  {t_all["string_share_if_not_cocited"]:.0%} of the pairs never co-cited.
+* Dropping the text-mining channel keeps the excess: {int(t_free["both"])} pairs against
+  {t_free["both_expected"]:.0f} expected (p = {t_free["p_permutation"]:.3g}).
+* **{int((coc["group"] == "STRING only").sum())}** pairs interact without text mining and were never cited in
+  the same abstract. The first ones are {", ".join(never["protein_A"] + "-" + never["protein_B"])}.
+
+The null model shuffles which proteins each article cites, keeping the articles per protein and the proteins
+per article ({scfg["permutations"]:,} permutations). Pairs of proteins that are cited often therefore keep
+their advantage.
+""")
+r.figure(f"{P}/string_cocitation.png",
+         "Left: share of pairs that interact, by number of articles citing both. Right: interactions "
+         "without text-mining evidence that no abstract of the corpus cites together.")
+r.table(coc[coc["group"] == "STRING only"].head(20)[
+    ["protein_A", "protein_B", "cocited_articles", "expected_cocited_articles", "string_score",
+     "string_score_no_text_mining"]],
+    "Interactions never co-cited in the corpus, by co-citations expected by chance.", collapsed=True)
+
+r.h3("Candidate proteins outside the network")
+inferred = cand[cand["articles_in_corpus"] == 0]
+r.md(f"""
+**Everything in this section is inferred.** The corpus does not cite these proteins, or cites them below the
+cut-off of {scfg["min_articles"]} articles. They come from STRING alone.
+
+* {len(cand)} proteins outside the network have at least {scfg["expand_min_links"]} direct links to it.
+  {len(inferred)} of them are never cited in the corpus.
+* The first ones are {", ".join(cand["protein"].head(8))}.
+* A direct link is experimental or curated evidence. An inferred link is text mining, co-expression or
+  genomic context. Only direct links are counted for the ranking.
+* The cluster of a candidate is inferred by majority vote of the network proteins it links to.
+
+*Fold over chance* compares the links of a candidate to the network with the links expected from how
+connected it is in the whole STRING proteome ({scfg["proteome"]:,} human proteins). The p-value is
+hypergeometric and is not corrected for the number of candidates tested. A candidate is a hypothesis for a search of the literature, not evidence about chemobrain.
+""")
+r.figure(f"{P}/string_expansion.png", f"The {scfg['expand_top']} highest-ranked candidate proteins.")
+r.table(cand.head(20)[["rank", "protein", "articles_in_corpus", "direct_links", "inferred_links",
+                       "fold_over_chance", "ranking_p", "inferred_cluster", "relevance_to_chemobrain"]],
+        "Candidate proteins. Every column but the citations comes from STRING, not from the corpus.")
+
 # ---------------------------------------------------------------- limitations
 r.h2("Limitations")
 r.md(f"""
@@ -206,6 +301,9 @@ r.md(f"""
 * {int(last['Year'])} is a partial year. Do not compare it with full years.
 * Entities depend on automatic PubTator3 annotations. Only a few were corrected by hand.
 * The STRING background is the whole genome. The input genes were chosen by citation count.
+* STRING's text-mining channel reads PubMed, so it is not independent of this corpus.
+* Louvain clusters move with the seed and with the score cut-off. Read them as groups, not as borders.
+* Candidate proteins outside the network are inferred from STRING. The corpus says nothing about them.
 """)
 
 # ---------------------------------------------------------------- appendix
@@ -220,6 +318,12 @@ r.appendix(
         ("results/gene_counts_by_*.csv, chemical_counts_by_id.csv, disease_counts_by_id.csv", "Entity counts"),
         ("results/string_nodes.csv, string_interactions.csv", "STRING network, ready for Cytoscape"),
         ("results/string_enrichment.csv", "STRING functional enrichment"),
+        ("results/string_centrality.csv, string_robustness.csv, string_network_summary.csv",
+         "Centrality and robustness of the network"),
+        ("results/string_cluster_enrichment.csv", "Enrichment of each cluster"),
+        ("results/string_cocitation_pairs.csv, string_cocitation_test.csv", "Co-citation against STRING"),
+        ("results/string_expansion_candidates.csv, string_expansion_links.csv",
+         "Candidate proteins outside the network (inferred)"),
     ],
     env_files=sorted(inp.envs),
     config_files=list(inp.config),
