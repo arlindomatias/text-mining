@@ -224,6 +224,9 @@ Betweenness is the share of shortest paths through a protein. Eigenvector centra
 how connected its partners are. The adjusted Rand index compares two partitions: 1 is the same partition,
 0 is chance.
 """)
+r.figure(f"{P}/string_network_centrality.png",
+         "The same network as above, by degree (node size) and betweenness (node colour). Edge width is "
+         f"the STRING combined score (≥ {scfg['score'] / 1000:.1f}).")
 r.figure(f"{P}/string_centrality.png",
          "Left: citations and connections. Middle: proteins that bridge the network. Right: agreement "
          f"with the main network (all channels, score ≥ {scfg['score'] / 1000:.1f}) at other cut-offs and "

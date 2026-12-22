@@ -15,12 +15,12 @@ import sys
 if 'snakemake' in globals():  # run by Snakemake (script: directive): find the shared modules
     sys.path.insert(0, snakemake.scriptdir)  # noqa: F821
 
-from itertools import combinations
-
-from common import CONFIG, FIGURES, SEED, TABLES, TEXT_2, ensure_package, np, pd, plt, save_table
+from common import (CONFIG, FIGURES, SEED, TABLES, TEXT, TEXT_2, ensure_package, np, pd, plt,
+                    save_table)
 from string_network import PALETTE, REQUIRED_SCORE, gene_articles, string_call
 
 nx = ensure_package('networkx')
+adjust_text = ensure_package('adjustText').adjust_text
 stats = ensure_package('scipy.stats', 'scipy')
 adjusted_rand_score = ensure_package('sklearn.metrics', 'scikit-learn').adjusted_rand_score
 
@@ -110,7 +110,45 @@ def centrality(nodes, edges):
     summary = {'degree_vs_articles_spearman': rho, 'degree_vs_articles_p': p,
                'cluster_ari_100_seeds_median': np.median(seeds), 'cluster_ari_100_seeds_min': min(seeds)}
     plot_centrality(cen, rob)
+    plot_network(ref, cen)
     return cen, text_free, summary
+
+
+def plot_network(g, cen):
+    """The same network as string_network.py, by degree (size) and betweenness (colour)."""
+    sub = g.subgraph([n for n in g if g.degree(n)])
+    isolated = sorted(set(g) - set(sub))
+    pos = nx.spring_layout(sub, weight='weight', seed=7, k=4.0 / np.sqrt(len(sub)), iterations=200)
+    cen = cen.set_index('string_name')
+    deg = np.array([cen.loc[n, 'degree'] for n in sub], dtype=float)
+    bet = np.array([cen.loc[n, 'betweenness'] for n in sub], dtype=float)
+    cmap = plt.matplotlib.colors.LinearSegmentedColormap.from_list(
+        'betweenness', ['#2166ac', '#ffffff', '#b2182b'])
+
+    fig, ax = plt.subplots(figsize=(14, 12))
+    ax.axis('off')
+    w = np.array([d['weight'] for _, _, d in sub.edges(data=True)])
+    nx.draw_networkx_edges(sub, pos, ax=ax, edge_color='#bdbdbd', alpha=0.7,
+                           width=0.3 + 2.5 * (w - w.min()) / max(w.max() - w.min(), 1e-9))
+    nodes = nx.draw_networkx_nodes(sub, pos, ax=ax, node_size=120 + 1600 * deg / deg.max(),
+                                   node_color=bet, cmap=cmap, vmin=bet.min(), vmax=bet.max(),
+                                   edgecolors='#666666', linewidths=0.8)
+    texts = [ax.text(*pos[n], n, fontsize=8.5, color=TEXT, ha='center', va='center',
+                     fontweight='bold' if cen.loc[n, 'degree'] >= 25 else 'normal') for n in sub]
+    adjust_text(texts, ax=ax, iter_lim=500)
+    bar = fig.colorbar(nodes, ax=ax, fraction=0.025, pad=0.01)
+    bar.set_label('Betweenness centrality', color=TEXT_2)
+    bar.outline.set_visible(False)
+    ax.set_title('Protein interaction map (STRING, human): connections and bridges', loc='left',
+                 fontweight='bold')
+    note = (f'Node size: STRING interactions of the protein (degree). Colour: betweenness, the share of '
+            f'shortest paths through it (blue: lowest, white: middle, red: highest).\nEdge width: STRING '
+            f'combined score (≥ {CUT:.1f}).')
+    if isolated:
+        note += f' No interaction with the others: {", ".join(isolated)}.'
+    ax.text(0, -0.02, note, transform=ax.transAxes, fontsize=8.5, color=TEXT_2, va='top')
+    fig.savefig(FIGURES / 'string_network_centrality.png')
+    plt.close(fig)
 
 
 def plot_centrality(cen, rob):
@@ -122,8 +160,7 @@ def plot_centrality(cen, rob):
     ax.set_xticks([3, 5, 10, 20, 40, 70], ['3', '5', '10', '20', '40', '70'])
     ax.minorticks_off()
     show = cen[(cen['degree'].rank(ascending=False) <= 8) | (cen['n_articles'] >= 20)]
-    adjust = ensure_package('adjustText').adjust_text
-    adjust([ax.text(a, d, n, fontsize=8) for n, a, d in
+    adjust_text([ax.text(a, d, n, fontsize=8) for n, a, d in
             zip(show['string_name'], show['n_articles'], show['degree'])], ax=ax, iter_lim=500)
     ax.set_xlabel('Articles citing the protein (log scale)')
     ax.set_ylabel('STRING interactions')

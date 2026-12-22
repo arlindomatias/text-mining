@@ -44,7 +44,7 @@ The Python scripts are shared and live in [`../scripts/pubmed/`](../scripts/pubm
 | `topics` | `topics.py` | `results/topics.csv`, `results/article_topics.csv`, `results/topic_share_by_period.csv` |
 | `entities` | `entities.py` | `results/entity_types.csv`, `results/all_annotations.csv`, `results/gene_counts_by_*.csv`, `results/chemical_counts_by_id.csv`, `results/disease_counts_by_id.csv` |
 | `string_network` | `string_network.py` | `results/string_nodes.csv`, `results/string_interactions.csv`, `results/string_enrichment.csv` |
-| `string_analysis` | `string_analysis.py` | `results/string_centrality.csv`, `results/string_robustness.csv`, `results/string_cluster_enrichment.csv`, `results/string_cocitation_*.csv`, `results/string_expansion_*.csv` |
+| `string_analysis` | `string_analysis.py` | `plots/string_network_centrality.png`, `results/string_centrality.csv`, `results/string_robustness.csv`, `results/string_cluster_enrichment.csv`, `results/string_cocitation_*.csv`, `results/string_expansion_*.csv` |
 | `session_info` | `session_info.py` | `reports/sessionInfo.txt` |
 | `report` | `report.py` | `reports/report.html` |
 
@@ -103,6 +103,8 @@ snakemake --use-conda --cores 2
 ![Top biomedical entities](plots/top_entities.png)
 
 ![STRING protein interaction map](plots/string_network.png)
+
+![Interaction map by degree and betweenness](plots/string_network_centrality.png)
 
 ![Centrality and robustness](plots/string_centrality.png)
 

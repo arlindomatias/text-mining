@@ -165,6 +165,7 @@ rule string_analysis:
         candidates="results/string_expansion_candidates.csv",
         candidate_links="results/string_expansion_links.csv",
         p_centrality="plots/string_centrality.png",
+        p_network="plots/string_network_centrality.png",
         p_clusters="plots/string_cluster_enrichment.png",
         p_cocitation="plots/string_cocitation.png",
         p_expansion="plots/string_expansion.png",
