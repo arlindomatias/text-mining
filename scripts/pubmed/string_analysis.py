@@ -17,7 +17,7 @@ if 'snakemake' in globals():  # run by Snakemake (script: directive): find the s
 
 from common import (CONFIG, FIGURES, SEED, TABLES, TEXT, TEXT_2, ensure_package, np, pd, plt,
                     save_table)
-from string_network import PALETTE, REQUIRED_SCORE, gene_articles, string_call
+from string_network import PALETTE, REQUIRED_SCORE, gene_articles, pull_in, spread, string_call
 
 nx = ensure_package('networkx')
 adjust_text = ensure_package('adjustText').adjust_text
@@ -112,43 +112,6 @@ def centrality(nodes, edges):
     plot_centrality(cen, rob)
     plot_network(ref, cen)
     return cen, text_free, summary
-
-
-def spread(pos, names, size, labels, fig, ax, pad=0.012, rounds=600, passes=6):
-    """Push nodes apart until neither the circles nor the labels inside them overlap."""
-    p = np.array([pos[n] for n in names], dtype=float)
-    renderer = fig.canvas.get_renderer()
-    box = np.array([[t.get_window_extent(renderer).width, t.get_window_extent(renderer).height]
-                    for t in labels])
-    for _ in range(passes):
-        span = (p.max(0) - p.min(0)).max()
-        scale = span / ax.get_window_extent().width   # data units per pixel
-        radius = np.sqrt(size / np.pi) * fig.dpi / 72 * scale
-        half = np.maximum(np.stack([radius, radius], 1), box * scale / 2) + pad * span
-        for _ in range(rounds):
-            moved = False
-            for i, j in zip(*np.triu_indices(len(p), 1)):
-                d = p[i] - p[j]
-                over = half[i] + half[j] - np.abs(d)
-                if over[0] > 1e-5 and over[1] > 1e-5:
-                    k = 0 if over[0] < over[1] else 1   # separate along the shorter way out
-                    step = np.copysign(over[k] / 2, d[k] if d[k] else 1.0)
-                    p[i, k] += step
-                    p[j, k] -= step
-                    moved = True
-            if not moved:
-                break
-    return dict(zip(names, p))
-
-
-def pull_in(pos, names, power=0.45):
-    """Bring the outlying nodes closer to the rest, keeping their direction and their order."""
-    p = np.array([pos[n] for n in names], dtype=float)
-    centre = p.mean(0)
-    d = p - centre
-    r = np.hypot(d[:, 0], d[:, 1])
-    p = centre + d * (((r / r.max()) ** power) * r.max() / np.maximum(r, 1e-9))[:, None]
-    return dict(zip(names, p))
 
 
 def plot_network(g, cen):

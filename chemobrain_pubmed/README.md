@@ -74,7 +74,9 @@ snakemake --use-conda --cores 2
   species-specific (human *TNF* 7124, rat *Tnf* 24835, mouse *Tnf* 21926), so genes are also grouped by symbol.
 - **Interaction map:** the genes cited in at least 3 articles (62 proteins) are mapped to human STRING proteins
   (rat and mouse genes become their human orthologs), and their interactions with combined score ≥ 0.7 are
-  drawn (501 interactions). A few PubTator3 normalisations are corrected first (`SYMBOL_FIXES` in
+  drawn (501 interactions). In both maps the names sit at the centre of the nodes: after the layout, the
+  outlying nodes are brought closer to the rest and the nodes are then pushed apart until neither the
+  circles nor the names overlap. A few PubTator3 normalisations are corrected first (`SYMBOL_FIXES` in
   `string_network.py`): COX-2 → *PTGS2* (not mitochondrial *MT-CO2*), Iba1 → *AIF1*, *DFNA34* → *NLRP3*, p53
   pseudogenes → *TP53*; generic "Wnt" mentions are left out. Enrichment is STRING's, against the whole human
   genome, so inflammation-heavy sets also hit infection pathways in KEGG.
@@ -89,8 +91,8 @@ snakemake --use-conda --cores 2
   hypergeometric p-value that accounts for how connected each is in STRING. Expansion is inferred from
   STRING alone: the corpus says nothing about those proteins, and every table and figure marks which values
   are inferred.
-- **Reproducibility:** a fixed seed (`seed` in `config.yaml`), ties broken alphabetically, label placement with a
-  fixed number of iterations, and package versions pinned in `envs/text-mining.linux-64.pin.txt`: every run gives
+- **Reproducibility:** a fixed seed (`seed` in `config.yaml`), ties broken alphabetically, network layouts with a
+  fixed seed and a fixed number of iterations, and package versions pinned in `envs/text-mining.linux-64.pin.txt`: every run gives
   the same tables and figures.
 
 ## Some results

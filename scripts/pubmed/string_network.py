@@ -24,7 +24,6 @@ from common import (CACHE, CONFIG, SEED, FIGURES, TABLES, TEXT, TEXT_2, ensure_p
                     save_table)
 
 nx = ensure_package('networkx')
-adjust_text = ensure_package('adjustText').adjust_text
 
 API = 'https://string-db.org/api'
 SPECIES = CONFIG['string']['species']        # 9606: human (rat/mouse genes -> human orthologs)
@@ -164,25 +163,65 @@ def main():
     plot_enrichment(enr)
 
 
+def spread(pos, names, size, labels, fig, ax, pad=0.012, rounds=600, passes=6):
+    """Push nodes apart until neither the circles nor the labels inside them overlap."""
+    p = np.array([pos[n] for n in names], dtype=float)
+    renderer = fig.canvas.get_renderer()
+    box = np.array([[t.get_window_extent(renderer).width, t.get_window_extent(renderer).height]
+                    for t in labels])
+    for _ in range(passes):
+        span = (p.max(0) - p.min(0)).max()
+        scale = span / ax.get_window_extent().width   # data units per pixel
+        radius = np.sqrt(size / np.pi) * fig.dpi / 72 * scale
+        half = np.maximum(np.stack([radius, radius], 1), box * scale / 2) + pad * span
+        for _ in range(rounds):
+            moved = False
+            for i, j in zip(*np.triu_indices(len(p), 1)):
+                d = p[i] - p[j]
+                over = half[i] + half[j] - np.abs(d)
+                if over[0] > 1e-5 and over[1] > 1e-5:
+                    k = 0 if over[0] < over[1] else 1   # separate along the shorter way out
+                    step = np.copysign(over[k] / 2, d[k] if d[k] else 1.0)
+                    p[i, k] += step
+                    p[j, k] -= step
+                    moved = True
+            if not moved:
+                break
+    return dict(zip(names, p))
+
+
+def pull_in(pos, names, power=0.45):
+    """Bring the outlying nodes closer to the rest, keeping their direction and their order."""
+    p = np.array([pos[n] for n in names], dtype=float)
+    centre = p.mean(0)
+    d = p - centre
+    r = np.hypot(d[:, 0], d[:, 1])
+    p = centre + d * (((r / r.max()) ** power) * r.max() / np.maximum(r, 1e-9))[:, None]
+    return dict(zip(names, p))
+
+
 def draw_network(g, cluster, isolated):
     sub = g.subgraph([n for n in g if n not in isolated])
-    fig, ax = plt.subplots(figsize=(14, 12))
+    fig, ax = plt.subplots(figsize=(15, 13))
     ax.axis('off')
-    pos = nx.spring_layout(sub, weight='weight', seed=7, k=4.0 / np.sqrt(len(sub)),
-                           iterations=200)
+    pos = nx.spring_layout(sub, weight='weight', seed=7, k=7.0 / np.sqrt(len(sub)),
+                           iterations=400)
+    pos = pull_in(pos, list(sub))
     arts = np.array([sub.nodes[n]['articles'] for n in sub])
     sizes = 120 + 1600 * (arts - arts.min()) / max(arts.max() - arts.min(), 1)
     colors = [PALETTE[(cluster.get(n, 0) - 1) % len(PALETTE)] if cluster.get(n) else '#9c9c9c'
               for n in sub]
+    texts = [ax.text(0, 0, n, fontsize=8.5, color=TEXT, ha='center', va='center',
+                     fontweight='bold' if sub.nodes[n]['articles'] >= 10 else 'normal')
+             for n in sub]
+    pos = spread(pos, list(sub), sizes, texts, fig, ax)
+    for n, text in zip(sub, texts):
+        text.set_position(pos[n])
     w = np.array([d['weight'] for _, _, d in sub.edges(data=True)])
     nx.draw_networkx_edges(sub, pos, ax=ax, width=0.3 + 2.5 * (w - w.min()) / max(w.max() - w.min(), 1e-9),
                            edge_color='#bdbdbd', alpha=0.7)
     nx.draw_networkx_nodes(sub, pos, ax=ax, node_size=sizes, node_color=colors,
                            edgecolors='white', linewidths=1.5)
-    texts = [ax.text(*pos[n], n, fontsize=8.5, color=TEXT, ha='center', va='center',
-                     fontweight='bold' if sub.nodes[n]['articles'] >= 10 else 'normal')
-             for n in sub]
-    adjust_text(texts, ax=ax, iter_lim=500)
     ax.set_title('Protein interaction map (STRING, human) of the genes/proteins cited '
                  'in the abstracts', loc='left', fontweight='bold')
     note = (f'Node size: articles citing the protein. Colour: cluster. Edge width: STRING '
