@@ -114,23 +114,50 @@ def centrality(nodes, edges):
     return cen, text_free, summary
 
 
+def spread(pos, names, size, fig, ax, pad=1.25, rounds=300):
+    """Push overlapping nodes apart, keeping the layout: no circle covers another."""
+    p = np.array([pos[n] for n in names], dtype=float)
+    span = p.max(0) - p.min(0)
+    # Node radius in data units: area is in points squared, the axes are as wide as the figure
+    width_points = fig.get_size_inches()[0] * fig.dpi * 0.8
+    r = pad * np.sqrt(size / np.pi) * span.max() / width_points
+    for _ in range(rounds):
+        moved = False
+        d = p[:, None, :] - p[None, :, :]
+        dist = np.hypot(d[..., 0], d[..., 1])
+        overlap = (r[:, None] + r[None, :]) - dist
+        np.fill_diagonal(overlap, -1)
+        for i, j in zip(*np.where(overlap > 1e-4)):
+            if i >= j:
+                continue
+            step = d[i, j] / max(dist[i, j], 1e-9) * overlap[i, j] / 2
+            p[i] += step
+            p[j] -= step
+            moved = True
+        if not moved:
+            break
+    return dict(zip(names, p))
+
+
 def plot_network(g, cen):
     """The same network as string_network.py, by degree (size) and betweenness (colour)."""
     sub = g.subgraph([n for n in g if g.degree(n)])
     isolated = sorted(set(g) - set(sub))
-    pos = nx.spring_layout(sub, weight='weight', seed=7, k=4.0 / np.sqrt(len(sub)), iterations=200)
     cen = cen.set_index('string_name')
     deg = np.array([cen.loc[n, 'degree'] for n in sub], dtype=float)
     bet = np.array([cen.loc[n, 'betweenness'] for n in sub], dtype=float)
+    size = 120 + 1600 * deg / deg.max()
     cmap = plt.matplotlib.colors.LinearSegmentedColormap.from_list(
         'betweenness', ['#2166ac', '#ffffff', '#b2182b'])
 
-    fig, ax = plt.subplots(figsize=(14, 12))
+    fig, ax = plt.subplots(figsize=(15, 13))
     ax.axis('off')
+    pos = nx.spring_layout(sub, weight='weight', seed=7, k=7.0 / np.sqrt(len(sub)), iterations=400)
+    pos = spread(pos, list(sub), size, fig, ax)
     w = np.array([d['weight'] for _, _, d in sub.edges(data=True)])
     nx.draw_networkx_edges(sub, pos, ax=ax, edge_color='#bdbdbd', alpha=0.7,
                            width=0.3 + 2.5 * (w - w.min()) / max(w.max() - w.min(), 1e-9))
-    nodes = nx.draw_networkx_nodes(sub, pos, ax=ax, node_size=120 + 1600 * deg / deg.max(),
+    nodes = nx.draw_networkx_nodes(sub, pos, ax=ax, node_size=size,
                                    node_color=bet, cmap=cmap, vmin=bet.min(), vmax=bet.max(),
                                    edgecolors='#666666', linewidths=0.8)
     texts = [ax.text(*pos[n], n, fontsize=8.5, color=TEXT, ha='center', va='center',
